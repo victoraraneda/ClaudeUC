@@ -1,0 +1,83 @@
+﻿esquema,tabla,columna,tipo_silver_hoy,no_nulos_bronze,con_letras,pct_letras,con_cero_inicial,decision_propuesta,motivo,vdp_que_la_leen
+saturn,shrtckn,shrtckn_coll_code,INT,10458836,0,0.0,3348397,NUMÉRICA (el cero es relleno de ancho 2),"sin colisiones (52 textos = 52 números); el texto se reconstruye con `lpad(col, 2, '0')`",Secciones - VDP
+saturn,sorlcur,sorlcur_coll_code,INT,2120086,0,0.0,777663,NUMÉRICA (el cero es relleno de ancho 2),"sin colisiones (50 textos = 50 números); el texto se reconstruye con `lpad(col, 2, '0')`",master_data
+saturn,shrtckn,shrtckn_dept_code,INT,2063739,0,0.0,676564,NUMÉRICA (el cero es relleno de ancho 2),"sin colisiones (48 textos = 48 números); el texto se reconstruye con `lpad(col, 2, '0')`",
+saturn,sgbstdn,sgbstdn_coll_code_1,INT,1080741,0,0.0,361228,NUMÉRICA (el cero es relleno de ancho 2),"sin colisiones (50 textos = 50 números); el texto se reconstruye con `lpad(col, 2, '0')`",
+saturn,shrdgmr,shrdgmr_coll_code_1,INT,626037,0,0.0,242203,NUMÉRICA (el cero es relleno de ancho 2),"sin colisiones (47 textos = 47 números); el texto se reconstruye con `lpad(col, 2, '0')`",
+saturn,ssbsect,ssbsect_intg_cde,INT,143984,0,0.0,41419,NUMÉRICA (el cero es relleno de ancho 2),"sin colisiones (50 textos = 50 números); el texto se reconstruye con `lpad(col, 2, '0')`",
+saturn,scbcrse,scbcrse_coll_code,INT,43071,0,0.0,9083,NUMÉRICA (el cero es relleno de ancho 2),"sin colisiones (54 textos = 54 números); el texto se reconstruye con `lpad(col, 2, '0')`",Cursos Dictados UC; Estudiantes - Cursos - VDP
+saturn,scbcrse,scbcrse_dept_code,INT,43068,0,0.0,9080,NUMÉRICA (el cero es relleno de ancho 2),"sin colisiones (54 textos = 54 números); el texto se reconstruye con `lpad(col, 2, '0')`",
+uc_banner,curriculum,cod_z305_bor_status,INT,1018,0,0.0,1018,NUMÉRICA (el cero es relleno de ancho 2),"sin colisiones (5 textos = 5 números); el texto se reconstruye con `lpad(col, 2, '0')`",
+saturn,smrprle,smrprle_coll_code,INT,1025,0,0.0,179,NUMÉRICA (el cero es relleno de ancho 2),"sin colisiones (51 textos = 51 números); el texto se reconstruye con `lpad(col, 2, '0')`",Programas Academicos - VDP; formaciones academicas
+saturn,stvcoll,stvcoll_code,INT,62,0,0.0,10,NUMÉRICA (el cero es relleno de ancho 2),"sin colisiones (62 textos = 62 números); el texto se reconstruye con `lpad(col, 2, '0')`",Cursos Dictados UC; Estudiantes - Cursos - VDP; Programas Academicos - VDP; formaciones academicas; master_data
+saturn,stvcapl,stvcapl_code,INT,7,0,0.0,7,NUMÉRICA (el cero es relleno de ancho 2),"sin colisiones (7 textos = 7 números); el texto se reconstruye con `lpad(col, 2, '0')`",formaciones academicas
+saturn,sfrstcr,sfrstcr_camp_code,INT,4326584,0,0.0,4326584,NUMÉRICA (el cero es relleno de ancho 3),"sin colisiones (7 textos = 7 números); el texto se reconstruye con `lpad(col, 3, '0')`",
+saturn,shrtckn,shrtckn_camp_code,INT,3809455,0,0.0,3809455,NUMÉRICA (el cero es relleno de ancho 3),"sin colisiones (7 textos = 7 números); el texto se reconstruye con `lpad(col, 3, '0')`",
+saturn,sorlcur,sorlcur_camp_code,INT,2120086,0,0.0,2120086,NUMÉRICA (el cero es relleno de ancho 3),"sin colisiones (5 textos = 5 números); el texto se reconstruye con `lpad(col, 3, '0')`",
+saturn,sgbstdn,sgbstdn_camp_code,INT,1080637,0,0.0,1080637,NUMÉRICA (el cero es relleno de ancho 3),"sin colisiones (5 textos = 5 números); el texto se reconstruye con `lpad(col, 3, '0')`",
+saturn,shrdgmr,shrdgmr_camp_code,INT,626035,0,0.0,626035,NUMÉRICA (el cero es relleno de ancho 3),"sin colisiones (5 textos = 5 números); el texto se reconstruye con `lpad(col, 3, '0')`",
+saturn,ssbsect,ssbsect_camp_code,INT,182459,0,0.0,182459,NUMÉRICA (el cero es relleno de ancho 3),"sin colisiones (6 textos = 6 números); el texto se reconstruye con `lpad(col, 3, '0')`",Secciones - VDP
+saturn,stvcoll,stvcoll_dicd_code,INT,60,0,0.0,60,NUMÉRICA (el cero es relleno de ancho 3),"sin colisiones (22 textos = 22 números); el texto se reconstruye con `lpad(col, 3, '0')`",master_data
+general,gtvdicd,gtvdicd_code,INT,22,0,0.0,22,NUMÉRICA (el cero es relleno de ancho 3),"sin colisiones (22 textos = 22 números); el texto se reconstruye con `lpad(col, 3, '0')`",
+saturn,smrprle,smrprle_camp_code,INT,9,0,0.0,9,NUMÉRICA (el cero es relleno de ancho 3),"sin colisiones (3 textos = 3 números); el texto se reconstruye con `lpad(col, 3, '0')`",Programas Academicos - VDP
+saturn,stvcamp,stvcamp_code,INT,9,0,0.0,9,NUMÉRICA (el cero es relleno de ancho 3),"sin colisiones (9 textos = 9 números); el texto se reconstruye con `lpad(col, 3, '0')`",
+saturn,stvterm,stvterm_acyr_code,INT,211,0,0.0,1,NUMÉRICA (el cero es relleno de ancho 4),"sin colisiones (77 textos = 77 números); el texto se reconstruye con `lpad(col, 4, '0')`",
+saturn,stvterm,stvterm_fa_proc_yr,INT,2,0,0.0,1,NUMÉRICA (el cero es relleno de ancho 4),"sin colisiones (2 textos = 2 números); el texto se reconstruye con `lpad(col, 4, '0')`",
+saturn,sorlcur,sorlcur_degc_code,INT,2120086,0,0.0,2120086,NUMÉRICA (el cero es relleno de ancho 6),"sin colisiones (7 textos = 7 números); el texto se reconstruye con `lpad(col, 6, '0')`",
+saturn,sgbstdn,sgbstdn_degc_code_1,INT,1080741,0,0.0,1080741,NUMÉRICA (el cero es relleno de ancho 6),"sin colisiones (7 textos = 7 números); el texto se reconstruye con `lpad(col, 6, '0')`",
+saturn,sorlcur,sorlcur_program,INT,2120086,0,0.0,893935,NUMÉRICA (el cero es relleno de ancho 6),"sin colisiones (982 textos = 982 números); el texto se reconstruye con `lpad(col, 6, '0')`",Estado Academico - VDP; Graduaciones - VDP; Planes Periodicos - VDP; Planes de Estudios - VDP; master_data
+saturn,shrdgmr,shrdgmr_degc_code,INT,626037,0,0.0,626037,NUMÉRICA (el cero es relleno de ancho 6),"sin colisiones (7 textos = 7 números); el texto se reconstruye con `lpad(col, 6, '0')`",formaciones academicas
+saturn,sgbstdn,sgbstdn_program_1,INT,1080741,0,0.0,451060,NUMÉRICA (el cero es relleno de ancho 6),"sin colisiones (978 textos = 978 números); el texto se reconstruye con `lpad(col, 6, '0')`",
+saturn,shrdgmr,shrdgmr_program,INT,626037,0,0.0,242615,NUMÉRICA (el cero es relleno de ancho 6),"sin colisiones (845 textos = 845 números); el texto se reconstruye con `lpad(col, 6, '0')`",formaciones academicas; master_data
+saturn,sibinst,sibinst_term_code_eff,INT,35759,0,0.0,35755,NUMÉRICA (el cero es relleno de ancho 6),"sin colisiones (4 textos = 4 números); el texto se reconstruye con `lpad(col, 6, '0')`",
+saturn,smrprle,smrprle_degc_code,INT,1025,0,0.0,1025,NUMÉRICA (el cero es relleno de ancho 6),"sin colisiones (7 textos = 7 números); el texto se reconstruye con `lpad(col, 6, '0')`",Programas Academicos - VDP
+saturn,stvmajr,stvmajr_sevis_equiv,INT,1561,0,0.0,719,NUMÉRICA (el cero es relleno de ancho 6),"sin colisiones (1410 textos = 1410 números); el texto se reconstruye con `lpad(col, 6, '0')`",
+banner_uc,r_sorlfos_alumno,sorlcur_program,INT,1000,0,0.0,384,NUMÉRICA (el cero es relleno de ancho 6),"sin colisiones (237 textos = 237 números); el texto se reconstruye con `lpad(col, 6, '0')`",Estado Academico - VDP; Planes Periodicos - VDP; master_data
+saturn,stvdegc,stvdegc_code,INT,9,0,0.0,9,NUMÉRICA (el cero es relleno de ancho 6),"sin colisiones (9 textos = 9 números); el texto se reconstruye con `lpad(col, 6, '0')`",Programas Academicos - VDP; formaciones academicas
+saturn,stvterm,stvterm_code,INT,211,0,0.0,1,NUMÉRICA (el cero es relleno de ancho 6),"sin colisiones (211 textos = 211 números); el texto se reconstruye con `lpad(col, 6, '0')`",Periodos Academicos - VDP
+saturn,shrtckn,shrtckn_seq_numb,INT,10458836,0,0.0,16472,NUMÉRICA (el origen mezcla formatos; se normaliza),"`1`, `01` y `001` representan el mismo número (101 textos → 87 números); en gold es INT",Secciones - VDP; transferencias_internas
+saturn,ssbsect,ssbsect_seq_numb,INT,182459,0,0.0,1310,NUMÉRICA (el origen mezcla formatos; se normaliza),"`1`, `01` y `001` representan el mismo número (116 textos → 100 números); en gold es INT",Cursos Dictados UC; Secciones - VDP
+uc_banner,pers,cod_param_230_tipo_salud,INT,245470,0,0.0,1,NUMÉRICA (el origen mezcla formatos; se normaliza),"`1`, `01` y `001` representan el mismo número (6 textos → 5 números); en gold es INT",
+uc_banner,unidad_academ,cod_param_356_bloqueo_bm,INT,56,0,0.0,1,NUMÉRICA (el origen mezcla formatos; se normaliza),"`1`, `01` y `001` representan el mismo número (3 textos → 2 números); en gold es INT",
+saturn,smrprle,smrprle_program,INT,1025,1,0.0976,212,NUMÉRICA con cuarentena,"1 valores no numéricos (0.0976 %): se registran como rechazo, no se pierden en silencio",Programas Academicos - VDP; formaciones academicas
+saturn,sprtele,sprtele_addr_seqno,INT,990812,37,0.0037,0,NUMÉRICA con cuarentena,"37 valores no numéricos (0.0037 %): se registran como rechazo, no se pierden en silencio",
+general,goremal,goremal_pidm,INT,794620,20,0.0025,0,NUMÉRICA con cuarentena,"20 valores no numéricos (0.0025 %): se registran como rechazo, no se pierden en silencio",Estudiantes_Personas - VDP
+uc_banner,pers,cod_pers,INT,488576,19,0.0039,0,NUMÉRICA con cuarentena,"19 valores no numéricos (0.0039 %): se registran como rechazo, no se pierden en silencio",Estudiantes_Personas - VDP; ref_personas
+saturn,spraddr,spraddr_pidm,INT,944724,12,0.0013,0,NUMÉRICA con cuarentena,"12 valores no numéricos (0.0013 %): se registran como rechazo, no se pierden en silencio",Estudiantes_Personas - VDP
+saturn,spraddr,spraddr_natn_code,INT,943080,11,0.0012,0,NUMÉRICA con cuarentena,"11 valores no numéricos (0.0012 %): se registran como rechazo, no se pierden en silencio",Estudiantes_Personas - VDP
+saturn,spbpers,spbpers_pidm,INT,487251,10,0.0021,0,NUMÉRICA con cuarentena,"10 valores no numéricos (0.0021 %): se registran como rechazo, no se pierden en silencio",Estudiantes_Personas - VDP; Graduaciones - VDP; formaciones academicas; master_data
+saturn,spraddr,spraddr_seqno,INT,944722,10,0.0011,0,NUMÉRICA con cuarentena,"10 valores no numéricos (0.0011 %): se registran como rechazo, no se pierden en silencio",Estudiantes_Personas - VDP
+saturn,spriden,spriden_pidm,INT,515663,10,0.0019,0,NUMÉRICA con cuarentena,"10 valores no numéricos (0.0019 %): se registran como rechazo, no se pierden en silencio",(Clone) Cursos Dictados UC; Cursos Dictados UC; Estudiantes_Personas - VDP; Graduaciones - VDP; Notas - VDP; Planes Periodicos - VDP; Planes de Estudios - VDP; Secciones - VDP; formaciones academicas; master_data; ref_personas
+saturn,spraddr,spraddr_cnty_code,INT,939928,8,0.0009,0,NUMÉRICA con cuarentena,"8 valores no numéricos (0.0009 %): se registran como rechazo, no se pierden en silencio",Estudiantes_Personas - VDP
+saturn,sprtele,sprtele_pidm,INT,990840,8,0.0008,0,NUMÉRICA con cuarentena,"8 valores no numéricos (0.0008 %): se registran como rechazo, no se pierden en silencio",Estudiantes_Personas - VDP
+uc_banner,pers,cod_param_77_vig,INT,488555,4,0.0008,0,NUMÉRICA con cuarentena,"4 valores no numéricos (0.0008 %): se registran como rechazo, no se pierden en silencio",
+buk,employees_job,monto_bruto,INT,129412,129376,99.9722,0,NUMÉRICA tras limpiar `$` y separador de miles,los no numéricos son símbolos de moneda o separadores (verificar),
+buk,employees_family_responsabilities,employee_rut,INT,409297,38704,9.4562,0,RUT: separar `rut` (dígitos) y `dv` (R10),RUT con dígito verificador (`K`),
+buk,employees_family_responsabilities,resp_rut,INT,391817,36690,9.3641,0,RUT: separar `rut` (dígitos) y `dv` (R10),RUT con dígito verificador (`K`),
+buk,employees_job,employee_rut,INT,129412,12108,9.3562,0,RUT: separar `rut` (dígitos) y `dv` (R10),RUT con dígito verificador (`K`),contratos; personas; ref_personas
+buk,employees,employee_rut,INT,112799,10624,9.4185,0,RUT: separar `rut` (dígitos) y `dv` (R10),RUT con dígito verificador (`K`),contratos; personas; ref_personas
+buk,employees_job,boss_rut,INT,103128,7550,7.321,0,RUT: separar `rut` (dígitos) y `dv` (R10),RUT con dígito verificador (`K`),contratos
+buk,current_job,employee_rut,INT,28456,2580,9.0666,0,RUT: separar `rut` (dígitos) y `dv` (R10),RUT con dígito verificador (`K`),contratos; personas; ref_personas
+uc_banner,pers,rut_cotizante,INT,147810,1422,0.962,0,RUT: separar `rut` (dígitos) y `dv` (R10),RUT con dígito verificador (`K`),
+buk,current_job,boss_rut,INT,13113,1109,8.4573,0,RUT: separar `rut` (dígitos) y `dv` (R10),RUT con dígito verificador (`K`),contratos
+buk,licence,medic_rut,INT,6544,519,7.9309,0,RUT: separar `rut` (dígitos) y `dv` (R10),RUT con dígito verificador (`K`),
+buk,accounting,rut_afp,INT,4867,472,9.698,0,RUT: separar `rut` (dígitos) y `dv` (R10),RUT con dígito verificador (`K`),
+buk,accounting,employee_rut,INT,4907,413,8.4165,0,RUT: separar `rut` (dígitos) y `dv` (R10),RUT con dígito verificador (`K`),
+buk,employees,copia_rut,INT,218,218,100.0,0,RUT: separar `rut` (dígitos) y `dv` (R10),RUT con dígito verificador (`K`),
+uc_banner,pers_direccion,rut,INT,697263,5,0.0007,0,RUT: separar `rut` (dígitos) y `dv` (R10),RUT con dígito verificador (`K`),
+buk,unions,rut,INT,9,1,11.1111,0,RUT: separar `rut` (dígitos) y `dv` (R10),RUT con dígito verificador (`K`),
+saturn,shrtckn,shrtckn_ptrm_code,INT,3809014,790581,20.7555,0,STRING,20.8 % de los valores trae letras: es un código,Secciones - VDP
+saturn,sfrstcr,sfrstcr_grde_code,DOUBLE,3856941,451360,11.7025,0,STRING,11.7 % de los valores trae letras: es un código,Notas - VDP
+saturn,spraddr,spraddr_street_line3,INT,317191,170654,53.8017,605,STRING,53.8 % de los valores trae letras: es un código,Estudiantes_Personas - VDP
+saturn,shrtrce,shrtrce_crse_numb,INT,333905,81905,24.5294,77426,STRING,24.5 % de los valores trae letras: es un código,Transferencias Externas - VDP
+saturn,shrtrcr,shrtrcr_trans_course_numbers,INT,271988,78245,28.7678,47694,STRING,28.8 % de los valores trae letras: es un código,
+saturn,sprtele,sprtele_phone_number,INT,990836,41001,4.138,50846,STRING,"teléfono (regla 1.6): solo dígitos y `+`, pero como texto",Estudiantes_Personas - VDP
+uc_banner,alumno,nro_bibl,INT,405449,25031,6.1736,7334,STRING,6.2 % de los valores trae letras: es un código,
+saturn,sorlcur,sorlcur_admt_code,INT,2120086,8297,0.3914,0,STRING,0.4 % de los valores trae letras: es un código,Planes de Estudios - VDP; master_data
+saturn,sgbstdn,sgbstdn_admt_code,INT,1080741,6952,0.6433,0,STRING,0.6 % de los valores trae letras: es un código,
+saturn,spraddr,spraddr_stat_code,INT,778748,1612,0.207,0,STRING,0.2 % de los valores trae letras: es un código,Estudiantes_Personas - VDP
+uc_banner,param,cod_param,INT,1660,154,9.2771,4,STRING,9.3 % de los valores trae letras: es un código,
+saturn,sprtele,sprtele_phone_area,INT,903825,51,0.0056,2,STRING,"teléfono (regla 1.6): solo dígitos y `+`, pero como texto",
+banner_uc,r_sorlfos_alumno,nro_bibl,DOUBLE,999,26,2.6026,4,STRING,2.6 % de los valores trae letras: es un código,
+general,gtvsdax,gtvsdax_internal_code_seqno,INT,374,6,1.6043,0,STRING,1.6 % de los valores trae letras: es un código,
+saturn,stvdres,stvdres_code,INT,532,0,0.0,107,STRING (código de carrera),decisión del usuario 2026-11-17: `id_carrera` y `cod_carrera` se conservan como texto con su cero (ancho 4); los VDP lo leen por `govsdav` (ya STRING) y publican `ID_CARRERA` con TRY_CAST,

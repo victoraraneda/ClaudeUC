@@ -1,0 +1,15 @@
+﻿esquema,objeto,columna,descripcion,sensibilidad_dato,origen_descripcion
+academico,estaciones_regionales,id_estacion_regional,Identificador de la Estación Regional UC,Normal,Especificación
+academico,estaciones_regionales,huella_registro,Huella (hash) calculada sobre las columnas de negocio del registro,Normal,Especificación
+academico,estaciones_regionales,rut_academico,"RUT del académico, sin DV",Personal,Especificación
+academico,estaciones_regionales,dv_academico,Dígito verificador del RUT del académico,Personal,Especificación
+academico,estaciones_regionales,nombre_estacion_regional,Nombre de la Estación Regional UC,Normal,Especificación
+academico,estaciones_regionales,rol_academico,Tipo de vínculo del académico con la estación (vocabulario controlado),Normal,Especificación
+academico,estaciones_regionales,vigencia_rol,Vigencia del rol (vocabulario controlado),Normal,Especificación
+academico,estaciones_regionales,fecha_inicio_rol,Fecha de inicio del rol en la estación,Normal,Especificación
+academico,estaciones_regionales,fecha_termino_rol,Fecha de término del rol en la estación,Normal,Especificación
+academico,estaciones_regionales,fuente_origen,Sistema de origen del registro,Normal,Especificación
+academico,estaciones_regionales,fecha_creacion,Fecha de creación del registro en Gold,Normal,Especificación
+academico,estaciones_regionales,fecha_actualizacion,Fecha de última actualización del registro en Gold,Normal,Especificación
+academico,estaciones_regionales,fecha_creacion_origen,Fecha de creación del registro en el sistema de origen,Normal,Especificación
+academico,estaciones_regionales,fecha_actualizacion_origen,Fecha de última actualización del registro en el sistema de origen,Normal,Especificación

@@ -1,0 +1,2 @@
+- [Databricks CLI: perfil DEFAULT](databricks-cli-perfil-default.md) — usar `-p DEFAULT`; cuerpo SQL por archivo
+- [Retomar sesión: leer planes/](retomar-sesion-leer-planes.md) — tras cierre brusco o sesión nueva, releer CLAUDE.md y planes/ por fecha

@@ -1,0 +1,203 @@
+﻿clasificacion_final,criterio,esquema,tabla,columna,largo_max,largo_promedio,largo_mediana,pct_filas_con_salto,presente_en
+CORTA,por largo medido,airtable_vri,dac_concursos_concursos,nombre_concurso,51,16.4,17,0.2,bronze
+CORTA,por largo medido,airtable_vri,dac_concursos_instrumentos,instrumento,43,16.0,12,2.6,bronze/silver
+CORTA,por largo medido,airtable_vri,dac_concursos_instrumentos,nombre_corto,43,10.5,7,2.1,bronze
+CORTA,por largo medido,airtable_vri,dac_concursos_postulaciones,curso,92,33.0,29,2.4,bronze
+CORTA,por largo medido,airtable_vri,dac_concursos_postulaciones,linea_min_cap,121,31.7,22,1.0,bronze
+CORTA,por largo medido,airtable_vri,dac_concursos_postulaciones,modalidad,146,34.8,22,100.0,bronze
+CORTA,decision usuario: aplanar con espacio,airtable_vri,dac_concursos_postulaciones,proyecto_nombres_er,2161,102.6,96,1.0,bronze
+CORTA,decision usuario: aplanar con espacio,airtable_vri,dac_concursos_postulaciones,titulo_del_proyecto,2111,56.9,46,1.0,bronze
+CORTA,por largo medido,airtable_vri,dac_concursos_proyectos,_if_observaciones_dac,1,1.0,1,100.0,bronze
+CORTA,por largo medido,airtable_vri,dac_concursos_proyectos,_if_observaciones_director_ua,1,1.0,1,100.0,bronze
+CORTA,por largo medido,airtable_vri,dac_concursos_proyectos,_if_observaciones_jefe_financiero,179,26.7,1,100.0,bronze
+CORTA,por largo medido,airtable_vri,dac_concursos_proyectos,cuenta_tp_fondos,45,14.5,11,1.9,bronze
+CORTA,propuesta por nombre (verificar),airtable_vri,dac_concursos_proyectos,name,452,93.5,84,1.3,bronze/silver
+CORTA,propuesta por nombre (verificar),airtable_vri,dinv_subinter_consolidado,_stacker_texto_organizaciones,775,51.1,32,0.0,bronze
+CORTA,propuesta por nombre (verificar),airtable_vri,dinv_subinter_consolidado,auxiliar_link_consolidado_instituciones,776,51.3,32,0.0,bronze
+CORTA,decision usuario: aplanar con espacio,airtable_vri,dinv_subinter_consolidado,ie_nombre,1058,15.8,14,0.2,bronze
+CORTA,propuesta por nombre (verificar),airtable_vri,dinv_subinter_consolidado,instrumento_original,217,46.1,36,0.0,bronze
+CORTA,por largo medido,airtable_vri,dinv_subinter_consolidado,ir_apellidos_texto_para_formulario_,22,12.6,13,0.0,bronze
+CORTA,por largo medido,airtable_vri,dinv_subinter_consolidado,ir_nombres_texto_para_formulario_,47,13.7,14,0.7,bronze
+CORTA,por largo medido,airtable_vri,dinv_subinter_consolidado,proyecto_centro,99,12.1,15,0.1,bronze
+CORTA,por largo medido,airtable_vri,dinv_subinter_consolidado,proyecto_centro_uc,157,12.7,15,0.3,bronze
+CORTA,propuesta por nombre (verificar),airtable_vri,dinv_subinter_consolidado,proyecto_nombre_actividad,396,39.7,9,1.0,bronze
+CORTA,propuesta por nombre (verificar),airtable_vri,dinv_subinter_consolidado,proyecto_nombre_publicacion,487,13.5,9,0.2,bronze
+CORTA,por largo medido,airtable_vri,dinv_subinter_consolidado,rut_ir,12,9.9,10,0.7,bronze
+CORTA,propuesta por nombre (verificar),airtable_vri,dinv_subinter_consolidado,titulo_del_proyecto,414,98.3,94,3.9,bronze/silver
+CORTA,propuesta por nombre (verificar),airtable_vri,dinv_subinter_instrumentos,name,230,48.7,39,0.4,bronze
+CORTA,propuesta por nombre (verificar),airtable_vri,dinv_subinter_instrumentos,nombre_completo,216,44.7,38,0.4,bronze/silver
+CORTA,por largo medido,airtable_vri,dinv_subinter_organizaciones,short,123,32.7,30,0.1,bronze
+CORTA,por largo medido,airtable_vri,dinv_subnac_gestion_organizaciones,short,123,31.8,29,0.1,bronze/silver
+CORTA,por largo medido,airtable_vri,dinv_subnac_gestion_postulaciones_proyectos,codigo_proyecto,14,8.5,8,0.0,bronze/silver
+CORTA,propuesta por nombre (verificar),airtable_vri,dinv_subnac_gestion_postulaciones_proyectos,institucion_interesada,870,9.5,9,0.1,bronze
+CORTA,por largo medido,airtable_vri,dinv_subnac_gestion_postulaciones_proyectos,ir_correo,74,18.0,17,0.0,bronze
+CORTA,por largo medido,airtable_vri,dinv_subnac_gestion_postulaciones_proyectos,ir_run,26,9.7,10,0.0,bronze
+CORTA,por largo medido,airtable_vri,dinv_subnac_gestion_postulaciones_proyectos,numero_postulacion,24,3.4,1,0.0,bronze
+CORTA,propuesta por nombre (verificar),airtable_vri,dinv_subnac_gestion_postulaciones_proyectos,proyecto_nombre_equipo,583,9.9,9,0.1,bronze
+CORTA,decision usuario: aplanar con espacio,airtable_vri,dinv_subnac_gestion_postulaciones_proyectos,proyecto_titulo,1063,111.0,107,2.9,bronze/silver
+CORTA,propuesta por nombre (verificar),airtable_vri,dinv_subnac_gestion_roles,folio_nombres,165,109.3,107,0.0,bronze/silver
+CORTA,por largo medido,airtable_vri,dinv_subnac_gestion_roles,resumen_adjudicado,118,75.9,73,0.0,bronze/silver
+CORTA,por largo medido,airtable_vri,dinv_subnac_gestion_roles,resumen_adjudicado_con_rol_vigente,118,78.5,79,0.0,bronze/silver
+CORTA,propuesta por nombre (verificar),airtable_vri,dtd_licencias_licencias,_up_front_fee_,506,13.3,9,2.7,bronze
+CORTA,por largo medido,airtable_vri,dtd_licencias_licencias,fecha_pago_up_front_fee,42,8.9,9,1.2,bronze
+CORTA,por largo medido,airtable_vri,dtd_licencias_licencias,otros_proyectos,126,27.2,19,100.0,bronze
+CORTA,por largo medido,airtable_vri,dtd_licencias_organizaciones,short,123,31.8,29,0.1,bronze
+CORTA,por largo medido,airtable_vri,dtd_patentes_patentes,email,46,17.5,17,0.1,bronze
+CORTA,propuesta por nombre (verificar),airtable_vri,dtd_patentes_patentes,examen_de_fondo_final_ano_mes_dia_,284,12.2,10,1.0,bronze
+CORTA,propuesta por nombre (verificar),airtable_vri,dtd_patentes_patentes,examen_de_fondo_texto_,284,11.8,6,1.3,bronze
+CORTA,por largo medido,airtable_vri,dtd_patentes_patentes,fecha_de_publicacion_texto_,24,11.7,8,0.5,bronze
+CORTA,por largo medido,airtable_vri,dtd_patentes_patentes,identificador_unico,16,15.0,15,0.2,bronze/silver
+CORTA,por largo medido,airtable_vri,dtd_patentes_patentes,inventor_es_2,88,24.8,23,0.2,bronze
+CORTA,por largo medido,airtable_vri,dtd_patentes_patentes,inventor_es_3,105,25.5,27,0.4,bronze
+CORTA,por largo medido,airtable_vri,dtd_patentes_patentes,inventor_es_4,112,25.0,23,0.2,bronze
+CORTA,por largo medido,airtable_vri,dtd_patentes_patentes,inventor_es_5,103,26.8,27,0.2,bronze
+CORTA,por largo medido,airtable_vri,dtd_patentes_patentes,inventor_es_6,90,30.5,31,0.3,bronze
+CORTA,por largo medido,airtable_vri,dtd_patentes_patentes,inventor_es_7,99,28.1,29,0.2,bronze
+CORTA,por largo medido,airtable_vri,dtd_patentes_patentes,n_de_solicitud,20,11.4,10,0.0,bronze/silver
+CORTA,por largo medido,airtable_vri,dtd_patentes_patentes,n_de_solicitud_copia,20,11.4,10,0.0,bronze
+CORTA,propuesta por nombre (verificar),airtable_vri,dtd_patentes_patentes,nombre_abreviado,281,34.0,29,0.0,bronze
+CORTA,por largo medido,airtable_vri,dtd_patentes_patentes,proxima_accion,147,25.5,21,2.8,bronze
+CORTA,propuesta por nombre (verificar),airtable_vri,dtd_patentes_patentes,titulo_o_materia_de_la_solicitud,587,144.5,118,0.0,bronze/silver
+CORTA,por largo medido,airtable_vri,dtd_patentes_patentes,vencimiento_ano_de_prioridad_final_ano_mes_dia_,16,13.6,15,0.3,bronze
+CORTA,por largo medido,airtable_vri,dtd_patentes_patentes,vencimiento_ano_de_prioridad_texto_,29,14.3,15,0.3,bronze
+CORTA,por largo medido,airtable_vri,dtd_patentes_registros_ddaa,comentarios,193,41.1,30,100.0,bronze
+CORTA,por largo medido,airtable_vri,dtd_patentes_registros_ddaa,comentarios_rectificaciones_,137,19.1,15,100.0,bronze
+CORTA,propuesta por nombre (verificar),airtable_vri,dtd_patentes_registros_ddaa,titulo_de_la_obra,297,67.7,63,0.3,bronze/silver
+CORTA,por largo medido,airtable_vri,dtd_patentes_registros_ddaa,unidad_academica_o_facultad_involucrada_historico,110,30.6,24,2.7,bronze
+CORTA,por largo medido,airtable_vri,dtd_patentes_variedades_vegetales_uc,ano_de_primer_contacto,5,4.1,4,6.0,bronze
+CORTA,por largo medido,airtable_vri,dtd_patentes_variedades_vegetales_uc,n_de_inscripcion,19,7.4,6,1.4,bronze/silver
+CORTA,por largo medido,airtable_vri,dtd_proyectos_adjudicados,apellido_nombre_director_alterno,91,13.3,14,5.0,bronze
+CORTA,por largo medido,airtable_vri,dtd_proyectos_adjudicados,aporte_del_fondo_para_uc_desarrollador_,25,8.9,11,0.4,bronze
+CORTA,por largo medido,airtable_vri,dtd_proyectos_adjudicados,codigo_agencia,31,10.1,10,3.8,bronze/silver
+CORTA,por largo medido,airtable_vri,dtd_proyectos_adjudicados,comentarios_convenios_tamara_,69,34.4,27,24.3,bronze
+CORTA,por largo medido,airtable_vri,dtd_proyectos_adjudicados,id_interno_para_cubo_de_datos,35,14.2,14,3.7,bronze
+CORTA,propuesta por nombre (verificar),airtable_vri,dtd_proyectos_adjudicados,id_proyecto,361,108.3,105,42.7,bronze
+CORTA,por largo medido,airtable_vri,dtd_proyectos_adjudicados,id_proyecto_respaldo,88,10.2,10,3.7,bronze
+CORTA,por largo medido,airtable_vri,dtd_proyectos_adjudicados,monto_subsidio_recibido_total,14,7.4,10,12.3,bronze
+CORTA,por largo medido,airtable_vri,dtd_proyectos_adjudicados,palabras_clave_del_proyecto,127,39.0,37,7.2,bronze/silver
+CORTA,propuesta por nombre (verificar),airtable_vri,dtd_proyectos_adjudicados,titulo_del_proyecto,348,95.4,93,40.1,bronze/silver
+CORTA,por largo medido,airtable_vri,dtd_proyectos_organizaciones,short,123,31.7,29,0.1,bronze
+CORTA,por largo medido,airtable_vri,dtd_proyectos_postulaciones,apellido_nombre_director_alterno,76,6.7,1,0.2,bronze
+CORTA,propuesta por nombre (verificar),airtable_vri,dtd_proyectos_postulaciones,aux_link_titulos,439,169.3,165,1.9,bronze
+CORTA,por largo medido,airtable_vri,dtd_proyectos_postulaciones,codigo_proyecto,28,9.6,9,4.6,bronze
+CORTA,por largo medido,airtable_vri,dtd_proyectos_postulaciones,director_otra_beneficiaria,54,23.7,23,6.7,bronze
+CORTA,por largo medido,airtable_vri,dtd_proyectos_postulaciones,n_certificado_etica_uc,31,11.4,9,0.3,bronze
+CORTA,por largo medido,airtable_vri,dtd_proyectos_postulaciones,personas_no_registradas_aun_en_base_de_datos,52,29.1,30,7.1,bronze
+CORTA,por largo medido,airtable_vri,dtd_proyectos_postulaciones,rut_director_alterno,46,1.9,1,0.0,bronze
+CORTA,propuesta por nombre (verificar),airtable_vri,dtd_proyectos_postulaciones,titulo_proyecto_,374,114.8,110,100.0,bronze
+CORTA,propuesta por nombre (verificar),airtable_vri,dtd_proyectos_postulaciones,titulos_sin_coma,372,113.6,109,1.9,bronze
+CORTA,por largo medido,airtable_vri,dtd_spinoff_organizaciones,short,123,31.7,29,0.1,bronze
+CORTA,por largo medido,airtable_vri,dtd_spinoff_spinoffs_uc,correo_y_telefono_gerente,39,25.1,25,5.3,bronze
+CORTA,por largo medido,airtable_vri,dtd_spinoff_spinoffs_uc,direccion_y_datos_contacto_empresa,134,51.9,53,52.2,bronze
+CORTA,por largo medido,airtable_vri,dtd_spinoff_spinoffs_uc,estado_tramitacion_de_la_proteccion,156,39.6,18,35.3,bronze
+CORTA,por largo medido,airtable_vri,dtd_spinoff_spinoffs_uc,fecha_solicitud_patente_derecho_de_autor,120,28.5,9,33.3,bronze
+CORTA,por largo medido,airtable_vri,dtd_spinoff_spinoffs_uc,investigador_es_uc_relacionado_s_,60,22.7,18,15.6,bronze
+CORTA,por largo medido,airtable_vri,dtd_spinoff_spinoffs_uc,nombre_gerente_o_persona_de_contacto,56,20.1,18,7.4,bronze
+CORTA,propuesta por nombre (verificar),airtable_vri,dtd_spinoff_spinoffs_uc,numero_de_solicitud_n_de_patente_registro_derecho_de_autor,728,98.8,18,36.8,bronze
+CORTA,por largo medido,airtable_vri,dtd_spinoff_spinoffs_uc,pais_solicitud_patente_derecho_de_autor,102,29.1,18,29.4,bronze
+CORTA,por largo medido,airtable_vri,dtd_spinoff_spinoffs_uc,sitio_web_,30,19.1,18,6.7,bronze
+CORTA,propuesta por nombre (verificar),airtable_vri,dtd_spinoff_spinoffs_uc,solicitudes_de_patente_incluidas_en_acuerdo_de_licencia_o_contrato_de_tt,219,36.8,18,21.1,bronze
+CORTA,por largo medido,airtable_vri,rcer_centros_y_estaciones_regionales_uc,rcer_cargo_contacto,57,28.3,20,44.4,bronze
+CORTA,por largo medido,airtable_vri,rcer_centros_y_estaciones_regionales_uc,rcer_contacto,29,19.0,14,62.5,bronze
+CORTA,por largo medido,airtable_vri,rcer_centros_y_estaciones_regionales_uc,rcer_correo_electronico_contacto,56,27.1,24,33.3,bronze
+CORTA,por largo medido,airtable_vri,rcer_centros_y_estaciones_regionales_uc,rcer_telefono_contacto,43,20.3,14,33.3,bronze
+LARGA,propuesta por nombre (verificar),airtable_vri,dac_concursos_concursos,_descripcion_,674,90.5,56,100.0,bronze
+LARGA,por largo medido,airtable_vri,dac_concursos_concursos,_stacker_ua_permitidas,275,243.0,265,100.0,bronze
+LARGA,por largo medido,airtable_vri,dac_concursos_concursos,texto_cupos_min_cap,1676,1676.0,1676,100.0,bronze
+LARGA,por largo medido,airtable_vri,dac_concursos_postulaciones,_articulacion_con_otras_iniciativas_,1640,903.9,844,35.7,bronze
+LARGA,propuesta por nombre (verificar),airtable_vri,dac_concursos_postulaciones,_necesita_documentos_uc_,420,101.8,76,4.5,bronze
+LARGA,por largo medido,airtable_vri,dac_concursos_postulaciones,actividades_estudiantes_postgrado,2658,285.2,159,100.0,bronze
+LARGA,por largo medido,airtable_vri,dac_concursos_postulaciones,actividades_estudiantes_pregrado,3284,335.7,186,100.0,bronze
+LARGA,por largo medido,airtable_vri,dac_concursos_postulaciones,actividades_postproduccion,1609,713.3,7,100.0,bronze
+LARGA,por largo medido,airtable_vri,dac_concursos_postulaciones,actividades_preproduccion,1553,695.7,7,100.0,bronze
+LARGA,por largo medido,airtable_vri,dac_concursos_postulaciones,actividades_produccion,1679,763.3,7,100.0,bronze
+LARGA,por largo medido,airtable_vri,dac_concursos_postulaciones,actores_externos,7067,1018.8,688,100.0,bronze
+LARGA,propuesta por nombre (verificar),airtable_vri,dac_concursos_postulaciones,adjudicaciones_a_concursos_previos,1297,187.8,83,100.0,bronze
+LARGA,por largo medido,airtable_vri,dac_concursos_postulaciones,aportes_o_resultados_esperados_del_proyecto,8118,1686.4,1365,77.3,bronze
+LARGA,por largo medido,airtable_vri,dac_concursos_postulaciones,bases_teoricas,31050,5796.1,4512,91.6,bronze
+LARGA,propuesta por nombre (verificar),airtable_vri,dac_concursos_postulaciones,bitacora_de_postulacion,1914,240.2,153,43.8,bronze
+LARGA,por largo medido,airtable_vri,dac_concursos_postulaciones,descripcion,18029,2865.7,2330,100.0,bronze
+LARGA,por largo medido,airtable_vri,dac_concursos_postulaciones,descripcion_breve_prototipo,310,179.8,278,100.0,bronze
+LARGA,por largo medido,airtable_vri,dac_concursos_postulaciones,descripcion_del_prototipo,2450,885.2,7,100.0,bronze
+LARGA,por largo medido,airtable_vri,dac_concursos_postulaciones,descripcion_otros_proyectos,7276,1007.8,599,100.0,bronze
+LARGA,por largo medido,airtable_vri,dac_concursos_postulaciones,especificacion_de_la_retribucion,10924,729.8,85,100.0,bronze
+LARGA,por largo medido,airtable_vri,dac_concursos_postulaciones,especificaciones_tecnicas,3313,645.0,583,53.2,bronze
+LARGA,propuesta por nombre (verificar),airtable_vri,dac_concursos_postulaciones,fab_lab,695,96.1,20,2.0,bronze
+LARGA,por largo medido,airtable_vri,dac_concursos_postulaciones,fuentes_de_cofinanciamiento,1671,482.9,371,30.8,bronze
+LARGA,por largo medido,airtable_vri,dac_concursos_postulaciones,interdisciplinariedad,7957,1488.1,1069,100.0,bronze
+LARGA,por largo medido,airtable_vri,dac_concursos_postulaciones,justificacion_de_excelencia,11735,2343.5,1893,100.0,bronze
+LARGA,por largo medido,airtable_vri,dac_concursos_postulaciones,metodologia,12369,2472.1,1974,89.8,bronze
+LARGA,por largo medido,airtable_vri,dac_concursos_postulaciones,metricas_de_evaluacion,6379,1059.1,718,100.0,bronze
+LARGA,por largo medido,airtable_vri,dac_concursos_postulaciones,motivacion,7082,2139.4,1859,82.1,bronze
+LARGA,por largo medido,airtable_vri,dac_concursos_postulaciones,objetivo_general,3980,313.9,237,100.0,bronze
+LARGA,por largo medido,airtable_vri,dac_concursos_postulaciones,objetivos_especificos,3399,713.0,619,100.0,bronze
+LARGA,por largo medido,airtable_vri,dac_concursos_postulaciones,oportunidades_de_desarrollo,3663,1679.0,7,100.0,bronze
+LARGA,por largo medido,airtable_vri,dac_concursos_postulaciones,plan_de_difusion,5303,1092.6,680,66.7,bronze
+LARGA,por largo medido,airtable_vri,dac_concursos_postulaciones,publico_objetivo,2803,885.5,7,100.0,bronze
+LARGA,por largo medido,airtable_vri,dac_concursos_postulaciones,referencias_bibliograficas,23540,2530.8,1297,100.0,bronze
+LARGA,por largo medido,airtable_vri,dac_concursos_postulaciones,referentes_en_chile,2658,1099.3,7,100.0,bronze
+LARGA,por largo medido,airtable_vri,dac_concursos_postulaciones,referentes_en_el_extranjero,3651,1212.0,7,100.0,bronze
+LARGA,por largo medido,airtable_vri,dac_concursos_postulaciones,resumen_del_proyecto,7652,1107.2,1123,100.0,bronze
+LARGA,por largo medido,airtable_vri,dac_concursos_postulaciones,situacion_actual_proyecto,5462,1948.0,7,100.0,bronze
+LARGA,por largo medido,airtable_vri,dac_concursos_postulaciones,trascendencia_o_aporte_del_proyecto_descripcion,5064,1682.0,1436,77.6,bronze
+LARGA,por largo medido,airtable_vri,dac_concursos_postulaciones,valor_agregado,5911,1704.3,7,100.0,bronze
+LARGA,por largo medido,airtable_vri,dac_concursos_postulaciones,vinculacion_vri,3912,785.8,482,44.4,bronze
+LARGA,por largo medido,airtable_vri,dac_concursos_proyectos,_if_descripcion_del_proyecto,13249,1698.7,1340,100.0,bronze
+LARGA,por largo medido,airtable_vri,dac_concursos_proyectos,_if_especificacion_de_documentos,3429,302.7,187,100.0,bronze
+LARGA,por largo medido,airtable_vri,dac_concursos_proyectos,_if_fundamentacion_motivacion_proyecto,4535,1420.3,1212,100.0,bronze
+LARGA,por largo medido,airtable_vri,dac_concursos_proyectos,_if_indicadores_de_medicion_de_resultados,4323,980.9,698,100.0,bronze
+LARGA,por largo medido,airtable_vri,dac_concursos_proyectos,_if_informe_ua,1340,1340.0,1340,100.0,bronze
+LARGA,por largo medido,airtable_vri,dac_concursos_proyectos,_if_logro_de_objetivos,6629,1360.2,992,100.0,bronze
+LARGA,por largo medido,airtable_vri,dac_concursos_proyectos,_if_observaciones_actuales,1247,328.3,185,100.0,bronze
+LARGA,por largo medido,airtable_vri,dac_concursos_proyectos,_if_observaciones_director_investigacion,1209,317.8,174,100.0,bronze
+LARGA,por largo medido,airtable_vri,dac_concursos_proyectos,_if_reflexion_final,1908,745.1,484,100.0,bronze
+LARGA,por largo medido,airtable_vri,dac_concursos_proyectos,_if_retribucion,3643,714.8,532,100.0,bronze
+LARGA,por largo medido,airtable_vri,dac_concursos_proyectos,_if_trascendencia_o_impacto_del_proyecto,5907,1162.7,973,100.0,bronze
+LARGA,por largo medido,airtable_vri,dac_concursos_proyectos,_if_vinculos_academicos_y_cooperacion_futura,2073,968.3,843,100.0,bronze
+LARGA,por largo medido,airtable_vri,dac_concursos_proyectos,bitacora_de_proyecto,2634,259.6,134,51.1,bronze
+LARGA,por largo medido,airtable_vri,dac_concursos_proyectos,informe_de_avance_objetivos_no_cumplidos,276,276.0,276,100.0,bronze
+LARGA,por largo medido,airtable_vri,dac_concursos_proyectos,informe_de_avance_resumen_del_proyecto,3465,2141.0,817,100.0,bronze
+LARGA,por largo medido,airtable_vri,dinv_subinter_consolidado,comentarios_formulario,2785,261.9,135,100.0,bronze
+LARGA,propuesta por nombre (verificar),airtable_vri,dinv_subinter_consolidado,observaciones,3109,52.8,24,0.1,bronze
+LARGA,propuesta por nombre (verificar),airtable_vri,dinv_subinter_consolidado,observaciones_registro_equipo,2285,90.6,56,33.9,bronze
+LARGA,propuesta por nombre (verificar),airtable_vri,dinv_subinter_consolidado,palabras_clave_del_proyecto,3541,60.1,52,7.8,bronze/silver
+LARGA,por largo medido,airtable_vri,dinv_subinter_consolidado,resumen_del_proyecto,28633,1234.6,1172,41.6,bronze/silver
+LARGA,propuesta por nombre (verificar),airtable_vri,dinv_subinter_organizaciones,observaciones,292,36.2,31,0.0,bronze
+LARGA,propuesta por nombre (verificar),airtable_vri,dinv_subinter_personas,proyectos_con_if_pendientes,743,226.7,191,14.6,bronze
+LARGA,propuesta por nombre (verificar),airtable_vri,dinv_subinter_personas,proyectos_con_if_pendientes_2025,533,215.5,199,11.5,bronze
+LARGA,por largo medido,airtable_vri,dinv_subinter_roles,clave_para_duplicados,382,212.1,216,0.1,bronze
+LARGA,propuesta por nombre (verificar),airtable_vri,dinv_subinter_roles,observacion_de_co_investigadores,208,32.7,22,11.5,bronze
+LARGA,por largo medido,airtable_vri,dinv_subnac_gestion_postulaciones_proyectos,proyecto_abstract,32185,2279.2,2005,100.0,bronze/silver
+LARGA,decision usuario: conservar saltos (observacion larga),airtable_vri,dtd_licencias_licencias,_royalty,2321,82.1,9,16.3,bronze
+LARGA,propuesta por nombre (verificar),airtable_vri,dtd_licencias_licencias,campo_de_aplicacion,239,22.3,11,9.3,bronze
+LARGA,propuesta por nombre (verificar),airtable_vri,dtd_licencias_licencias,condiciones_de_renovacion,253,15.3,10,61.7,bronze
+LARGA,propuesta por nombre (verificar),airtable_vri,dtd_licencias_licencias,derechos_otorgados,683,156.8,122,31.9,bronze
+LARGA,propuesta por nombre (verificar),airtable_vri,dtd_licencias_licencias,detalles_del_pago_de_compromisos_de_pi,847,54.5,9,6.4,bronze
+LARGA,decision usuario: conservar saltos (observacion larga),airtable_vri,dtd_licencias_licencias,observacion,606,40.3,2,12.5,bronze
+LARGA,propuesta por nombre (verificar),airtable_vri,dtd_licencias_licencias,tecnologia,303,66.8,63,7.3,bronze/silver
+LARGA,propuesta por nombre (verificar),airtable_vri,dtd_patentes_patentes,acciones_proyectadas,618,52.4,37,13.6,bronze
+LARGA,propuesta por nombre (verificar),airtable_vri,dtd_patentes_patentes,comentarios,674,70.8,64,6.0,bronze
+LARGA,decision usuario: conservar saltos (observacion larga),airtable_vri,dtd_patentes_patentes,costos_proxima_accion,932,68.6,13,17.2,bronze
+LARGA,propuesta por nombre (verificar),airtable_vri,dtd_patentes_patentes,detalle_historico_de_tramitacion,514,122.3,99,6.4,bronze
+LARGA,por largo medido,airtable_vri,dtd_patentes_patentes,formato_correo,594,455.3,451,100.0,bronze
+LARGA,por largo medido,airtable_vri,dtd_patentes_patentes,formato_correo_concedida,968,491.7,468,100.0,bronze
+LARGA,propuesta por nombre (verificar),airtable_vri,dtd_patentes_patentes,observaciones_beas_fecha_y_resultado_,584,50.4,37,0.8,bronze
+LARGA,propuesta por nombre (verificar),airtable_vri,dtd_patentes_registros_ddaa,autores_agrupados,623,130.4,90,0.2,bronze
+LARGA,propuesta por nombre (verificar),airtable_vri,dtd_patentes_registros_ddaa,autores_historicos,639,106.1,74,6.1,bronze
+LARGA,propuesta por nombre (verificar),airtable_vri,dtd_patentes_variedades_vegetales_uc,comentarios,267,52.9,46,57.0,bronze
+LARGA,propuesta por nombre (verificar),airtable_vri,dtd_patentes_variedades_vegetales_uc,comentarios_de_reunion,935,88.4,77,9.6,bronze
+LARGA,por largo medido,airtable_vri,dtd_patentes_variedades_vegetales_uc,detalle_historico_de_tramitacion,1171,496.8,279,84.6,bronze
+LARGA,propuesta por nombre (verificar),airtable_vri,dtd_proyectos_adjudicados,comentario_una_salud,863,95.8,54,4.6,bronze
+LARGA,por largo medido,airtable_vri,dtd_proyectos_adjudicados,resumen_del_proyecto,12652,1208.5,490,100.0,bronze/silver
+LARGA,propuesta por nombre (verificar),airtable_vri,dtd_proyectos_postulaciones,comentario,382,40.4,29,33.0,bronze
+LARGA,por largo medido,airtable_vri,dtd_proyectos_postulaciones,resumen_del_proyecto,12699,1245.7,629,15.4,bronze
+LARGA,propuesta por nombre (verificar),airtable_vri,dtd_spinoff_spinoffs_uc,estructura_de_la_propiedad,678,110.0,69,61.9,bronze
+LARGA,propuesta por nombre (verificar),airtable_vri,dtd_spinoff_spinoffs_uc,linea_de_negocios_principal,436,111.0,80,8.7,bronze
+LARGA,propuesta por nombre (verificar),airtable_vri,dtd_spinoff_spinoffs_uc,observaciones,566,147.5,90,9.1,bronze
+LARGA,propuesta por nombre (verificar),airtable_vri,dtd_spinoff_spinoffs_uc,otras_condiciones_acordadas_en_acuerdo_de_licencia_o_contrato_de_tt,1877,190.9,18,21.4,bronze
+LARGA,por largo medido,airtable_vri,dtd_spinoff_spinoffs_uc,proyectos_de_i_d_asociados_fondo_ano_codigo_,1645,341.9,49,52.6,bronze
+LISTA,decision usuario: aplanar con '; ' (verificar comas previas),airtable_vri,dac_concursos_postulaciones,palabras_clave,488,75.7,69,100.0,bronze
+LISTA,decision usuario: aplanar con '; ' (verificar comas previas),airtable_vri,dinv_subnac_gestion_postulaciones_proyectos,etica_observaciones,1760,27.8,18,100.0,bronze
+LISTA,decision usuario: aplanar con '; ' (verificar comas previas),airtable_vri,dinv_subnac_gestion_postulaciones_proyectos,proyecto_observaciones,1928,24.8,19,100.0,bronze
+LISTA,decision usuario: aplanar con '; ' (verificar comas previas),airtable_vri,dinv_subnac_gestion_postulaciones_proyectos,proyecto_palabras_claves,3542,51.5,47,100.0,bronze/silver
+LISTA,decision usuario: aplanar con '; ' (verificar comas previas),airtable_vri,dtd_licencias_licencias,tipos_de_reportes_a_solicitar,1144,88.2,42,100.0,bronze

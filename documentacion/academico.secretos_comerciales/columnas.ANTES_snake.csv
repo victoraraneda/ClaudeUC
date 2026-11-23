@@ -1,0 +1,12 @@
+﻿esquema,objeto,columna,descripcion,sensibilidad_dato,origen_descripcion
+academico,secretos_comerciales,referencia_interna_secreto,Identificador único del secreto comercial en Airtable VRIP.,Normal,Especificación
+academico,secretos_comerciales,huella_registro,"Hash de las columnas de negocio del registro, usado para detección de cambios.",Normal,Especificación
+academico,secretos_comerciales,rut_academico,RUT del académico asociado al secreto.,Personal,Especificación
+academico,secretos_comerciales,dv_academico,Dígito verificador del RUT del académico.,Personal,Especificación
+academico,secretos_comerciales,fecha_firma_secreto,Fecha de firma del acuerdo de secreto comercial.,Normal,Especificación
+academico,secretos_comerciales,fuente_origen,Sistema de origen del registro.,Normal,Especificación
+academico,secretos_comerciales,fecha_creacion,Fecha de creación del registro en Gold.,Normal,Especificación
+academico,secretos_comerciales,fecha_actualizacion,Fecha de última actualización del registro en Gold.,Normal,Especificación
+academico,secretos_comerciales,fecha_creacion_origen,Fecha de creación del registro en origen.,Normal,Especificación
+academico,secretos_comerciales,fecha_actualizacion_origen,Fecha de última actualización del registro en origen.,Normal,Especificación
+academico,secretos_comerciales,genero_investigador_principal,Género del investigador principal del secreto; se replica en todas las filas del mismo secreto.,Personal,Curada manualmente

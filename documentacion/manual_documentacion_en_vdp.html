@@ -1,0 +1,674 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Manual: documentar en Unity Catalog desde el VDP</title>
+<style>
+:root{
+  --bg:#f6f7f9; --panel:#ffffff; --ink:#1b2330; --muted:#5b6678; --line:#d9dee7;
+  --brand:#1f5fbf; --brand-soft:#e6efff; --ok:#17794a; --ok-soft:#e2f5ea; --warn:#9a6700; --warn-soft:#fff4d6;
+  --bad:#b42318; --bad-soft:#fde8e6; --info:#0b6b8a; --info-soft:#e0f3f9; --code:#0f1722; --code-ink:#e8edf5;
+  --shadow:0 1px 2px rgba(16,24,40,.06),0 2px 8px rgba(16,24,40,.05);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#0f141b; --panel:#171e28; --ink:#e7ecf3; --muted:#9aa7ba; --line:#2a3442;
+    --brand:#6ea8ff; --brand-soft:#17284a; --ok:#4cd08b; --ok-soft:#10301f; --warn:#f2b84b; --warn-soft:#332806;
+    --bad:#ff8a7e; --bad-soft:#3a1512; --info:#58c4e6; --info-soft:#0e2c36; --code:#0a0f16; --code-ink:#e8edf5;
+    --shadow:none;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0f141b; --panel:#171e28; --ink:#e7ecf3; --muted:#9aa7ba; --line:#2a3442;
+  --brand:#6ea8ff; --brand-soft:#17284a; --ok:#4cd08b; --ok-soft:#10301f; --warn:#f2b84b; --warn-soft:#332806;
+  --bad:#ff8a7e; --bad-soft:#3a1512; --info:#58c4e6; --info-soft:#0e2c36; --code:#0a0f16; --code-ink:#e8edf5; --shadow:none;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--brand)}
+code,pre,kbd{font-family:ui-monospace,SFMono-Regular,Consolas,Menlo,monospace;font-size:.9em}
+code{background:var(--brand-soft);color:var(--ink);padding:.1em .38em;border-radius:5px}
+.layout{display:grid;grid-template-columns:260px minmax(0,1fr);gap:0;max-width:1240px;margin:0 auto}
+nav.toc{position:sticky;top:0;align-self:start;height:100vh;overflow:auto;padding:24px 16px 24px 24px;border-right:1px solid var(--line)}
+nav.toc h2{font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0 0 10px}
+nav.toc a{display:block;color:var(--ink);text-decoration:none;padding:5px 8px;border-radius:7px;font-size:.92rem}
+nav.toc a:hover{background:var(--brand-soft)}
+nav.toc .grp{margin:14px 0 4px;font-size:.72rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+main{padding:28px 32px 80px;min-width:0}
+header.hero{background:linear-gradient(135deg,var(--brand-soft),var(--panel));border:1px solid var(--line);border-radius:16px;padding:26px 28px;box-shadow:var(--shadow)}
+header.hero h1{margin:0 0 6px;font-size:1.8rem;line-height:1.25}
+header.hero p{margin:6px 0;color:var(--muted)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.chip{display:inline-flex;align-items:center;gap:6px;border-radius:999px;padding:3px 11px;font-size:.82rem;border:1px solid var(--line);background:var(--panel)}
+.chip.ok{background:var(--ok-soft);color:var(--ok);border-color:transparent}
+.chip.warn{background:var(--warn-soft);color:var(--warn);border-color:transparent}
+.chip.bad{background:var(--bad-soft);color:var(--bad);border-color:transparent}
+.chip.info{background:var(--info-soft);color:var(--info);border-color:transparent}
+section{margin-top:44px;scroll-margin-top:16px}
+section>h2{font-size:1.45rem;margin:0 0 4px;padding-bottom:8px;border-bottom:2px solid var(--line)}
+section>h2 .n{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--brand);color:#fff;font-size:.9rem;margin-right:10px}
+h3{font-size:1.1rem;margin:26px 0 8px}
+p{margin:.6em 0}
+.lead{color:var(--muted);margin-top:8px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 18px;box-shadow:var(--shadow);margin:14px 0}
+.grid{display:grid;gap:14px}
+.g2{grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.g3{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.callout{border-left:4px solid var(--info);background:var(--info-soft);padding:12px 16px;border-radius:0 10px 10px 0;margin:14px 0}
+.callout.warn{border-color:var(--warn);background:var(--warn-soft)}
+.callout.bad{border-color:var(--bad);background:var(--bad-soft)}
+.callout.ok{border-color:var(--ok);background:var(--ok-soft)}
+.callout b.t{display:block;margin-bottom:2px}
+table{border-collapse:collapse;width:100%;font-size:.93rem;background:var(--panel)}
+.tw{overflow-x:auto;border:1px solid var(--line);border-radius:12px;margin:12px 0}
+th,td{padding:9px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{background:var(--brand-soft);font-weight:600;white-space:nowrap}
+tr:last-child td{border-bottom:0}
+.badge{display:inline-block;border-radius:6px;padding:1px 8px;font-size:.78rem;font-weight:600;font-family:ui-monospace,Consolas,monospace;white-space:nowrap}
+.b-ok{background:var(--ok-soft);color:var(--ok)} .b-warn{background:var(--warn-soft);color:var(--warn)}
+.b-bad{background:var(--bad-soft);color:var(--bad)} .b-info{background:var(--info-soft);color:var(--info)} .b-gray{background:var(--line);color:var(--ink)}
+.codewrap{position:relative;margin:10px 0}
+pre{margin:0;background:var(--code);color:var(--code-ink);padding:14px 16px;border-radius:10px;overflow:auto;line-height:1.5;white-space:pre}
+.copy{position:absolute;top:8px;right:8px;background:#ffffff1f;color:#fff;border:1px solid #ffffff40;border-radius:7px;padding:3px 10px;font-size:.76rem;cursor:pointer}
+.copy:hover{background:#ffffff38}
+.cm{color:#8fa3bf}
+.steps{counter-reset:s;list-style:none;padding:0;margin:14px 0}
+.steps>li{counter-increment:s;position:relative;margin:0 0 14px;padding:14px 16px 14px 62px;background:var(--panel);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow)}
+.steps>li::before{content:counter(s);position:absolute;left:16px;top:14px;width:32px;height:32px;border-radius:50%;background:var(--brand);color:#fff;display:grid;place-items:center;font-weight:700}
+.steps>li h4{margin:0 0 4px;font-size:1.02rem}
+.steps .who{float:right;font-size:.76rem;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:1px 9px;margin-left:8px}
+.tabs{display:flex;gap:8px;margin:18px 0 0;flex-wrap:wrap}
+.tabs button{border:1px solid var(--line);background:var(--panel);color:var(--ink);padding:9px 16px;border-radius:10px 10px 0 0;font:inherit;font-weight:600;cursor:pointer}
+.tabs button[aria-selected="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.tabpanel{border:1px solid var(--line);border-radius:0 12px 12px 12px;padding:6px 18px 12px;background:var(--bg)}
+.tabpanel[hidden]{display:none}
+figure{margin:14px 0;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px;box-shadow:var(--shadow)}
+figure svg{width:100%;height:auto;display:block}
+figcaption{font-size:.86rem;color:var(--muted);margin-top:8px}
+svg text{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;fill:var(--ink)}
+svg .box{fill:var(--panel);stroke:var(--line);stroke-width:1.5}
+svg .hi{fill:var(--brand-soft);stroke:var(--brand);stroke-width:2}
+svg .okb{fill:var(--ok-soft);stroke:var(--ok);stroke-width:1.5}
+svg .badb{fill:var(--bad-soft);stroke:var(--bad);stroke-width:1.5}
+svg .warnb{fill:var(--warn-soft);stroke:var(--warn);stroke-width:1.5}
+svg .ln{stroke:var(--muted);stroke-width:1.8;fill:none}
+svg .sm{font-size:12px;fill:var(--muted)} svg .md{font-size:14px} svg .lg{font-size:16px;font-weight:700}
+.mock{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--panel);margin:12px 0;box-shadow:var(--shadow)}
+.mock .bar{background:var(--line);padding:7px 12px;font-size:.8rem;color:var(--muted);display:flex;gap:8px;align-items:center}
+.mock .bar i{width:10px;height:10px;border-radius:50%;background:#98a2b3;display:inline-block}
+.mock .body{padding:12px 14px}
+.tag{display:inline-block;border:1px solid var(--line);border-radius:6px;padding:0 7px;font-size:.78rem;margin:0 3px 0 0;background:var(--bg)}
+.tag.p{background:var(--warn-soft);color:var(--warn);border-color:transparent}
+.tag.s{background:var(--bad-soft);color:var(--bad);border-color:transparent}
+.tag.n{background:var(--ok-soft);color:var(--ok);border-color:transparent}
+.diff{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:720px){.diff{grid-template-columns:1fr}}
+.cl{list-style:none;padding:0;margin:8px 0}
+.cl li{display:flex;gap:10px;align-items:flex-start;padding:6px 0;border-bottom:1px dashed var(--line)}
+.cl input{margin-top:6px;width:18px;height:18px}
+.nodes{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:8px 0}
+.node{border:1.5px solid var(--line);background:var(--panel);border-radius:10px;padding:7px 12px;font-size:.85rem}
+.node.src{border-color:var(--info)} .node.sql{border-color:var(--brand)} .node.fin{border:2px solid var(--ok);background:var(--ok-soft);font-weight:600}
+.arrow{color:var(--muted)}
+.themebtn{position:fixed;right:14px;bottom:14px;z-index:5;border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:999px;padding:8px 14px;cursor:pointer;box-shadow:var(--shadow)}
+@media(max-width:900px){.layout{grid-template-columns:1fr}nav.toc{position:static;height:auto;border-right:0;border-bottom:1px solid var(--line)}main{padding:20px 16px 70px}}
+@media print{nav.toc,.themebtn,.copy,.tabs{display:none}.layout{display:block}.tabpanel[hidden]{display:block}.card,.steps>li,figure{break-inside:avoid;box-shadow:none}}
+</style>
+</head>
+<body>
+<div class="layout">
+<nav class="toc" aria-label="Índice">
+  <h2>Manual</h2>
+  <a href="#resumen">Resumen en 1 minuto</a>
+  <div class="grp">Entender</div>
+  <a href="#como">1. Cómo funciona</a>
+  <a href="#roles">2. Quién hace qué</a>
+  <a href="#requisitos">3. Antes de empezar</a>
+  <a href="#tarea">4. La tarea de ClickUp</a>
+  <div class="grp">Hacer</div>
+  <a href="#rutas">5. Producto nuevo o antiguo</a>
+  <a href="#resultado">6. Leer el resultado</a>
+  <a href="#solo">7. Modo solo-documentar</a>
+  <a href="#cambios">8. Cambios y versiones</a>
+  <a href="#rollback">9. Volver atrás</a>
+  <div class="grp">Cuidar</div>
+  <a href="#frenos">10. Frenos de seguridad</a>
+  <a href="#prod">11. Producción</a>
+  <a href="#problemas">12. Problemas frecuentes</a>
+  <div class="grp">Referencia</div>
+  <a href="#casos">13. Dos casos reales</a>
+  <a href="#checklist">14. Checklist final</a>
+  <a href="#archivos">15. Archivos y glosario</a>
+</nav>
+
+<main>
+<header class="hero">
+  <h1>Documentar en Unity Catalog desde el VDP</h1>
+  <p>Manual instructivo para el analista: cómo crear <b>y</b> documentar un producto de datos Gold en una sola ejecución, ya sea un producto nuevo o uno que existe hace tiempo.</p>
+  <div class="chips">
+    <span class="chip info">Bloque v1.4</span>
+    <span class="chip ok">Probado en dev: estaciones_regionales y personas</span>
+    <span class="chip warn">Producción detenida hasta que Gobierno firme (sección 11)</span>
+    <span class="chip">Actualizado: 2026-11-23</span>
+  </div>
+</header>
+
+<section id="resumen">
+  <h2>Resumen en 1 minuto</h2>
+  <div class="grid g3">
+    <div class="card"><b>Qué cambia</b><p>Antes: se construía la tabla y, aparte, se documentaba a mano. Ahora el <b>último nodo del VDP</b> crea la tabla y, en la misma ejecución, escribe sus COMMENT y tags en Unity Catalog leyendo la tarea de ClickUp.</p></div>
+    <div class="card"><b>Dónde se escribe la documentación</b><p><b>En la tarea de ClickUp</b>, no en el VDP ni en el SQL. Si falta o está mal algo, se corrige en la tarea y se vuelve a ejecutar. El VDP solo lleva una copia aprobada de la spec.</p></div>
+    <div class="card"><b>Qué NO hace</b><p>No escribe en <code>*_prod</code>, no baja clasificaciones de sensibilidad por su cuenta, no inventa valores y no detiene la carga si la documentación falla: solo avisa.</p></div>
+  </div>
+  <div class="callout warn"><b class="t">Estado actual</b>El proceso está aprobado <b>solo para <code>gold_dev</code></b> (sentencia del consejo, 2026-11-23). No se lleva a producción hasta cumplir las condiciones B-1 a B-6 de la <a href="#prod">sección 11</a>.</div>
+  <h3>Las 6 acciones de siempre</h3>
+  <div class="nodes">
+    <span class="node">1. Tarea completa</span><span class="arrow">→</span>
+    <span class="node">2. Generar spec</span><span class="arrow">→</span>
+    <span class="node">3. Agregar bloque al VDP</span><span class="arrow">→</span>
+    <span class="node">4. Importar y ejecutar</span><span class="arrow">→</span>
+    <span class="node">5. Revisar avisos</span><span class="arrow">→</span>
+    <span class="node">6. Corregir en la tarea y repetir</span>
+  </div>
+</section>
+
+<section id="como">
+  <h2><span class="n">1</span>Cómo funciona</h2>
+  <p class="lead">Un solo flujo: la tarea de ClickUp alimenta al nodo final del VDP, que deja tres cosas: la tabla, la documentación en Unity Catalog y un registro de lo ocurrido.</p>
+  <figure>
+    <svg viewBox="0 0 900 330" role="img" aria-label="Flujo: tarea de ClickUp, VDP con bloque de documentación, tabla Gold, Unity Catalog, avisos y valores previos">
+      <defs><marker id="ar" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="currentColor" style="color:var(--muted)"/></marker></defs>
+      <rect class="box" x="20" y="120" width="190" height="90" rx="12"/>
+      <text class="lg" x="115" y="150" text-anchor="middle">Tarea ClickUp</text>
+      <text class="sm" x="115" y="172" text-anchor="middle">ficha + campos</text>
+      <text class="sm" x="115" y="190" text-anchor="middle">clasificaciones</text>
+      <line class="ln" x1="210" y1="165" x2="290" y2="165" marker-end="url(#ar)"/>
+      <text class="sm" x="250" y="152" text-anchor="middle">lee (solo GET)</text>
+      <rect class="hi" x="290" y="40" width="330" height="250" rx="14"/>
+      <text class="lg" x="455" y="66" text-anchor="middle">VDP del producto</text>
+      <rect class="box" x="310" y="84" width="130" height="34" rx="8"/><text class="md" x="375" y="106" text-anchor="middle">source</text>
+      <rect class="box" x="470" y="84" width="130" height="34" rx="8"/><text class="md" x="535" y="106" text-anchor="middle">sql / join…</text>
+      <line class="ln" x1="440" y1="101" x2="470" y2="101" marker-end="url(#ar)"/>
+      <line class="ln" x1="535" y1="118" x2="535" y2="140" marker-end="url(#ar)"/>
+      <rect class="okb" x="310" y="140" width="290" height="132" rx="10"/>
+      <text class="md" x="455" y="162" text-anchor="middle" style="font-weight:700">Nodo final (python)</text>
+      <text class="sm" x="455" y="184" text-anchor="middle">① crea / actualiza la tabla (MERGE)</text>
+      <text class="sm" x="455" y="204" text-anchor="middle">② lee la tarea y arma la spec</text>
+      <text class="sm" x="455" y="224" text-anchor="middle">③ frena rebajas · guarda valores previos</text>
+      <text class="sm" x="455" y="244" text-anchor="middle">④ aplica COMMENT y tags</text>
+      <text class="sm" x="455" y="262" text-anchor="middle">⑤ comprueba y registra</text>
+      <line class="ln" x1="620" y1="150" x2="690" y2="80" marker-end="url(#ar)"/>
+      <line class="ln" x1="620" y1="206" x2="690" y2="206" marker-end="url(#ar)"/>
+      <line class="ln" x1="620" y1="262" x2="690" y2="300" marker-end="url(#ar)"/>
+      <rect class="box" x="690" y="50" width="190" height="60" rx="10"/><text class="md" x="785" y="76" text-anchor="middle" style="font-weight:700">Tabla Gold</text><text class="sm" x="785" y="95" text-anchor="middle">gold_dev.&lt;dominio&gt;.&lt;tabla&gt;</text>
+      <rect class="box" x="690" y="176" width="190" height="60" rx="10"/><text class="md" x="785" y="202" text-anchor="middle" style="font-weight:700">Unity Catalog</text><text class="sm" x="785" y="221" text-anchor="middle">COMMENT + tags</text>
+      <rect class="box" x="690" y="262" width="190" height="56" rx="10"/><text class="md" x="785" y="286" text-anchor="middle" style="font-weight:700">Registro</text><text class="sm" x="785" y="304" text-anchor="middle">avisos + valores previos</text>
+    </svg>
+    <figcaption>Figura 1. El analista edita la tarea; el VDP hace el resto. El token de ClickUp vive en un secret scope de Databricks y no pasa por tu equipo.</figcaption>
+  </figure>
+  <h3>Qué pasa dentro de una ejecución</h3>
+  <ol>
+    <li><b>Carga:</b> el nodo final crea la tabla (primera vez) o hace MERGE (siguientes), como siempre.</li>
+    <li><b>Lectura:</b> consulta la tarea de ClickUp por su <code>task_id</code> (solo lectura) y la convierte en una spec: ficha del producto + una fila por columna.</li>
+    <li><b>Validación:</b> lo que no cumple el vocabulario, el snake_case o trae un RUT/correo en el texto <b>no se aplica</b> y queda como aviso.</li>
+    <li><b>Frenos y respaldo:</b> las rebajas de clasificación se bloquean; antes de cambiar algo se guarda el valor anterior y su sentencia de reversa.</li>
+    <li><b>Aplicación:</b> solo se emiten sentencias para lo que difiere (por eso repetir la ejecución da <b>0 sentencias</b>).</li>
+    <li><b>Comprobación y registro:</b> se relee Unity Catalog, se calcula el estado final y se escribe una fila en la tabla de avisos.</li>
+  </ol>
+  <div class="callout"><b class="t">Dev lee en vivo; prod usa lo aprobado</b>En <code>gold_dev</code> el nodo documenta con lo que dice la tarea <i>hoy</i>. En <code>gold_prod</code> aplicaría la <b>spec aprobada</b> que viaja dentro del VDP (<code>SPEC_APROBADA</code>) y solo avisaría si la tarea cambió después (<span class="badge b-warn">PENDIENTE_REAPROBACION</span>).</div>
+</section>
+
+<section id="roles">
+  <h2><span class="n">2</span>Quién hace qué</h2>
+  <div class="tw"><table>
+    <tr><th>Rol</th><th>Responsabilidad en este proceso</th></tr>
+    <tr><td><b>Analista (tú)</b></td><td>Completa la tarea de ClickUp, construye el VDP, agrega el bloque, ejecuta en dev, revisa los avisos y corrige la <b>tarea</b>. Redacta el commit; no hace push.</td></tr>
+    <tr><td><b>Coordinador de Gobierno</b></td><td>Revisa COMMENT y tags en UC, define <code>subdominio</code>, <b>firma la spec aprobada</b> y decide si una clasificación puede bajar.</td></tr>
+    <tr><td><b>Data Owner del producto</b></td><td>Resuelve incongruencias de contenido (p. ej. una columna declarada en la tarea que no existe en la tabla).</td></tr>
+    <tr><td><b>Ingeniería</b></td><td>Hace el push/paso a PROD, administra la cuenta de servicio de ClickUp y el módulo común del bloque, y decide permisos de las tablas de registro en prod.</td></tr>
+  </table></div>
+</section>
+
+<section id="requisitos">
+  <h2><span class="n">3</span>Antes de empezar</h2>
+  <ul class="cl" data-cl="req">
+    <li><input type="checkbox" id="r1"><label for="r1"><b>La tarea de ClickUp existe</b> en la lista <i>Productos base</i> y tienes su <code>task_id</code> (el código de la URL, p. ej. <code>86b8tqvf1</code>).</label></li>
+    <li><input type="checkbox" id="r2"><label for="r2"><b>La tarea sigue la plantilla</b> (sección 4): tabla de atributos, “¿Qué representa una fila?” y tabla de campos con clasificación.</label></li>
+    <li><input type="checkbox" id="r3"><label for="r3"><b>El VDP termina en el nodo final del equipo</b> (<code>fechas_gold</code> / <code>creacion_tabla</code>), con las marcas <code># ---------------- Entrada ----------------</code> y <code># ---------------- Salida del nodo ----------------</code>.</label></li>
+    <li><input type="checkbox" id="r4"><label for="r4"><b>El token de ClickUp está cargado</b> en el scope <code>ddc-doc-clickup</code>, clave <code>clickup_token</code> (hoy es un token personal temporal; se cambiará por una cuenta de servicio).</label></li>
+    <li><input type="checkbox" id="r5"><label for="r5"><b>CLI de Databricks</b> nueva en <code>C:\databricks_cli\databricks.exe</code>, perfil <code>DEFAULT</code>, sesión iniciada.</label></li>
+    <li><input type="checkbox" id="r6"><label for="r6"><b>Una carpeta de trabajo temporal</b> (p. ej. <code>trabajo\</code>) para exports. Los exports de notebooks pueden traer outputs con datos: se borra al terminar.</label></li>
+  </ul>
+  <div class="codewrap"><button class="copy" type="button">Copiar</button><pre><span class="cm"># Una vez por sesión de PowerShell</span>
+$env:DATABRICKS_CLI_DO_NOT_EXECUTE_NEWER_VERSION = "1"
+$db = "C:\databricks_cli\databricks.exe"
+Set-Location C:\Users\Victor\Downloads\Claude
+New-Item -ItemType Directory -Force trabajo | Out-Null</pre></div>
+  <div class="callout bad"><b class="t">Nunca</b>pegues el token en el chat, en un archivo del proyecto ni en una variable de este equipo. Solo vive en el secret scope.</div>
+</section>
+
+<section id="tarea">
+  <h2><span class="n">4</span>La tarea de ClickUp: la fuente de la documentación</h2>
+  <p class="lead">El lector solo extrae lo que está en estos bloques; todo lo demás de la tarea se descarta. Si un dato no está, queda vacío (no se inventa) y sale como aviso.</p>
+  <div class="mock"><div class="bar"><i></i><i></i><i></i><span>ClickUp · tarea de producto (ejemplo, sin datos)</span></div>
+  <div class="body">
+    <b>① Tabla de atributos</b>
+    <div class="tw"><table>
+      <tr><th>Atributo</th><th>Valor</th><th>Qué se hace con él</th></tr>
+      <tr><td>Descripción del producto</td><td>Tabla que registra…</td><td>COMMENT de la tabla (1.ª línea)</td></tr>
+      <tr><td>Objetivo del producto</td><td>Permitir a… </td><td>COMMENT: “Objetivo: …”</td></tr>
+      <tr><td>Dominio de datos</td><td>Académico</td><td>tag <code>dominio</code> → <code>academico</code></td></tr>
+      <tr><td>Subdominio</td><td><i>(opcional)</i></td><td>tag <code>subdominio</code> (hoy lo define Gobierno)</td></tr>
+      <tr><td>Data Owner · Data Steward del producto · Data Steward de origen</td><td>Roles</td><td>tags <code>data_owner</code>, <code>data_steward_*</code></td></tr>
+      <tr><td>Responsable técnico</td><td>correo (enlace mailto sirve)</td><td>tag <code>responsable_tecnico</code> (debe ser un correo)</td></tr>
+      <tr><td>Clasificación del producto</td><td>Interno</td><td>tag <code>clasificacion_producto</code></td></tr>
+    </table></div>
+    <b>② Texto “¿Qué representa una fila en esta tabla?”</b>
+    <p style="margin:4px 0 10px;color:var(--muted)">→ COMMENT: “Granularidad: …” (hasta “¿Qué SÍ entra…”).</p>
+    <b>③ Tabla “Tablas” (fuentes)</b> — <span style="color:var(--muted)">columnas: Nombre fuente · Sistema/Tipo de origen · Capa de ingesta</span>
+    <p style="margin:4px 0 10px;color:var(--muted)">→ COMMENT: “Fuentes: capa Silver: silver_dev.esquema.tabla, …” (se compone sola; con “Tabla (silver_dev.buk)” + nombre <code>employees</code> arma <code>silver_dev.buk.employees</code>).</p>
+    <b>④ Tabla de campos</b>
+    <div class="tw"><table>
+      <tr><th>Campo</th><th>Tipo</th><th>Descripción</th><th>Regla</th><th>Clasificación de sensibilidad<br><small>(o “Clasificación del dato”)</small></th></tr>
+      <tr><td><code>id_estacion_regional</code></td><td>STRING</td><td>Identificador de la estación…</td><td>…</td><td><span class="tag n">normal</span></td></tr>
+      <tr><td><code>rut_academico</code></td><td>STRING</td><td>RUT del académico…</td><td>…</td><td><span class="tag p">personal</span></td></tr>
+      <tr><td><code>sindicato</code></td><td>STRING</td><td>Sindicato al que pertenece…</td><td>…</td><td><span class="tag s">sensible</span></td></tr>
+    </table></div>
+  </div></div>
+  <h3>Vocabularios válidos (en la tarea se pueden escribir con mayúscula y tilde)</h3>
+  <div class="grid g3">
+    <div class="card"><b>Clasificación del producto</b><p><span class="tag n">publico</span><span class="tag p">interno</span><span class="tag s">confidencial</span><br><small>orden: publico &lt; interno &lt; confidencial</small></p></div>
+    <div class="card"><b>Sensibilidad de la columna</b><p><span class="tag n">normal</span><span class="tag p">personal</span><span class="tag s">sensible</span><br><small>orden: normal &lt; personal &lt; sensible</small></p></div>
+    <div class="card"><b>Reglas de texto</b><p>Dominio y subdominio en <code>snake_case</code>. Los textos <b>no pueden contener RUT ni correos</b> (si los traen, ese texto no se aplica).</p></div>
+  </div>
+  <div class="callout"><b class="t">Dos generaciones de plantilla</b>El lector entiende ambas: “Clasificación de sensibilidad” / “Sistema de origen” (la de <i>estaciones_regionales</i>) y “Clasificación del dato” / “Tipo de origen” (la de <i>personas</i>). Si usas una plantilla nueva, prueba primero con la herramienta de la sección 5 y revisa el resumen: si <code>ficha_vacia</code> trae campos que sí completaste, el lector no los está reconociendo.</div>
+</section>
+
+<section id="rutas">
+  <h2><span class="n">5</span>Paso a paso: producto nuevo o antiguo</h2>
+  <p class="lead">Los pasos 4 a 7 son comunes. Elige la pestaña según tu caso.</p>
+  <div class="mock"><div class="bar"><i></i><i></i><i></i><span>Lakeflow Designer · dónde queda el bloque</span></div><div class="body">
+    <div class="nodes">
+      <span class="node src">source: tablas Silver</span><span class="arrow">→</span>
+      <span class="node sql">sql: transformaciones</span><span class="arrow">→</span>
+      <span class="node sql">sql: selección de columnas</span><span class="arrow">→</span>
+      <span class="node fin">python: fechas_gold ← aquí se inserta el bloque</span>
+    </div>
+    <p style="margin:6px 0 0;color:var(--muted);font-size:.9rem">El resto del VDP no se toca. La herramienta modifica solo la celda del nodo python final.</p>
+  </div></div>
+
+  <div class="tabs" role="tablist">
+    <button role="tab" aria-selected="true" aria-controls="tp-nuevo" id="tb-nuevo">Producto NUEVO</button>
+    <button role="tab" aria-selected="false" aria-controls="tp-antiguo" id="tb-antiguo">Producto ANTIGUO</button>
+  </div>
+
+  <div class="tabpanel" role="tabpanel" id="tp-nuevo" aria-labelledby="tb-nuevo">
+  <ol class="steps">
+    <li><span class="who">Analista</span><h4>Completa la tarea de ClickUp</h4>
+      <p>Ficha, “¿Qué representa una fila?”, fuentes y la tabla de campos con la clasificación de <b>cada</b> columna. Estado recomendado: <code>spec gold</code> o posterior.</p></li>
+    <li><span class="who">Analista</span><h4>Construye el VDP en <code>Build</code></h4>
+      <p>Con el nodo final del equipo (<code>fechas_gold</code>): <code>COLUMNAS_GOLD</code>, <code>keys</code>, <code>table = "gold_dev.&lt;dominio&gt;.&lt;tabla&gt;"</code>. Prueba con vista previa o <code>DRY_RUN = True</code> (en ambos casos <b>no se escribe ni se documenta nada</b>).</p></li>
+    <li><span class="who">Analista</span><h4>Genera la spec desde la tarea</h4>
+      <p>La tabla aún no existe, así que <b>no</b> se pasa <code>--tabla</code>.</p>
+      <div class="codewrap"><button class="copy" type="button">Copiar</button><pre>python -I herramientas\doc_en_vdp\generar_spec_vivo.py `
+  --task-id &lt;ID_TAREA&gt; --salida trabajo\spec.json</pre></div>
+      <p>Revisa el resumen (ejemplo real, sin datos):</p>
+      <div class="mock"><div class="bar"><span>Resumen de la herramienta</span></div><div class="body"><pre style="background:transparent;color:var(--ink);padding:0">{
+ "estado_tarea": "doc",
+ "columnas_leidas": 14,
+ <b>"ficha_vacia": ["subdominio"]</b>,           <span class="cm">← se aplicará con aviso, es opcional</span>
+ "sensibilidad_por_valor": {"normal": 12, "personal": 2},
+ "descripcion_vacia": [],
+ "responsable_resuelto": true,
+ "hash": "78e9014aa777ddfa"                  <span class="cm">← huella de esta versión de la spec</span>
+}</pre></div></div>
+      <p><b>Qué mirar:</b> <code>columnas_leidas</code> = columnas esperadas · <code>ficha_vacia</code> solo con <code>subdominio</code> · <code>descripcion_vacia</code> vacía · <code>responsable_resuelto</code> en true.</p></li>
+    <li><span class="who">Analista</span><h4>Exporta el VDP y agrega el bloque</h4>
+      <div class="codewrap"><button class="copy" type="button">Copiar</button><pre>$ruta = "/Workspace/Productos_de_datos/Build/&lt;mi_producto&gt;.designer.ipynb"
+&amp; $db workspace export $ruta -p DEFAULT --format JUPYTER --file trabajo\original.ipynb
+
+python -I herramientas\doc_en_vdp\agregar_bloque.py `
+  --vdp trabajo\original.ipynb --salida trabajo\con_doc.ipynb --spec trabajo\spec.json `
+  --task-id &lt;ID_TAREA&gt; --secret-scope ddc-doc-clickup --secret-key clickup_token</pre></div>
+      <p>La herramienta valida la celda completa. Si dice <i>“patrón no soportado”</i>, el nodo final no tiene las marcas (ver sección 12).</p></li>
+    <li><span class="who">Analista</span><h4>Importa el VDP con el bloque</h4>
+      <div class="codewrap"><button class="copy" type="button">Copiar</button><pre>&amp; $db workspace import $ruta -p DEFAULT --file trabajo\con_doc.ipynb --format JUPYTER --overwrite</pre></div></li>
+    <li><span class="who">Analista</span><h4>Ejecuta: la primera corrida crea y documenta</h4>
+      <p>Botón <b>Ejecutar</b> del Designer (la vista previa no documenta), o como job serverless de una sola vez (JSON de la sección 7 sin parámetros).</p></li>
+    <li><span class="who">Analista</span><h4>Revisa el resultado</h4>
+      <p>Mira el estado y los avisos (sección 6). Si hay brechas, <b>corrige la tarea de ClickUp</b> y vuelve a ejecutar: el nodo lee en vivo en dev.</p></li>
+    <li><span class="who">Gobierno</span><h4>Revisión y firma</h4>
+      <p>Gobierno revisa COMMENT y tags en Unity Catalog. Cuando aprueba, se <b>regenera la spec</b> y se actualiza el bloque (sección 8) para que la spec aprobada viaje con el VDP. Anota el <code>hash</code> en el commit.</p></li>
+    <li><span class="who">Analista</span><h4>Entrega a Ingeniería</h4>
+      <p>VDP en <code>designer_data</code> (rama <code>dev</code>) + commit detallado con la skill <code>redactar-commit-paso-prod</code>. <b>Solo cuando se cumplan las condiciones de la sección 11.</b> Borra <code>trabajo\</code>.</p></li>
+  </ol></div>
+
+  <div class="tabpanel" role="tabpanel" id="tp-antiguo" aria-labelledby="tb-antiguo" hidden>
+  <ol class="steps">
+    <li><span class="who">Analista</span><h4>Mira el estado actual (solo lectura)</h4>
+      <p>¿La tabla existe en dev? ¿Existe en <code>gold_prod</code>? ¿La tarea de ClickUp sigue la plantilla? Si el producto <b>ya está en producción</b>, el VDP con bloque no debe ir a un commit de prod sin firma de Gobierno (caso <i>personas</i>).</p>
+      <div class="codewrap"><button class="copy" type="button">Copiar</button><pre><span class="cm">-- ¿existe en prod? (lectura de metadatos)</span>
+SELECT table_name, count(*) AS columnas
+FROM gold_prod.information_schema.columns
+WHERE table_schema = '&lt;esquema&gt;' AND table_name = '&lt;tabla&gt;' GROUP BY 1;</pre></div></li>
+    <li><span class="who">Analista</span><h4>Deja la tarea de ClickUp en plantilla</h4>
+      <p>Si la tarea está desactualizada (p. ej. faltan columnas o la clasificación), actualízala <b>antes</b>. El lector no adivina: solo documenta lo que la tarea dice.</p></li>
+    <li><span class="who">Analista</span><h4>Genera la spec comparando con la tabla real</h4>
+      <p>Aquí sí se pasa <code>--tabla</code>: la herramienta compara las columnas de la tarea con las de la tabla.</p>
+      <div class="codewrap"><button class="copy" type="button">Copiar</button><pre>python -I herramientas\doc_en_vdp\generar_spec_vivo.py `
+  --task-id &lt;ID_TAREA&gt; --tabla gold_dev.&lt;esquema&gt;.&lt;tabla&gt; --salida trabajo\spec.json</pre></div>
+      <div class="mock"><div class="bar"><span>Resumen: lo nuevo respecto de un producto nuevo</span></div><div class="body"><pre style="background:transparent;color:var(--ink);padding:0">"en_tarea_no_en_tabla": ["id_fondo_pension", "id_plan_salud"],  <span class="cm">← la tarea declara columnas que no existen</span>
+"en_tabla_no_en_tarea": []                                      <span class="cm">← columnas de la tabla sin documentar</span></pre></div></div>
+      <p><b>Decide con el Data Owner</b> qué hacer con cada diferencia: ajustar la tarea o completar la tabla. Si no se resuelve, igual se puede continuar: saldrán como <span class="badge b-warn">BRECHA</span>.</p></li>
+    <li><span class="who">Analista</span><h4>Exporta, agrega el bloque, importa</h4>
+      <p>Igual que en producto nuevo (pasos 4 y 5 de la otra pestaña). Guarda el <code>original.ipynb</code> hasta terminar: es tu respaldo del VDP sin bloque.</p></li>
+    <li><span class="who">Analista</span><h4>Primera ejecución recomendada: <code>doc_solo=true</code></h4>
+      <p>En un producto existente <b>no necesitas recargar los datos</b> solo para documentar. Con el modo solo-documentar el nodo documenta la tabla tal como está (sección 7). Evita sorpresas como filas eliminadas por el MERGE.</p>
+      <div class="callout warn"><b class="t">Si prefieres una corrida normal</b>Antes de ejecutar anota <code>count(*)</code> y avisa si cambia: una carga normal puede borrar filas que ya no están en Silver (le ocurrió a <i>estaciones_regionales</i>: 122 → 119).</div></li>
+    <li><span class="who">Analista</span><h4>Revisa qué se reemplazó</h4>
+      <p>La primera corrida suele aplicar muchas sentencias (COMMENT y tags nuevos). Todo lo que existía antes queda guardado en <code>documentacion_previo</code> con su sentencia de reversa (sección 9).</p></li>
+    <li><span class="who">Gobierno / Analista</span><h4>Firma, commit y limpieza</h4>
+      <p>Igual que en producto nuevo: Gobierno revisa y firma, se actualiza la spec aprobada, se redacta el commit y se borra <code>trabajo\</code>.</p></li>
+  </ol></div>
+</section>
+
+<section id="resultado">
+  <h2><span class="n">6</span>Leer el resultado</h2>
+  <p class="lead">Cada ejecución real deja <b>una fila</b> en <code>gold_dev.gobernanza.documentacion_avisos</code>. Es lo primero que se mira.</p>
+  <div class="codewrap"><button class="copy" type="button">Copiar</button><pre>SELECT fecha_hora, modo, estado, lectura_clickup, sentencias, avisos
+FROM gold_dev.gobernanza.documentacion_avisos
+WHERE tabla = 'gold_dev.&lt;esquema&gt;.&lt;tabla&gt;'
+ORDER BY fecha_hora DESC LIMIT 3;</pre></div>
+  <div class="mock"><div class="bar"><span>Ejemplo de resultado (personas, sin datos)</span></div><div class="body"><div class="tw" style="margin:0"><table>
+    <tr><th>fecha_hora</th><th>modo</th><th>estado</th><th>lectura</th><th>sent.</th><th>avisos</th></tr>
+    <tr><td>17:43</td><td>dev</td><td><span class="badge b-warn">APLICADO_CON_BRECHAS</span></td><td>OK</td><td>0</td><td>falta subdominio · columna declarada id_fondo_pension no existe · columna declarada id_plan_salud no existe</td></tr>
+    <tr><td>17:19</td><td>dev</td><td><span class="badge b-warn">APLICADO_CON_BRECHAS</span></td><td>OK</td><td>86</td><td>(mismos avisos) ← <i>primera corrida: 86 sentencias</i></td></tr>
+  </table></div></div></div>
+  <h3>Estados</h3>
+  <div class="tw"><table>
+    <tr><th>Estado</th><th>Qué significa</th><th>Qué hacer</th></tr>
+    <tr><td><span class="badge b-ok">APLICADO</span></td><td>Todo lo de la spec quedó aplicado y comprobado, sin avisos.</td><td>Nada.</td></tr>
+    <tr><td><span class="badge b-warn">APLICADO_CON_BRECHAS</span></td><td>Se aplicó, pero faltan datos o hubo algo no aplicable (ver avisos).</td><td>Leer los avisos y corregir la <b>tarea</b>.</td></tr>
+    <tr><td><span class="badge b-warn">APLICADO_SIN_LECTURA</span></td><td>No se pudo leer ClickUp; se usó la spec aprobada embebida.</td><td>Revisar token, scope y red (sección 12).</td></tr>
+    <tr><td><span class="badge b-bad">APLICADO_PARCIAL</span></td><td>Alguna sentencia falló o, tras aplicar, el estado real no coincide con la spec.</td><td>Ver <code>ERROR_SENTENCIA</code>/<code>VERIFICAR</code>; revisar permisos sobre la tabla y repetir.</td></tr>
+    <tr><td><span class="badge b-info">PENDIENTE_REAPROBACION</span></td><td>(Solo prod) la tarea cambió después de la aprobación; se aplicó la versión aprobada.</td><td>Avisar a Gobierno para re-aprobar.</td></tr>
+    <tr><td><span class="badge b-bad">ERROR_DOC</span></td><td>La documentación falló antes de poder aplicarse. <b>La carga de datos sí se hizo.</b></td><td>Leer el log <code>[doc][ERROR]</code> del job.</td></tr>
+  </table></div>
+  <h3>Avisos</h3>
+  <div class="tw"><table>
+    <tr><th>Aviso</th><th>Significa</th><th>Qué hacer</th></tr>
+    <tr><td><span class="badge b-warn">BRECHA</span></td><td>Dato faltante o no aplicable: subdominio vacío, columna sin descripción, valor fuera del vocabulario, columna declarada que no existe, no se pudo guardar el valor previo.</td><td>Completar o corregir en la tarea.</td></tr>
+    <tr><td><span class="badge b-bad">CRITICO</span></td><td>Columna de <b>nombre sensible</b> (rut, dv, nombre, correo, teléfono, dirección, nacimiento, género, sexo…) sin clasificación.</td><td>Clasificarla en la tarea <b>antes de seguir</b>. No se inventa un valor.</td></tr>
+    <tr><td><span class="badge b-warn">REBAJA_BLOQUEADA</span></td><td>La tarea intentó <b>bajar</b> una clasificación; se conservó la vigente.</td><td>Si es correcto, que Gobierno apruebe y se actualice la spec (secciones 8 y 10).</td></tr>
+    <tr><td><span class="badge b-gray">SIN_LECTURA</span></td><td>No se pudo leer la tarea (token, red, plantilla).</td><td>Sección 12.</td></tr>
+    <tr><td><span class="badge b-gray">ESTADO_TAREA</span></td><td>La tarea está en un estado anterior a <code>doc</code>. Se documenta igual.</td><td>Informativo.</td></tr>
+    <tr><td><span class="badge b-bad">ERROR_SENTENCIA</span></td><td>Una sentencia falló (permisos, nombre). Las demás se aplicaron.</td><td>Revisar permisos y repetir.</td></tr>
+    <tr><td><span class="badge b-bad">VERIFICAR</span></td><td>Tras aplicar, Unity Catalog no quedó como indica la spec.</td><td>Revisar permisos y repetir; si persiste, reportar.</td></tr>
+  </table></div>
+  <h3>Comprobar en Unity Catalog</h3>
+  <div class="diff">
+    <div class="mock"><div class="bar"><span>ANTES (tabla sin documentar)</span></div><div class="body">
+      <b>gold_dev.academico.estaciones_regionales</b><br><small style="color:var(--muted)">Sin descripción · sin tags</small>
+      <hr style="border:0;border-top:1px dashed var(--line)">
+      <div><code>rut_academico</code> <small style="color:var(--muted)">— sin comentario</small></div>
+      <div><code>rol_academico</code> <small style="color:var(--muted)">— sin comentario</small></div>
+    </div></div>
+    <div class="mock"><div class="bar"><span>DESPUÉS (una ejecución)</span></div><div class="body">
+      <b>gold_dev.academico.estaciones_regionales</b><br><small>Tabla que registra la participación…<br>Objetivo: … · Granularidad: … · Fuentes: capa Silver: …</small><br>
+      <span class="tag">dominio=academico</span><span class="tag">clasificacion_producto=interno</span><span class="tag">data_owner=…</span>
+      <hr style="border:0;border-top:1px dashed var(--line)">
+      <div><code>rut_academico</code> — RUT del académico… <span class="tag p">sensibilidad_dato=personal</span></div>
+      <div><code>rol_academico</code> — Rol del académico… <span class="tag n">sensibilidad_dato=normal</span></div>
+    </div></div>
+  </div>
+  <div class="codewrap"><button class="copy" type="button">Copiar</button><pre><span class="cm">-- columnas sin comentario (debería dar 0)</span>
+SELECT count(*) FROM gold_dev.information_schema.columns
+WHERE table_schema='&lt;esquema&gt;' AND table_name='&lt;tabla&gt;' AND (comment IS NULL OR comment='');
+
+<span class="cm">-- tags de la tabla y distribución de sensibilidad (conteos, sin datos)</span>
+SELECT tag_name, tag_value FROM gold_dev.information_schema.table_tags
+WHERE schema_name='&lt;esquema&gt;' AND table_name='&lt;tabla&gt;';
+SELECT tag_value, count(*) FROM gold_dev.information_schema.column_tags
+WHERE schema_name='&lt;esquema&gt;' AND table_name='&lt;tabla&gt;' AND tag_name='sensibilidad_dato' GROUP BY 1;</pre></div>
+  <div class="callout ok"><b class="t">Señal de que todo está bien</b>Una segunda ejecución da <b>0 sentencias</b> y el mismo estado. Esa es la prueba de que lo documentado coincide con la tarea.</div>
+</section>
+
+<section id="solo">
+  <h2><span class="n">7</span>Modo solo-documentar</h2>
+  <p class="lead">Para documentar (o re-documentar) sin cargar datos. Ideal para productos antiguos y para corregir la tarea y ver el efecto al instante.</p>
+  <div class="grid g2">
+    <div class="card"><b>Ejecución normal</b>
+      <div class="nodes"><span class="node">source</span><span class="arrow">→</span><span class="node">sql</span><span class="arrow">→</span><span class="node fin">carga (MERGE)</span><span class="arrow">→</span><span class="node fin">documenta</span></div>
+      <p>Lee Silver, transforma, hace MERGE y documenta. Siempre agrega una versión Delta (el MERGE).</p></div>
+    <div class="card"><b>Con <code>doc_solo=true</code></b>
+      <div class="nodes"><span class="node" style="opacity:.45;text-decoration:line-through">source</span><span class="arrow">→</span><span class="node" style="opacity:.45;text-decoration:line-through">sql</span><span class="arrow">→</span><span class="node fin">documenta</span></div>
+      <p>No lee ni transforma datos: los nodos anteriores no se ejecutan. <b>No cambia filas ni hace MERGE.</b> Solo si hay COMMENT nuevos puede aparecer una versión de metadatos; con 0 sentencias, ninguna.</p></div>
+  </div>
+  <p>Se activa con un <b>parámetro de ejecución</b> del job. Ejemplo (job de una sola vez):</p>
+  <div class="codewrap"><button class="copy" type="button">Copiar</button><pre>@'
+{"run_name": "solo documentar - &lt;producto&gt;",
+ "tasks": [{"task_key": "vdp",
+   "notebook_task": {"notebook_path": "/Workspace/Productos_de_datos/Build/&lt;mi_producto&gt;.designer.ipynb",
+                     "source": "WORKSPACE",
+                     "base_parameters": {"doc_solo": "true"}}}]}
+'@ | Set-Content -Encoding utf8 trabajo\job_solo_doc.json
+&amp; $db jobs submit --json "@trabajo\job_solo_doc.json" -p DEFAULT</pre></div>
+  <div class="callout"><b class="t">Condiciones</b>La tabla debe existir (si no, falla con un mensaje claro). No actúa en vista previa ni con <code>DRY_RUN = True</code>. Sin el parámetro, el VDP se comporta como siempre.</div>
+  <div class="mock"><div class="bar"><span>Cómo comprobar que no se cargó nada</span></div><div class="body"><pre style="background:transparent;color:var(--ink);padding:0"><span class="cm">-- antes y después: iguales si la documentación ya estaba al día (0 sentencias)</span>
+DESCRIBE HISTORY gold_dev.&lt;esquema&gt;.&lt;tabla&gt; LIMIT 1;        <span class="cm">← misma "version"</span>
+SELECT count(*), max(fecha_actualizacion) FROM gold_dev.&lt;esquema&gt;.&lt;tabla&gt;;</pre></div></div>
+</section>
+
+<section id="cambios">
+  <h2><span class="n">8</span>Cambios y versiones del bloque</h2>
+  <p class="lead">Un VDP que ya tiene el bloque no se vuelve a instrumentar con <code>agregar_bloque.py</code> (se negará). Se usa <code>actualizar_bloque.py</code>.</p>
+  <div class="grid g2">
+    <div class="card"><b>A. Gobierno aprobó cambios en la tarea</b><p>Regenera la spec y actualiza la copia aprobada que viaja en el VDP.</p>
+      <div class="codewrap"><button class="copy" type="button">Copiar</button><pre>python -I herramientas\doc_en_vdp\generar_spec_vivo.py `
+  --task-id &lt;ID&gt; --tabla gold_dev.&lt;esq&gt;.&lt;tabla&gt; --salida trabajo\spec_nueva.json
+&amp; $db workspace export $ruta -p DEFAULT --format JUPYTER --file trabajo\actual.ipynb
+python -I herramientas\doc_en_vdp\actualizar_bloque.py `
+  --vdp trabajo\actual.ipynb --salida trabajo\nuevo.ipynb --spec trabajo\spec_nueva.json
+&amp; $db workspace import $ruta -p DEFAULT --file trabajo\nuevo.ipynb --format JUPYTER --overwrite</pre></div></div>
+    <div class="card"><b>B. Salió una versión nueva del bloque</b><p>Mismo comando, <b>sin</b> <code>--spec</code>: conserva la spec aprobada que el VDP ya traía y cambia solo el código.</p>
+      <div class="codewrap"><button class="copy" type="button">Copiar</button><pre>python -I herramientas\doc_en_vdp\actualizar_bloque.py `
+  --vdp trabajo\actual.ipynb --salida trabajo\nuevo.ipynb</pre></div>
+      <p>Verás “Bloque actualizado: v1.4 → v1.x”. Cada VDP lleva su versión en <code>DOC_BLOQUE_VERSION</code>.</p></div>
+  </div>
+  <div class="callout warn"><b class="t">No edites el bloque a mano en el Designer</b>El código va dentro de un bloque con comillas triples: una edición manual puede romper el nodo (error de sintaxis al ejecutar). Las herramientas validan la celda completa antes de escribirla. Pasa lo mismo si el Designer regenera el nodo: vuelve a aplicar la herramienta.</div>
+  <div class="callout"><b class="t">Escribir el hash en el commit</b>Cada spec tiene una huella (<code>hash</code>). Anótala en el mensaje de commit: es lo que Gobierno aprobó.</div>
+</section>
+
+<section id="rollback">
+  <h2><span class="n">9</span>Volver atrás</h2>
+  <p class="lead">Antes de cambiar un COMMENT o un tag, el bloque guarda el valor anterior y la sentencia que lo restaura en <code>documentacion_previo</code> (se crea sola en la primera corrida que aplica cambios).</p>
+  <div class="mock"><div class="bar"><span>gold_dev.gobernanza.documentacion_previo (ejemplo)</span></div><div class="body"><div class="tw" style="margin:0"><table>
+    <tr><th>objeto</th><th>columna</th><th>elemento</th><th>valor_previo</th><th>rollback_sql</th></tr>
+    <tr><td>TABLA</td><td></td><td>comment</td><td><i>(vacío)</i></td><td><code>COMMENT ON TABLE … IS NULL</code></td></tr>
+    <tr><td>COLUMNA</td><td>rut_academico</td><td>tags</td><td>{"sensibilidad_dato": null}</td><td><code>ALTER TABLE … ALTER COLUMN … UNSET TAGS ('sensibilidad_dato')</code></td></tr>
+    <tr><td>COLUMNA</td><td>rol_academico</td><td>comment</td><td>Comentario viejo</td><td><code>COMMENT ON COLUMN … IS 'Comentario viejo'</code></td></tr>
+  </table></div></div></div>
+  <ol>
+    <li>Busca la corrida: <code>SELECT DISTINCT fecha_hora FROM gold_dev.gobernanza.documentacion_previo WHERE tabla = '…' ORDER BY 1 DESC;</code></li>
+    <li>Trae las sentencias de esa corrida: <code>SELECT rollback_sql FROM … WHERE tabla = '…' AND fecha_hora = TIMESTAMP '…';</code></li>
+    <li>Ejecútalas una por una (cada celda puede traer dos sentencias separadas por <code>;</code> y salto de línea). <b>Primero muéstralas y confirma</b>: son DDL.</li>
+    <li>Importante: si la tarea de ClickUp no cambió, la siguiente ejecución volverá a aplicar la documentación. Para revertir de forma duradera, corrige primero la tarea.</li>
+  </ol>
+</section>
+
+<section id="frenos">
+  <h2><span class="n">10</span>Frenos de seguridad</h2>
+  <h3>Una clasificación no baja por una edición de la tarea</h3>
+  <figure>
+    <svg viewBox="0 0 900 250" role="img" aria-label="Decisión: valor de la tarea frente al valor vigente">
+      <defs><marker id="ar2" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="currentColor" style="color:var(--muted)"/></marker></defs>
+      <rect class="box" x="10" y="95" width="190" height="62" rx="10"/><text class="md" x="105" y="122" text-anchor="middle" style="font-weight:700">Valor en la tarea</text><text class="sm" x="105" y="142" text-anchor="middle">vs. valor vigente en UC</text>
+      <line class="ln" x1="200" y1="126" x2="270" y2="126" marker-end="url(#ar2)"/>
+      <rect class="hi" x="270" y="86" width="190" height="80" rx="40"/><text class="md" x="365" y="122" text-anchor="middle" style="font-weight:700">¿es más bajo?</text><text class="sm" x="365" y="140" text-anchor="middle">normal &lt; personal &lt; sensible</text>
+      <line class="ln" x1="460" y1="106" x2="560" y2="46" marker-end="url(#ar2)"/><text class="sm" x="515" y="62">no (igual o más alto)</text>
+      <rect class="okb" x="560" y="18" width="320" height="56" rx="10"/><text class="md" x="720" y="42" text-anchor="middle" style="font-weight:700">Se aplica</text><text class="sm" x="720" y="60" text-anchor="middle">subir o mantener siempre se permite</text>
+      <line class="ln" x1="460" y1="146" x2="560" y2="126" marker-end="url(#ar2)"/><text class="sm" x="508" y="150">sí</text>
+      <rect class="box" x="560" y="96" width="190" height="58" rx="10"/><text class="md" x="655" y="120" text-anchor="middle">¿la spec APROBADA</text><text class="md" x="655" y="138" text-anchor="middle">ya trae ese valor?</text>
+      <line class="ln" x1="750" y1="112" x2="790" y2="96" marker-end="url(#ar2)"/><text class="sm" x="768" y="94">sí</text>
+      <rect class="okb" x="790" y="76" width="100" height="40" rx="8"/><text class="md" x="840" y="101" text-anchor="middle">Se aplica</text>
+      <line class="ln" x1="655" y1="154" x2="655" y2="190" marker-end="url(#ar2)"/><text class="sm" x="665" y="176">no</text>
+      <rect class="badb" x="540" y="190" width="340" height="50" rx="10"/><text class="md" x="710" y="212" text-anchor="middle" style="font-weight:700">REBAJA_BLOQUEADA</text><text class="sm" x="710" y="230" text-anchor="middle">se conserva el valor vigente y se avisa</text>
+    </svg>
+    <figcaption>Figura 2. Para bajar una clasificación debe estar ya en la spec aprobada (es decir, firmada por Gobierno).</figcaption>
+  </figure>
+  <h3>Otros frenos que trabajan por ti</h3>
+  <div class="tw"><table>
+    <tr><th>Freno</th><th>Efecto</th></tr>
+    <tr><td>Solo vocabulario válido</td><td>Un valor fuera de <code>publico/interno/confidencial</code> o <code>normal/personal/sensible</code> no se aplica.</td></tr>
+    <tr><td>Escáner de datos personales</td><td>Un texto con RUT (con guion) o correo no se aplica y sale como aviso.</td></tr>
+    <tr><td>Sin invención</td><td>Un campo ausente conserva el valor vigente. Una columna sin clasificar <b>no</b> hereda la de la tabla.</td></tr>
+    <tr><td>La documentación no rompe la carga</td><td>Si falla, la tabla igual quedó cargada; el fallo queda registrado (<span class="badge b-bad">ERROR_DOC</span>).</td></tr>
+    <tr><td>Nada en vista previa ni <code>DRY_RUN</code></td><td>Solo una ejecución real documenta.</td></tr>
+    <tr><td>Nada en <code>*_prod</code> desde aquí</td><td>El paso a producción lo hace Ingeniería.</td></tr>
+  </table></div>
+</section>
+
+<section id="prod">
+  <h2><span class="n">11</span>Producción</h2>
+  <div class="callout bad"><b class="t">Detenido</b>La sentencia del consejo (2026-11-23) aprueba el proceso para dev y <b>detiene producción</b> hasta cumplir lo siguiente. Hoy <code>gold_prod.funcionario.personas</code> ya existe: <b>no incluyas el VDP con bloque en un commit de prod</b> sin la firma de Gobierno.</div>
+  <div class="tw"><table>
+    <tr><th>Condición</th><th>Qué falta</th><th>Quién</th></tr>
+    <tr><td><b>B-1</b> Aprobación real</td><td>La spec aprobada debe generarse cuando Gobierno <b>firma</b>, con su hash registrado fuera de ClickUp y en el commit. Hoy sale de la misma lectura que se compara.</td><td>Gobierno + analista</td></tr>
+    <tr><td><b>B-2</b> Fallos y estados</td><td><span class="chip ok">Hecho</span> (v1.1)</td><td>—</td></tr>
+    <tr><td><b>B-3</b> Freno de rebajas y valor previo</td><td><span class="chip ok">Hecho</span> (v1.2)</td><td>—</td></tr>
+    <tr><td><b>B-4</b> Sin simulación + versión + módulo común</td><td>Simulación retirada y versión incluida (v1.3). <b>Falta el módulo común</b> en lugar de copiar el código en cada VDP.</td><td>Ingeniería + analista</td></tr>
+    <tr><td><b>B-5</b> Credenciales y tablas de registro de prod</td><td>Cuenta de servicio de ClickUp (se cierra el token personal), tablas de avisos y valores previos en prod con permisos y retención.</td><td>Ingeniería</td></tr>
+    <tr><td><b>B-6</b> Solo-documentar</td><td><span class="chip ok">Hecho</span> (v1.4)</td><td>—</td></tr>
+  </table></div>
+  <h3>Cómo se comportará en prod</h3>
+  <div class="grid g2">
+    <div class="card"><b>El modo sale del catálogo</b><p>Si la tabla está en un catálogo <code>*_prod</code>, el bloque usa <b>la spec aprobada embebida</b>. Si la tarea cambió después, aplica lo aprobado y avisa <span class="badge b-info">PENDIENTE_REAPROBACION</span>.</p></div>
+    <div class="card"><b>Qué entrega el analista</b><p>VDP en <code>designer_data</code> (rama <code>dev</code>) con la spec aprobada y su hash, más el commit detallado (skill <code>redactar-commit-paso-prod</code>). No hace push.</p></div>
+  </div>
+</section>
+
+<section id="problemas">
+  <h2><span class="n">12</span>Problemas frecuentes</h2>
+  <div class="tw"><table>
+    <tr><th>Síntoma</th><th>Causa probable</th><th>Qué hacer</th></tr>
+    <tr><td><i>“patrón no soportado”</i> / <i>“No se encontró un nodo python con la marca de salida”</i></td><td>El nodo final no es el del equipo (sin las marcas Entrada/Salida), por ejemplo un nodo <code>output</code> estándar o uno antiguo.</td><td>Llevar el VDP al patrón del equipo (<code>fechas_gold</code>) y volver a intentar. Hoy no se instrumentan otros nodos.</td></tr>
+    <tr><td><i>“El nodo ya tiene el bloque”</i></td><td>Ya fue instrumentado.</td><td>Usar <code>actualizar_bloque.py</code> (sección 8).</td></tr>
+    <tr><td><code>SyntaxError</code> al ejecutar tras importar</td><td>Se editó el bloque a mano o se rompió el docstring del nodo.</td><td>Reimportar el VDP generado por la herramienta (valida con <code>ast.parse</code>); no editar el bloque.</td></tr>
+    <tr><td>Estado <span class="badge b-warn">APLICADO_SIN_LECTURA</span></td><td>El token no existe en el scope, venció, falta salida de red, o la tarea no sigue la plantilla.</td><td>Lee el aviso <code>SIN_LECTURA</code> (trae el tipo de error). Verifica scope/clave y que el token siga vigente.</td></tr>
+    <tr><td>No aparece fila de avisos</td><td>Corrió en vista previa, con <code>DRY_RUN = True</code>, o el nodo no tiene <code>DOC_ACTIVA = True</code>.</td><td>Ejecutar de verdad (botón Ejecutar o job).</td></tr>
+    <tr><td>Muchos <span class="badge b-warn">BRECHA</span> “columna X sin definición en la spec”</td><td>La tarea no lista esa columna.</td><td>Agregarla a la tabla de campos de la tarea.</td></tr>
+    <tr><td><span class="badge b-bad">CRITICO</span> en <code>rut_*</code> o <code>dv_*</code></td><td>Columna sensible sin clasificar en la tarea.</td><td>Clasificarla (normalmente <code>personal</code>) en la tarea y repetir.</td></tr>
+    <tr><td><span class="badge b-bad">VERIFICAR</span> / <span class="badge b-bad">ERROR_SENTENCIA</span></td><td>Falta de permisos para COMMENT/SET TAGS sobre la tabla, o un nombre inválido.</td><td>Confirmar que tu usuario es propietario/administra la tabla y repetir con <code>doc_solo</code>.</td></tr>
+    <tr><td><code>doc_solo</code> falla: “la tabla … no existe”</td><td>Primera vez, sin cargar.</td><td>Hacer una ejecución normal una vez.</td></tr>
+    <tr><td>El estado dice <span class="badge b-warn">REBAJA_BLOQUEADA</span> pero la baja es correcta</td><td>La spec aprobada del VDP aún trae el valor alto.</td><td>Gobierno aprueba → regenerar spec → <code>actualizar_bloque.py --spec</code> (sección 8).</td></tr>
+    <tr><td>La carga borró filas</td><td>El MERGE elimina lo que ya no está en Silver (no es la documentación).</td><td>Es el comportamiento normal del VDP; para documentar sin recargar, <code>doc_solo</code>.</td></tr>
+  </table></div>
+</section>
+
+<section id="casos">
+  <h2><span class="n">13</span>Dos casos reales (dev, 2026-11-23)</h2>
+  <div class="grid g2">
+    <div class="card"><b>Producto nuevo: <code>academico.estaciones_regionales</code></b>
+      <ul><li>Tarea con plantilla “generación 1”; estado <code>doc</code>.</li>
+      <li>14 columnas leídas (12 normal, 2 personal); hash <code>78e9014aa777ddfa</code>.</li>
+      <li>1.ª ejecución con el bloque: COMMENT de tabla aplicado; la repetición dio <b>0 sentencias</b>.</li>
+      <li>Aviso esperado: falta <code>subdominio</code> → <span class="badge b-warn">APLICADO_CON_BRECHAS</span>.</li>
+      <li><b>Lección:</b> el MERGE de esa re-ejecución eliminó 3 filas (122 → 119) que ya no estaban en Silver. Por eso existe <code>doc_solo</code>.</li></ul></div>
+    <div class="card"><b>Producto antiguo: <code>funcionario.personas</code></b>
+      <ul><li>Tarea con plantilla “generación 2” (“Clasificación del dato”, “Tipo de origen”).</li>
+      <li>44 columnas leídas (13 normal · 28 personal · 3 sensible); 42 existen en la tabla.</li>
+      <li>1.ª ejecución: <b>86 sentencias</b> (42/42 columnas comentadas, 7 tags de tabla); la repetición, 0. Filas: 26.158 antes y después.</li>
+      <li>Avisos: falta <code>subdominio</code>; <code>id_fondo_pension</code> e <code>id_plan_salud</code> están en la tarea y no en la tabla.</li>
+      <li><b>Lección:</b> la tabla ya existe en <code>gold_prod</code>, así que su VDP con bloque no va a prod sin firma de Gobierno.</li></ul></div>
+  </div>
+  <div class="callout ok"><b class="t">Prueba del solo-documentar (v1.4)</b>En ambos productos, con <code>doc_solo=true</code>: mismas filas, misma <code>fecha_actualizacion</code> y la última versión Delta no cambió (36 y 186; ambos con 0 sentencias), pero se registró la fila de avisos.</div>
+</section>
+
+<section id="checklist">
+  <h2><span class="n">14</span>Checklist final (puedes marcarla)</h2>
+  <div class="grid g2">
+    <div class="card"><b>Antes de ejecutar</b>
+      <ul class="cl" data-cl="pre">
+        <li><input type="checkbox" id="c1"><label for="c1">La tarea de ClickUp tiene la plantilla completa y todas las columnas con clasificación.</label></li>
+        <li><input type="checkbox" id="c2"><label for="c2">El resumen de <code>generar_spec_vivo</code> no trae <code>ficha_vacia</code> inesperada ni descripciones vacías.</label></li>
+        <li><input type="checkbox" id="c3"><label for="c3">Hice respaldo del VDP original (<code>original.ipynb</code>).</label></li>
+        <li><input type="checkbox" id="c4"><label for="c4">Si el producto ya existe, anoté <code>count(*)</code> y decidí si uso <code>doc_solo</code>.</label></li>
+      </ul></div>
+    <div class="card"><b>Después de ejecutar</b>
+      <ul class="cl" data-cl="post">
+        <li><input type="checkbox" id="c5"><label for="c5">Leí el estado y los avisos de la última fila.</label></li>
+        <li><input type="checkbox" id="c6"><label for="c6">Columnas sin comentario = 0; tags de tabla presentes.</label></li>
+        <li><input type="checkbox" id="c7"><label for="c7">La segunda ejecución da 0 sentencias.</label></li>
+        <li><input type="checkbox" id="c8"><label for="c8">Registré en la bitácora lo que se escribió y el hash de la spec.</label></li>
+        <li><input type="checkbox" id="c9"><label for="c9">Borré la carpeta <code>trabajo\</code> (exports con posibles outputs).</label></li>
+      </ul></div>
+    <div class="card"><b>Antes de pedir paso a producción</b>
+      <ul class="cl" data-cl="prod">
+        <li><input type="checkbox" id="c10"><label for="c10">Gobierno revisó COMMENT y tags y <b>firmó</b> la spec (hash en el commit).</label></li>
+        <li><input type="checkbox" id="c11"><label for="c11">Las condiciones B-1 a B-6 de la sección 11 están cumplidas.</label></li>
+        <li><input type="checkbox" id="c12"><label for="c12">Verifiqué si el producto ya existe en <code>gold_prod</code> y qué contiene.</label></li>
+        <li><input type="checkbox" id="c13"><label for="c13">El commit está redactado con la skill (no hago push).</label></li>
+      </ul></div>
+  </div>
+</section>
+
+<section id="archivos">
+  <h2><span class="n">15</span>Archivos y glosario</h2>
+  <div class="tw"><table>
+    <tr><th>Archivo (carpeta <code>herramientas\doc_en_vdp\</code>)</th><th>Para qué sirve</th></tr>
+    <tr><td><code>generar_spec_vivo.py</code></td><td>Lee la tarea de ClickUp desde Databricks y genera <code>spec.json</code> + resumen.</td></tr>
+    <tr><td><code>agregar_bloque.py</code></td><td>Inserta el bloque en un VDP que aún no lo tiene.</td></tr>
+    <tr><td><code>actualizar_bloque.py</code></td><td>Cambia la spec aprobada o la versión del bloque en un VDP ya instrumentado.</td></tr>
+    <tr><td><code>bloque_doc.py</code> · <code>lector_clickup.py</code></td><td>Código que se incrusta en el nodo (no se edita a mano).</td></tr>
+    <tr><td><code>tests\</code></td><td>Pruebas locales (lector, bloque con <code>spark</code> simulado, modo solo-documentar).</td></tr>
+    <tr><td><code>planes\diseno_llenado_tags_en_vdp.md</code> · <code>planes\auditorias\</code></td><td>Diseño y sentencia del consejo (H1–H17, B-1…B-6).</td></tr>
+    <tr><td><code>planes\bitacora.md</code></td><td>Libro de lo aplicado en Databricks: se actualiza después de cada escritura.</td></tr>
+  </table></div>
+  <h3>Glosario</h3>
+  <div class="tw"><table>
+    <tr><td><b>VDP</b></td><td>Visual Data Prep: notebook <code>*.designer.ipynb</code> del Lakeflow Designer donde se construye el producto.</td></tr>
+    <tr><td><b>Spec aprobada</b></td><td>Copia de la ficha y las columnas (con su hash) que viaja dentro del VDP; es lo que se aplicaría en prod.</td></tr>
+    <tr><td><b>Hash</b></td><td>Huella de 16 caracteres de la spec; cambia si cambia cualquier texto o clasificación.</td></tr>
+    <tr><td><b>Brecha</b></td><td>Algo que la tarea no define o no se puede aplicar; no detiene nada.</td></tr>
+    <tr><td><b>Rebaja</b></td><td>Cambio a una clasificación más baja que la vigente (p. ej. <code>sensible</code> → <code>normal</code>).</td></tr>
+    <tr><td><b>Secret scope</b></td><td>Almacén de secretos de Databricks donde vive el token de ClickUp.</td></tr>
+    <tr><td><b>doc_solo</b></td><td>Parámetro que hace que el VDP documente sin cargar datos.</td></tr>
+  </table></div>
+</section>
+</main>
+</div>
+<button class="themebtn" id="themebtn" type="button" aria-label="Cambiar tema">Tema</button>
+<script>
+(function(){
+  // pestañas
+  var tabs=document.querySelectorAll('.tabs [role=tab]');
+  tabs.forEach(function(t){t.addEventListener('click',function(){
+    tabs.forEach(function(o){var on=o===t;o.setAttribute('aria-selected',on);var p=document.getElementById(o.getAttribute('aria-controls'));if(p)p.hidden=!on;});
+  });});
+  // copiar
+  document.querySelectorAll('.copy').forEach(function(b){b.addEventListener('click',function(){
+    var pre=b.parentNode.querySelector('pre');var txt=pre.innerText;
+    var done=function(){var o=b.textContent;b.textContent='Copiado';setTimeout(function(){b.textContent=o;},1400);};
+    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(done,function(){});}
+    else{var ta=document.createElement('textarea');ta.value=txt;document.body.appendChild(ta);ta.select();try{document.execCommand('copy');done();}catch(e){}document.body.removeChild(ta);}
+  });});
+  // checklists recordadas en este navegador (opcional)
+  var KEY='manual_doc_vdp_checks';var est={};
+  try{est=JSON.parse(localStorage.getItem(KEY)||'{}');}catch(e){est={};}
+  document.querySelectorAll('.cl input[type=checkbox]').forEach(function(c){
+    if(est[c.id])c.checked=true;
+    c.addEventListener('change',function(){est[c.id]=c.checked;try{localStorage.setItem(KEY,JSON.stringify(est));}catch(e){}});
+  });
+  // tema
+  var root=document.documentElement;
+  try{var t=localStorage.getItem('manual_doc_vdp_tema');if(t)root.setAttribute('data-theme',t);}catch(e){}
+  document.getElementById('themebtn').addEventListener('click',function(){
+    var dark=root.getAttribute('data-theme')==='dark'||(!root.getAttribute('data-theme')&&window.matchMedia('(prefers-color-scheme: dark)').matches);
+    var next=dark?'light':'dark';root.setAttribute('data-theme',next);try{localStorage.setItem('manual_doc_vdp_tema',next);}catch(e){}
+  });
+})();
+</script>
+</body>
+</html>

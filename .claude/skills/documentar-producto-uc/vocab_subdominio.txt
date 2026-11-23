@@ -1,0 +1,4 @@
+# Vocabulario ABIERTO de subdominio en snake_case (un valor por linea). Crece con el tiempo; agregar solo valores aprobados.
+investigacion
+productividad_academica
+docencia

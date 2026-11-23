@@ -1,0 +1,37 @@
+dicc_campus                            nuevo=12 orig=12 tabla_actual=12 solo_nuevo=0 solo_orig=0
+ERR original dicc_categoria_planta_academica FAIL {'error': {'error_code': 'BAD_REQUEST', 'message': '[UNRESOLVED_COLUMN.WITH_SUGGESTION] A column, variable, or function parameter with name `last_updated` cannot be resolved. Did you mean one of 
+dicc_nivel_educacional                 nuevo=171 orig=166 tabla_actual=107 solo_nuevo=10 solo_orig=5
+dicc_programa_academico                nuevo=3430 orig=3430 tabla_actual=3345 solo_nuevo=0 solo_orig=0
+dicc_tipo_grado_academico              nuevo=15 orig=15 tabla_actual=15 solo_nuevo=0 solo_orig=0
+ERR original dicc_unidad_academica FAIL {'error': {'error_code': 'BAD_REQUEST', 'message': '[UNRESOLVED_COLUMN.WITH_SUGGESTION] A column, variable, or function parameter with name `last_updated` cannot be resolved. Did you mean one of 
+dim_acuerdo_laboral                    nuevo=10 orig=12 tabla_actual=12 solo_nuevo=0 solo_orig=2
+ERR original dim_ant_acad_decreto FAIL {'error': {'error_code': 'BAD_REQUEST', 'message': '[UNRESOLVED_COLUMN.WITH_SUGGESTION] A column, variable, or function parameter with name `last_updated` cannot be resolved. Did you mean one of 
+dim_campus                             nuevo=5 orig=5 tabla_actual=5 solo_nuevo=0 solo_orig=0
+dim_categoria_empleado                 nuevo=3 orig=3 tabla_actual=3 solo_nuevo=0 solo_orig=0
+ERR original dim_categoria_planta_academica FAIL {'error': {'error_code': 'BAD_REQUEST', 'message': '[UNRESOLVED_COLUMN.WITH_SUGGESTION] A column, variable, or function parameter with name `last_updated` cannot be resolved. Did you mean one of 
+dim_ciudad                             nuevo=981 orig=981 tabla_actual=981 solo_nuevo=0 solo_orig=0
+dim_comuna                             nuevo=350 orig=350 tabla_actual=330 solo_nuevo=0 solo_orig=0
+dim_estado_civil                       nuevo=8 orig=8 tabla_actual=8 solo_nuevo=0 solo_orig=0
+dim_estado_empleado                    nuevo=3 orig=3 tabla_actual=3 solo_nuevo=0 solo_orig=0
+ERR original dim_estado_solicitud_decreto FAIL {'error': {'error_code': 'BAD_REQUEST', 'message': '[UNRESOLVED_COLUMN.WITH_SUGGESTION] A column, variable, or function parameter with name `last_updated` cannot be resolved. Did you mean one of 
+dim_fondo_pensiones                    nuevo=22 orig=22 tabla_actual=22 solo_nuevo=0 solo_orig=0
+dim_nacionalidad                       nuevo=3 orig=3 tabla_actual=3 solo_nuevo=0 solo_orig=0
+dim_nivel_educacional                  nuevo=14 orig=14 tabla_actual=14 solo_nuevo=0 solo_orig=0
+dim_paises                             nuevo=257 orig=257 tabla_actual=248 solo_nuevo=0 solo_orig=0
+dim_persona                            nuevo=486220 orig=486220 tabla_actual=486220 solo_nuevo=0 solo_orig=0
+dim_plan_salud                         nuevo=45 orig=45 tabla_actual=45 solo_nuevo=0 solo_orig=0
+dim_posicion_trabajo                   nuevo=577 orig=577 tabla_actual=577 solo_nuevo=0 solo_orig=0
+dim_region                             nuevo=17 orig=17 tabla_actual=17 solo_nuevo=0 solo_orig=0
+dim_sexo                               nuevo=3 orig=3 tabla_actual=2 solo_nuevo=0 solo_orig=0
+dim_tipo_contrato                      nuevo=12 orig=12 tabla_actual=12 solo_nuevo=4 solo_orig=4
+ERR original dim_tipo_decreto FAIL {'error': {'error_code': 'BAD_REQUEST', 'message': '[UNRESOLVED_COLUMN.WITH_SUGGESTION] A column, variable, or function parameter with name `last_updated` cannot be resolved. Did you mean one of 
+dim_tipo_grado_academico               nuevo=9 orig=9 tabla_actual=9 solo_nuevo=0 solo_orig=0
+dim_unidad_academica                   nuevo=74 orig=74 tabla_actual=74 solo_nuevo=0 solo_orig=0
+dim_unidad_contractual                 nuevo=1469 orig=1463 tabla_actual=1463 solo_nuevo=22 solo_orig=16
+ERR original fact_acuerdo FAIL {'error': {'error_code': 'BAD_REQUEST', 'message': '[UNRESOLVED_COLUMN.WITH_SUGGESTION] A column, variable, or function parameter with name `last_updated` cannot be resolved. Did you mean one of 
+fact_contrato                          nuevo=? orig=? tabla_actual=? solo_nuevo=? solo_orig=? | FAIL {'error': {'error_code': 'BAD_REQUEST', 'message': '[UNRESOLVED_COLUMN.WITH_SUGGESTION] A column, variable, or function parameter with name `last_updated` cannot be resolved. Did you mean one of 
+ERR original fact_decreto FAIL {'error': {'error_code': 'BAD_REQUEST', 'message': '[UNRESOLVED_COLUMN.WITH_SUGGESTION] A column, variable, or function parameter with name `last_updated` cannot be resolved. Did you mean one of 
+SALTADA fact_grado_academico (no compila)
+fact_persona                           nuevo=486219 orig=486219 tabla_actual=486219 solo_nuevo=8590 solo_orig=8590
+ERR original mdiuc_persona FAIL {'error': {'error_code': 'BAD_REQUEST', 'message': '[UNRESOLVED_COLUMN.WITH_SUGGESTION] A column, variable, or function parameter with name `last_updated` cannot be resolved. Did you mean one of 
+FIN

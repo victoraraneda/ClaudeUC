@@ -1,0 +1,39 @@
+{
+ "settings": {
+  "email_notifications": {
+   "on_failure": [
+    "victor.araneda@uc.cl"
+   ]
+  },
+  "format": "MULTI_TASK",
+  "max_concurrent_runs": 1,
+  "name": "Programas Academicos - VDP - Job",
+  "notification_settings": {
+   "no_alert_for_skipped_runs": true
+  },
+  "performance_target": "PERFORMANCE_OPTIMIZED",
+  "queue": {
+   "enabled": true
+  },
+  "schedule": {
+   "pause_status": "UNPAUSED",
+   "quartz_cron_expression": "14 0 6 ? * Tue",
+   "timezone_id": "America/Santiago"
+  },
+  "tasks": [
+   {
+    "disabled": false,
+    "email_notifications": {},
+    "notebook_task": {
+     "notebook_path": "/Users/victor.araneda@uc.cl/designer_data/src/Notebook Designer/GOLD/Programas Academicos - VDP.designer.ipynb",
+     "source": "WORKSPACE"
+    },
+    "run_if": "ALL_SUCCESS",
+    "task_key": "Programas_Academicos_-_VDP",
+    "timeout_seconds": 0
+   }
+  ],
+  "timeout_seconds": 0,
+  "webhook_notifications": {}
+ }
+}
