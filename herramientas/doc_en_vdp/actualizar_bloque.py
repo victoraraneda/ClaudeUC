@@ -24,7 +24,7 @@ def T(c):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--vdp", required=True); ap.add_argument("--salida", required=True); ap.add_argument("--spec", default="")
+    ap.add_argument("--vdp", required=True); ap.add_argument("--salida", required=True); ap.add_argument("--spec", default=""); ap.add_argument("--avisos", default="", help="cambia la tabla de avisos (p. ej. gold_dev.gobernanza.documentacion_avisos_v2)")
     a = ap.parse_args()
     d = json.load(open(a.vdp, encoding="utf-8"))
     celda = next((c for c in d["cells"] if "Documentacion en Unity Catalog (P-32)" in T(c) and "template: python" in T(c)[:400]), None)
@@ -51,7 +51,7 @@ def main():
     (tmp / "base.ipynb").write_text(json.dumps(d, ensure_ascii=False, indent=1), encoding="utf-8")
     (tmp / "spec.json").write_text(spec_txt, encoding="utf-8")
     r = subprocess.run([sys.executable, "-I", str(AQUI / "agregar_bloque.py"), "--vdp", str(tmp / "base.ipynb"), "--salida", a.salida, "--spec", str(tmp / "spec.json"),
-                        "--task-id", task, "--avisos", avisos, "--secret-scope", scope, "--secret-key", key], capture_output=True, text=True, encoding="utf-8")
+                        "--task-id", task, "--avisos", (a.avisos or avisos), "--secret-scope", scope, "--secret-key", key], capture_output=True, text=True, encoding="utf-8")
     if r.returncode:
         raise SystemExit("agregar_bloque falló: " + (r.stderr or r.stdout)[-400:])
     nuevo = re.search(r'DOC_BLOQUE_VERSION = "([^"]+)"', (AQUI / "bloque_doc.py").read_text(encoding="utf-8")).group(1)
