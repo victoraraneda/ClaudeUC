@@ -13,6 +13,7 @@ class FakeDF:
 class Res:
     def __init__(self, rows): self.rows = rows
     def collect(self): return self.rows
+    def first(self): return self.rows[0]
 
 
 class FakeSpark:
@@ -36,6 +37,7 @@ class FakeSpark:
         if "information_schema.tables" in s: return Res([(self.tcom,)])
         if "information_schema.table_tags" in s: return Res(list(self.ttags.items()))
         if "information_schema.column_tags" in s: return Res([(c, t, v) for c, d in self.ctags.items() for t, v in d.items()])
+        if "current_user()" in s: return Res([("tester@test",)])
         if s.startswith("CREATE TABLE"):
             if self.sin_previo and "documentacion_previo" in s: raise RuntimeError("sin permiso")
             return Res([])

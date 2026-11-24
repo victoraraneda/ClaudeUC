@@ -7,23 +7,28 @@ import json, re, hashlib, copy, datetime
 DOC_TASK_ID = "{{TASK_ID}}"
 DOC_AVISOS_TABLA = "{{AVISOS_TABLA}}"
 DOC_SECRET_SCOPE, DOC_SECRET_KEY = "{{SECRET_SCOPE}}", "{{SECRET_KEY}}"   # donde vive el token de ClickUp (cuenta de servicio)
-DOC_BLOQUE_VERSION = "1.4"   # sube cuando cambia este bloque; permite detectar VDP con una version antigua (hallazgo H4 del consejo 2026-11-23)
+DOC_BLOQUE_VERSION = "1.5"   # sube cuando cambia este bloque; permite detectar VDP con una version antigua (hallazgo H4 del consejo 2026-11-23)
 DOC_PREVIO_TABLA = DOC_AVISOS_TABLA.rsplit(".", 1)[0] + ".documentacion_previo"   # valores anteriores y sentencias de reversa (H5), en el mismo esquema que los avisos
 {{LECTOR}}
 SPEC_APROBADA = json.loads(r'''{{SPEC_JSON}}''')
 DOC_ESTADOS_TAREA_OK = ("doc", "gobd gate", "paso a prod", "qa prod", "complete")   # estados de ClickUp desde los que tiene sentido documentar
 
 
-def _doc_registrar(tabla, modo, estado, lectura, egreso, h_aprob, h_leida, n_sent, avisos):
-    # Escribe SIEMPRE una fila en la tabla de avisos (tambien cuando la documentacion falla). Devuelve True si pudo escribir.
+def _doc_registrar(tabla, modo, estado, lectura, egreso, h_aprob, h_leida, n_sent, avisos, estado_tarea="", criticos=0):
+    # Escribe SIEMPRE una fila en la tabla de avisos v2 (tambien cuando la documentacion falla). Devuelve True si pudo escribir.
     # (sin docstring con triples comillas dobles: romperian la cabecera YAML del nodo)
     try:
-        spark.sql(f"CREATE TABLE IF NOT EXISTS {DOC_AVISOS_TABLA} (fecha_hora TIMESTAMP, tabla STRING, task_id STRING, modo STRING, estado STRING, "
-                  f"lectura_clickup STRING, egreso_clickup STRING, hash_aprobada STRING, hash_leida STRING, sentencias INT, avisos STRING)")
-        spark.createDataFrame([(datetime.datetime.now(), tabla, DOC_TASK_ID, modo, estado, lectura, egreso, h_aprob, h_leida, n_sent,
-                                json.dumps([f"{a}: {b}" for a, b in avisos], ensure_ascii=False))],
-                              "fecha_hora timestamp, tabla string, task_id string, modo string, estado string, lectura_clickup string, egreso_clickup string, "
-                              "hash_aprobada string, hash_leida string, sentencias int, avisos string").write.mode("append").saveAsTable(DOC_AVISOS_TABLA)
+        try:
+            quien = str(spark.sql("select current_user()").first()[0])
+        except Exception:
+            quien = "desconocido"
+        cols = ("fecha_hora timestamp, ambiente string, tabla string, task_id string, bloque_version string, modo string, estado string, "
+                "estado_tarea string, lectura_clickup string, egreso_clickup string, hash_aprobada string, hash_leida string, sentencias int, "
+                "avisos_criticos int, avisos string, ejecutado_por string")
+        spark.sql(f"CREATE TABLE IF NOT EXISTS {DOC_AVISOS_TABLA} ({cols.upper().replace(' TIMESTAMP', ' TIMESTAMP')})".replace(cols.upper(), cols))
+        spark.createDataFrame([(datetime.datetime.now(), modo, tabla, DOC_TASK_ID, DOC_BLOQUE_VERSION, modo, estado, estado_tarea, lectura, egreso,
+                                h_aprob, h_leida, n_sent, criticos, json.dumps([f"{a}: {b}" for a, b in avisos], ensure_ascii=False), quien)],
+                              cols).write.mode("append").saveAsTable(DOC_AVISOS_TABLA)
         return True
     except Exception as e:
         print(f"[doc][AVISO] no se pudo escribir la tabla de avisos: {type(e).__name__}")
@@ -259,7 +264,7 @@ def _doc_en_unity_catalog(tabla):
                "hash_aprobada": h_aprob, "hash_leida": h_leida, "sentencias": len(sent), "sentencias_fallidas": fallidas, "pendientes_tras_aplicar": pendientes,
                "bloque_version": DOC_BLOQUE_VERSION,
                "avisos_criticos": sum(1 for a in avisos if a[0] == "CRITICO"), "avisos_total": len(avisos)}
-    _doc_registrar(tabla, modo, estado, lectura, egreso, h_aprob, h_leida, len(sent), avisos)
+    _doc_registrar(tabla, modo, estado, lectura, egreso, h_aprob, h_leida, len(sent), avisos, estado_tarea, resumen["avisos_criticos"])
     print("[doc] " + json.dumps(resumen, ensure_ascii=False))
     for a, b in avisos:
         print(f"[doc][{a}] {b}")

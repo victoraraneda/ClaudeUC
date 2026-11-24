@@ -59,17 +59,17 @@ SPEC = spec_de()
 # 1. Sin lectura de ClickUp (H8) y comillas invertidas (H9)
 sp = FakeSpark(); av = correr(sp, SPEC)
 check("1.ª corrida: se registra una fila", len(av) == 1)
-check("1.ª corrida: estado APLICADO_SIN_LECTURA (H8)", av[0][4] == "APLICADO_SIN_LECTURA", av[0][4] if av else "")
-check("1.ª corrida: aplicó sentencias", av[0][9] > 0, av[0][9])
+check("1.ª corrida: estado APLICADO_SIN_LECTURA (H8)", av[0][6] == "APLICADO_SIN_LECTURA", av[0][6] if av else "")
+check("1.ª corrida: aplicó sentencias", av[0][12] > 0, av[0][12])
 check("nombres con comillas invertidas (H9)", all("`" in s for s in sp.ejecutadas))
 n0 = len(sp.ejecutadas); av2 = correr(sp, SPEC)
-check("2.ª corrida: 0 sentencias (idempotente)", len(sp.ejecutadas) == n0 and av2[1][9] == 0, av2[1][9])
+check("2.ª corrida: 0 sentencias (idempotente)", len(sp.ejecutadas) == n0 and av2[1][12] == 0, av2[1][12])
 # 2. Fallos (H9) y comprobación posterior real (H2)
 sp3 = FakeSpark(falla_col="nombre"); av3 = correr(sp3, SPEC)
 check("fallo en una sentencia: se aplican las demás", sp3.cols["id"] == "Identificador." and sp3.ttags.get("dominio") == "academico")
-check("fallo en una sentencia: APLICADO_PARCIAL con registro y aviso", len(av3) == 1 and av3[0][4] == "APLICADO_PARCIAL" and "ERROR_SENTENCIA" in av3[0][10])
+check("fallo en una sentencia: APLICADO_PARCIAL con registro y aviso", len(av3) == 1 and av3[0][6] == "APLICADO_PARCIAL" and "ERROR_SENTENCIA" in av3[0][14])
 sp4 = FakeSpark(ignora_tag_col="nombre"); av4 = correr(sp4, SPEC)
-check("estado real distinto de la spec tras aplicar: se detecta (H2)", av4[0][4] == "APLICADO_PARCIAL" and "VERIFICAR" in av4[0][10])
+check("estado real distinto de la spec tras aplicar: se detecta (H2)", av4[0][6] == "APLICADO_PARCIAL" and "VERIFICAR" in av4[0][14])
 
 
 class SpRota(FakeSpark):
@@ -79,14 +79,14 @@ class SpRota(FakeSpark):
 
 
 sp5 = SpRota(); av5 = correr(sp5, SPEC)
-check("error inicial: se registra ERROR_DOC", len(av5) == 1 and av5[0][4] == "ERROR_DOC", av5)
+check("error inicial: se registra ERROR_DOC", len(av5) == 1 and av5[0][6] == "ERROR_DOC", av5)
 # 3. Lectura en vivo OK y H3: la rebaja de sensibilidad se bloquea
 sp6 = FakeSpark(); av6 = correr(sp6, SPEC, md_de())
-check("lectura en vivo OK", av6[0][5] == "OK", av6[0][5])
+check("lectura en vivo OK", av6[0][8] == "OK", av6[0][8])
 check("1.ª aplicación: id=normal, nombre=personal", sp6.ctags["id"]["sensibilidad_dato"] == "normal" and sp6.ctags["nombre"]["sensibilidad_dato"] == "personal")
 av7 = correr(sp6, SPEC, md_de(sens_nombre="Normal"))   # alguien edita la tarea y baja nombre: personal -> normal
 check("H3: la rebaja editada en la tarea NO se aplica", sp6.ctags["nombre"]["sensibilidad_dato"] == "personal", sp6.ctags["nombre"])
-check("H3: queda el aviso REBAJA_BLOQUEADA y el estado con brechas", "REBAJA_BLOQUEADA" in av7[1][10] and av7[1][4] == "APLICADO_CON_BRECHAS", av7[1][4])
+check("H3: queda el aviso REBAJA_BLOQUEADA y el estado con brechas", "REBAJA_BLOQUEADA" in av7[1][14] and av7[1][6] == "APLICADO_CON_BRECHAS", av7[1][6])
 av8 = correr(sp6, SPEC, md_de(sens_nombre="Sensible"))   # subir SÍ se permite
 check("H3: subir la clasificación sí se aplica", sp6.ctags["nombre"]["sensibilidad_dato"] == "sensible")
 sp9 = FakeSpark(); correr(sp9, SPEC, md_de())
@@ -113,11 +113,11 @@ check("H5: ejecutar las reversas devuelve el estado original", sp11.cols["id"] =
       and not sp11.ttags and sp11.cols["nombre"] == "" and not sp11.ctags.get("nombre"), (sp11.cols, sp11.ctags, sp11.ttags))
 # 5. Sin permiso para guardar el previo: se aplica y se avisa (decisión del usuario: solo avisar)
 sp12 = FakeSpark(sin_previo=True); av12 = correr(sp12, SPEC, md_de())
-check("sin respaldo posible: se aplica y avisa", sp12.cols["id"] == "Identificador." and "valor previo" in av12[0][10] and av12[0][4] == "APLICADO_CON_BRECHAS", av12[0][4])
+check("sin respaldo posible: se aplica y avisa", sp12.cols["id"] == "Identificador." and "valor previo" in av12[0][14] and av12[0][6] == "APLICADO_CON_BRECHAS", av12[0][6])
 # 6. Modo prod (sin simulacion: el modo sale solo del catalogo): aplica la spec APROBADA aunque la tarea cambie, y avisa
 sp13 = FakeSpark(); av13 = correr(sp13, SPEC, md_de(sens_nombre="Sensible"), tabla="gold_prod.g.t")
-check("prod: modo prod, se aplica la spec aprobada (no la editada)", av13[0][3] == "prod" and sp13.ctags["nombre"]["sensibilidad_dato"] == "personal", (av13[0][3], sp13.ctags.get("nombre")))
-check("prod: tarea cambiada -> PENDIENTE_REAPROBACION", av13[0][4] == "PENDIENTE_REAPROBACION", av13[0][4])
+check("prod: modo prod, se aplica la spec aprobada (no la editada)", av13[0][5] == "prod" and sp13.ctags["nombre"]["sensibilidad_dato"] == "personal", (av13[0][5], sp13.ctags.get("nombre")))
+check("prod: tarea cambiada -> PENDIENTE_REAPROBACION", av13[0][6] == "PENDIENTE_REAPROBACION", av13[0][6])
 check("el bloque ya no tiene codigo de simulacion", not any(x in (AQUI / "bloque_doc.py").read_text(encoding="utf-8") for x in ("DOC_SIMULACION", "doc_caso", "modo_prod_", "rol_academico")))
 print("\nTOTAL fallos:", fallos)
 sys.exit(1 if fallos else 0)

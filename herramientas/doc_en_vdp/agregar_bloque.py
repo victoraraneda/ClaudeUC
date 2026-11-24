@@ -58,7 +58,7 @@ def main():
     bloque = (pathlib.Path(__file__).with_name("bloque_doc.py").read_text(encoding="utf-8")
               .replace("{{SECRET_SCOPE}}", a.secret_scope).replace("{{SECRET_KEY}}", a.secret_key).replace("{{LECTOR}}", lector)
               .replace("{{TASK_ID}}", a.task_id).replace("{{SPEC_JSON}}", spec)
-              .replace("{{AVISOS_TABLA}}", a.avisos or "gold_dev.gobernanza.documentacion_avisos"))
+              .replace("{{AVISOS_TABLA}}", a.avisos or "gold_dev.gobernanza.documentacion_avisos_v2"))
     assert '"""' not in bloque and '"""' not in SOLO, "el bloque no puede contener triples comillas dobles (rompen la cabecera del nodo)"
     assert bloque.count(LLAMADA) == 1, "bloque_doc.py debe tener exactamente una marca de llamada"
     defs, llamada = bloque.split(LLAMADA)
