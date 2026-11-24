@@ -143,7 +143,7 @@ un equipo de ciencia de datos. Responde siempre en español.
 - `redactar-commit-paso-prod`: commit detallado y solicitud a Ingeniería (no hace push).
 - `documentar-producto-uc`: spec ClickUp + objeto real → 2 CSV → SQL de COMMENT/tags para `gold_dev` (incluye
   `documentar.py` y el resumen del manual UC v0.2). Decisiones (P-15/P-17): registro en `gold_dev.gobernanza.productos`
-  y `.columnas` (borrador `planes/ddl_registro_documentacion.sql`, no creado), CSV los genera el Coordinador, tags
+  y `.columnas` (creadas en dev el 2026-11-17, verificado 2026-11-24: 2 productos y 27 columnas; DDL en `planes/ddl_registro_documentacion.sql`), CSV los genera el Coordinador, tags
   `data_steward_producto`/`data_steward_origen`, vocabularios como tags gobernados (pendiente). Ya aplicado en dev:
   `academico.estaciones_regionales`.
 - `auditoria-multiagente`: audita con varios agentes decisiones **de proceso o de diseño** (5 auditores con ángulos distintos + revisión cruzada opcional + veredicto con evidencia). **No forma parte del ciclo del VDP** (decisión del usuario, 2026-11-23): se usa a pedido. Caso de uso principal: el proceso de llenado de tags/COMMENT de Unity Catalog desde las tareas de ClickUp. Nunca se pegan filas con RUT o nombres; los agentes reciben solo material sin datos. Informe en `planes/auditorias/`. Cada invocación termina con sentencia + reparos/sugerencias/advertencias + 12 chequeos permanentes (primera sentencia: 2026-11-23, `planes/auditorias/2026-11-23_consejo_documentacion_en_vdp_dos_casos.md`: dev aprobar con cambios, prod detener). Adaptada del patrón "LLM Council" (repo revisado el 2026-11-23: archivo seguro, no se usa tal cual).

@@ -15,6 +15,7 @@ memoria.** Esta bitácora no reemplaza a `CLAUDE.md` (reglas y contexto) ni a `p
 5. Al terminar cada acción relevante, actualizar la sección 1 y agregar una línea en la 4 (ver sección 5).
 
 ## 1. Estado actual y siguiente paso (se sobrescribe)
+_2026-11-24: **Contraste con Databricks (solo lectura) hecho:** coincide con la bitácora. `gold_dev.estudiante` (16 tablas): RUT con la norma en todas salvo `general` (`rut`,`dv`) y `master_data` (`rut`), como se esperaba; `secciones` = `rut_docente`. `gold_prod.estudiantes` existe (16 tablas); `gold_prod.pcd.fact_decreto` existe; `gold_dev.pcd` 44 tablas, `gold_prod.pcd` 40. Única discrepancia: `gold_dev.gobernanza.productos`/`columnas` SÍ existen (2 y 27 filas; la bitácora decía "no creado") — corregido en CLAUDE.md y aquí. Respaldo en GitHub `victoraraneda/ClaudeUC` (privado)._
 _2026-11-23: **Aclaración del usuario:** la skill `auditoria-multiagente` (P-31) NO forma parte del ciclo del VDP; se usa a pedido para decisiones de proceso o de diseño, sin filas con RUT/nombres. Se quitó la integración de `CLAUDE.md`. Lo que se quiere auditar y construir es el **proceso de llenado de tags/COMMENT de UC desde ClickUp, ejecutado junto a los VDP** (P-32; borrador `planes/diseno_llenado_tags_en_vdp.md`). Siguiente: OK del usuario para la primera auditoría (5 agentes, modo ligero) y respuestas a 3 preguntas abiertas._
 _2026-11-19 ~22:40: **`pcd.fact_decreto` CERRADO:** pasó a producción y se hizo el merge (informado por el usuario). Verificado en solo lectura: `gold_prod.pcd.fact_decreto` con esquema idéntico a dev (16 columnas, mismos tipos); 94.252 filas en prod vs 92.901 en dev (prod lee `silver_prod`, datos distintos). La tabla de prod aún muestra su último reemplazo del 2026-11-17: la primera corrida del job nuevo se vería el martes 2026-11-24 06:21 (verificar, sin acción pendiente del usuario). **Quedan los 35 VDP restantes de `pcd`** (bloque de abajo)._
 _2026-11-19 ~22:20: **Solicitud de paso a producción de `pcd.fact_decreto` ENVIADA a Ingeniería** (informado por el usuario). Siguiente: esperar su respuesta; cuando lo pasen, verificar en solo lectura `gold_prod.pcd.fact_decreto` (esquema, filas, fecha de la primera corrida del job y consumidores). Faltan los 35 VDP restantes de `pcd` (ver el bloque de abajo)._
@@ -103,7 +104,7 @@ la definición de Gobierno de Datos sobre tags gobernados (P-15, P-17).
 - Mapeo de renombres de tabla confirmado: `persona→personas`, `plan_de_estudios→planes_estudios`,
   `graduacion`/`grados_y_titulos→graduaciones`, `estado_academico→estados_academicos`, `plan_periodico→planes_periodicos`.
 - `personas` debe mantener dirección y nacionalidad (P-01).
-- Documentación UC: registro en `gold_dev.gobernanza.productos`/`columnas` (borrador del DDL, no creado); los CSV los
+- Documentación UC: registro en `gold_dev.gobernanza.productos`/`columnas` (YA CREADAS el 2026-11-17; verificado 2026-11-24); los CSV los
   genera el Coordinador; tags `data_steward_producto`/`data_steward_origen`; en solapes prevalecen `sensibilidad_dato`,
   `data_owner`, `responsable_tecnico`; vocabularios como tags gobernados (pendiente de Gobierno).
   `clasificacion_producto` (tabla) y `sensibilidad_dato` (columna) son dimensiones distintas.
