@@ -1,4 +1,4 @@
-# Consulta a Ingeniería: dónde vive el código común de documentación UC en los VDP (P-32 / B-4)
+# Consulta a Ingeniería: dónde vive el código común de documentación UC en los VDP (documentación UC dentro de los VDP)
 
 Borrador para enviar (no enviado). Fecha: 2026-11-24. Redactado a partir de la lectura del `README.md` y el `.gitlab-ci.yml` de `designer_data` (solo lectura).
 
@@ -29,7 +29,7 @@ Cada VDP termina con un nodo python que, después de cargar la tabla, documenta 
 5. Al importar el módulo en un Job serverless, ¿qué ruta de import es la soportada?
 6. Aviso: el bloque escribe `COMMENT` y tags; si falla **no** debe romper la carga (registra el estado y sigue). Con el módulo fuera del VDP, si no se encuentra, el VDP debe seguir cargando y dejar el aviso. ¿Les parece correcto?
 
-## 5. Otros puntos que tocan a Ingeniería (de la condición B-5 del consejo)
+## 5. Otros puntos que tocan a Ingeniería (condición de la revisión del 2026-11-23: token de cuenta de servicio y tabla de avisos de producción)
 - Cuenta de servicio de ClickUp con alcance mínimo y cierre del token personal.
 - Tabla de avisos `gold_prod.gobernanza.documentacion_avisos_v2` (DDL en `planes/ddl_documentacion_avisos_v2.sql`): creación, permisos (`GRANT` a Gobierno y a `git.pcd`) y retención. Propuesta de retención: 400 días (por validar con Gobierno).
 - Ojo con el `sed` de CI: el bloque no debe llevar la cadena `_dev` fuera de las rutas que CI convierte (hoy: la tabla de avisos).
