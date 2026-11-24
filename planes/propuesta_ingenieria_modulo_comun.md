@@ -1,7 +1,7 @@
 # Propuesta a Ingeniería: módulo común versionado para documentar en Unity Catalog desde los VDP
 
 **De:** Victor Araneda (Dirección de Datos y Cómputo) · **Fecha:** 2026-11-24 · **Estado:** borrador para enviar (no enviado)
-**Contexto:** revisión de diseño del 2026-11-23 (cinco auditores independientes, hechos con IA, más verificación del analista contra el código), que aprobó el uso en dev con cambios y **detuvo el paso a producción** hasta cumplir seis condiciones. Las condiciones y hallazgos que se mencionan en este documento están explicados en el Anexo.
+**Relacionado:** P-32 · condiciones B-4 y B-5 del consejo de auditoría del 2026-11-23
 
 ---
 
@@ -27,7 +27,7 @@ Hoy el código que documenta (~270 líneas, versión 1.5) está **copiado dentro
 | Cada VDP queda "congelado" en la versión con que se creó | Un cambio del bloque = un commit y un paso a producción **por producto** |
 | No hay forma de saber qué versión corre en cada producto | Se registra `bloque_version` en cada ejecución, pero detectar no corrige |
 
-La revisión del 2026-11-23 lo marcó como un hallazgo de severidad **alta que debe resolverse antes de escalar** a más productos: *el código del bloque está duplicado en cada VDP y no tiene versión*. Por eso exigió, como condición para producción, **decidir con Ingeniería dónde vive un módulo común y fijar la versión del bloque dentro de cada VDP**.
+El consejo de auditoría del 2026-11-23 marcó esto como hallazgo **H4 (alto antes de escalar)** y condición **B-4** para producción.
 
 ---
 
@@ -102,7 +102,7 @@ Lo que **no pudimos verificar** con los permisos del analista:
 | **2. Producción** | Volume de prod, permisos, tabla de avisos de prod, cuenta de servicio de ClickUp, y publicación por tag | Ingeniería | Un VDP piloto con el bloque corre en prod y deja su fila de avisos |
 | **3. Extensión** | Migrar los demás productos (empezando por los PCD de nivel 0) | Analista | Cada VDP llama al módulo con versión fija |
 
-Condición previa para producción, fuera de este pedido: **que el Coordinador de Gobierno firme la especificación aprobada** (descripciones y clasificación de sensibilidad de cada columna) de cada producto. La revisión detuvo producción hasta contar con esa firma, porque en prod el bloque aplica esa especificación tal como viaja en el commit del VDP.
+Condición previa para producción, fuera de este pedido: **B-1, firma de Gobierno de la spec aprobada** de cada producto (el consejo detuvo producción hasta contar con ella).
 
 ---
 
@@ -134,10 +134,10 @@ Condición previa para producción, fuera de este pedido: **que el Coordinador d
 - Bloque **v1.5** desplegado en dev en 2 productos, probado en vivo en modo solo-documentar (sin recargar datos).
 - **Tabla de avisos v2** en dev (16 columnas: ambiente, versión del bloque, estado de la tarea, quién ejecutó, avisos críticos…).
 - **16 pruebas negativas** con `spark` simulado: ClickUp caído, tarea cambiada, columna sensible sin clasificar, dato personal en una descripción, tabla de avisos sin permiso, entre otras.
-- Hallazgos de la revisión ya resueltos en la herramienta: la comprobación posterior a aplicar ahora relee el estado real; ninguna clasificación de sensibilidad puede **bajar** por una edición de la tarea de ClickUp; se guarda el valor anterior de cada comentario y tag con la sentencia para revertirlo; existe un modo "solo documentar" que no recarga los datos; el estado distingue si ClickUp no pudo leerse; un fallo en una sentencia no deja la documentación a medias sin registro; y se retiró el código de simulación que había quedado en el bloque (detalle en el Anexo).
+- Condiciones del consejo ya resueltas: H2, H3, H5, H6, H8, H9, H12.
 - Manual de uso: `documentacion/manual_documentacion_en_vdp.html`.
 
-Pendientes de otros: firma de Gobierno de la especificación, `subdominio`, y las brechas de `personas` (`id_fondo_pension`, `id_plan_salud`).
+Pendientes de otros: B-1 (firma de Gobierno), `subdominio`, y las brechas de `personas` (`id_fondo_pension`, `id_plan_salud`).
 
 ---
 
@@ -147,35 +147,3 @@ Pendientes de otros: firma de Gobierno de la especificación, `subdominio`, y la
 - [ ] ¿Pueden hacer la **Fase 0** (Volume de dev + prueba con un VDP piloto) y confirmar la ruta de import? Es lo que decide si el resto es viable.
 - [ ] ¿Quién asume cada punto de la sección 5 y con qué plazo?
 - [ ] ¿Hay un lugar ya usado para código compartido que deberíamos preferir?
-
----
-
-## Anexo. Glosario de los códigos de la revisión del 2026-11-23
-
-La revisión numeró sus **hallazgos** con `H` y sus **condiciones para producción** con `B`. Se resumen aquí para que el documento se entienda sin ella.
-
-**Hallazgos (H)**
-
-| Código | Qué decía | Estado |
-|---|---|---|
-| H2 | La comprobación posterior a aplicar usaba el estado capturado *antes* de aplicar, así que no detectaba nada | Resuelto: relee el estado real |
-| H3 | Quien editara la tarea de ClickUp podía **bajar** la clasificación de sensibilidad de una columna (por ejemplo de sensible a normal) y se aplicaba solo | Resuelto: una rebaja no se aplica sin la spec aprobada y queda un aviso |
-| H4 | El código del bloque está duplicado en cada VDP y sin versión | **Es el objeto de esta propuesta** |
-| H5 | No se guardaba el valor anterior de comentarios y tags, así que no había cómo revertir | Resuelto: tabla de valores previos con la sentencia de reversa |
-| H6 | Documentar obligaba a re-ejecutar el VDP completo y recargar los datos | Resuelto: modo "solo documentar" |
-| H7 | Token personal de ClickUp con permisos completos, aunque el bloque solo lee | **Pendiente (solicitud 6 de la sección 5)** |
-| H8 | El estado de la tarea de ClickUp no condicionaba nada y "no se pudo leer ClickUp" quedaba como aplicado sin más | Resuelto: estado propio y aviso |
-| H9 | Un fallo a mitad de las sentencias dejaba documentación parcial y sin registro | Resuelto: cada sentencia se aísla y siempre se registra |
-| H12 | Código de simulación residual dentro del bloque | Resuelto: retirado |
-| H16 | Tabla de avisos solo en dev, sin permisos de creación en prod ni retención | **Pendiente (solicitudes 7 y 8 de la sección 5)** |
-
-**Condiciones para producción (B)**
-
-| Código | Condición | Estado |
-|---|---|---|
-| B-1 | Firma real de Gobierno de la especificación aprobada | Pendiente (Gobierno) |
-| B-2 | Corregir H2, H8 y H9 | Hecho |
-| B-3 | Freno a las rebajas de sensibilidad y valor previo (H3 y H5) | Hecho |
-| B-4 | Retirar la simulación (H12), fijar la versión del bloque en cada VDP y decidir con Ingeniería el módulo común (H4) | Parcial: falta la decisión de esta propuesta |
-| B-5 | Token de cuenta de servicio con alcance mínimo, cierre del token personal y tabla de avisos de prod con permisos y retención (H7 y H16) | Pendiente (Ingeniería) |
-| B-6 | Modo "solo documentar" (H6) | Hecho |
