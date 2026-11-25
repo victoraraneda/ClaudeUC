@@ -602,3 +602,13 @@ Ver `planes/diseno_documentacion_replicable.md`: registro (`gold_dev.gobernanza.
 - **P-32 · v1.3 desplegada en dev (2026-11-23)** en personas y estaciones_regionales. Abiertos: módulo común, modo solo-documentar, B-1 firma de Gobierno, B-5 cuenta de servicio y avisos/previo de prod, cierre del token temporal.
 - **P-32 · modo solo-documentar (2026-11-23):** hecho en la herramienta (v1.4) y probado con nodo sintético; falta desplegar y probar en vivo en dev. Siguen abiertos: módulo común, B-1 firma de Gobierno, B-5 cuenta de servicio y avisos/previo de prod, cierre del token.
 - **P-32 · H6 resuelto (2026-11-23):** modo solo-documentar (v1.4) desplegado y probado en vivo en dev en los 2 VDP. Siguen abiertos: módulo común con Ingeniería, B-1 firma de Gobierno, B-5 cuenta de servicio y avisos/previo de prod, cierre del token temporal.
+
+## E. Herramientas de trabajo
+
+### P-33 · Usar esta sesión también desde el celular (Remote Control) — pendiente, para más adelante (2026-11-25)
+- Idea del usuario: poder consultar y trabajar desde el celular manteniendo la misma sesión. La app tiene el interruptor Remote Control en la barra de la sesión; al activarlo la sesión se puede seguir y dirigir desde claude.ai/code o desde la app móvil de Claude.
+- La sesión sigue corriendo en este PC (CLI de Databricks, archivos, conectores): el PC debe estar encendido, con la app abierta y con internet. Se puede pedir a la app que lo mantenga despierto (no evita la suspensión por cerrar la tapa).
+- Si se cambia de computador, la sesión no se traslada: la continuidad pasa por el respaldo de GitHub, `CLAUDE.md` y `planes/bitacora.md`.
+- Por verificar: si la cuenta u organización tiene Remote Control habilitado; cómo se responden las aprobaciones de permisos desde el celular (probar con algo inocuo).
+- Regla que se mantiene: el SQL se muestra y se espera el OK explícito antes de ejecutar, también desde el celular.
+- Cuando el usuario lo pida: activar Remote Control (la app pide aprobar) y confirmar en la app móvil que se ve la conversación.
