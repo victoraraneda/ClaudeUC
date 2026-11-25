@@ -4,12 +4,11 @@ Planteamiento y pauta para conversarlo con Ingeniería · Victor Araneda · 2026
 
 ## 1. Resumen
 
-Comparé el reporte de decretos del sistema de origen (95.603 solicitudes) con `silver_prod.decretos.decrees_requests` (107.864 filas, 95.822 solicitudes distintas). Silver es casi igual al origen, pero hay cuatro problemas que no son de gold y que conviene resolver en la ingesta:
+Comparé el reporte de decretos del sistema de origen (95.603 solicitudes) con `silver_prod.decretos.decrees_requests` (107.864 filas, 95.822 solicitudes distintas). Silver es casi igual al origen, pero hay tres problemas que no son de gold y que conviene resolver en la ingesta:
 
 1. **240 solicitudes del origen no llegan a silver.** 231 están Firmadas y 9 en Aprobado Nivel I. De las 258 Rectificaciones del origen, solo 34 están en silver.
 2. **283 solicitudes tienen en silver otro RUT** que el del origen. No parece azar: unos pocos RUT concentran cientos de filas.
 3. **El estado no se actualiza al firmar.** 2.724 solicitudes figuran Firmadas en el origen y Aprobado Nivel III en silver.
-4. **La columna `last_updated` está vacía** en las 107.864 filas.
 
 Según el resumen que preparó el equipo, esto deja fuera de gold 387 decretos reales (231 que no están en silver y 156 con otro RUT), y gold carga el 99,3 % de lo que debería. El resto del documento explica cómo llegué a estas cifras y qué quiero preguntarles.
 
@@ -17,7 +16,7 @@ Según el resumen que preparó el equipo, esto deja fuera de gold 387 decretos r
 
 - Reporte de origen: archivo con una fila por solicitud, 24 columnas, 95.603 solicitudes sin repetidas. Su fecha de solicitud más reciente es el 25-09-2026.
 - Silver: lectura de solo agregados en `silver_prod.decretos.decrees_requests` el 25-11-2026. Última carga registrada ese mismo día a las 12:01 (hora UTC).
-- Cruce por número de solicitud (`codigo_decreto` en silver). Para comparar RUT los transformé en códigos irreversibles en mi equipo; no traje ni guardé RUT, nombres ni correos.
+- Cruce por número de solicitud, que equivale a `codigo_decreto` en silver y a `id_decreto` en gold. Verifiqué que ese cruce es el correcto: los 94.978 `id_decreto` distintos de `gold_prod.academico.decretos` existen todos como `codigo_decreto` en silver, y al cruzar fila a fila (más la unidad académica) coinciden el número de decreto en el 99,6 %, el RUT en el 99,1 % y el estado en el 99,6 %. Probando con otro campo (`numero_decreto`) coincide el RUT en 2 de 15.738 casos, así que no hay duda de cuál es la llave. Entre el reporte y silver, 95.363 de las 95.603 solicitudes del origen aparecen por ese número. Para comparar RUT los transformé en códigos irreversibles en mi equipo; no traje ni guardé RUT, nombres ni correos.
 - Además revisé el resumen de faltantes que preparó el equipo (231 y 156 casos) y contrasté sus cifras.
 
 Limitación: no sé en qué fecha se extrajo el reporte de origen. Pido ese dato más abajo, porque cambia la lectura de un punto.
@@ -68,9 +67,9 @@ Otro dato que apunta en la misma dirección: en silver, 2.803 de las 6.323 filas
 
 Para gold esto no excluye el decreto (carga estados 6 y 8) pero deja mal el estado. Si el reporte es más antiguo que silver (ver 3.5), no se explica porque el origen esté más adelantado: silver sería el que va atrás.
 
-### 3.4 `last_updated` vacía
+### 3.4 Columna `last_updated`
 
-La columna existe y está en NULL en las 107.864 filas. Sin ella no se puede saber cuándo cambió una solicitud ni hacer cargas incrementales confiables. Silver tiene `fecha_actualizacion_silver`, pero esa marca solo dice cuándo cargó silver.
+Está vacía en las 107.864 filas, pero equivale a `fecha_actualizacion_silver`, que sí tiene valor (la última es del 25-11 a las 12:01). No la trato como un problema; solo queda como columna redundante que podrían retirar.
 
 ### 3.5 Lo que silver tiene y el reporte no (459 solicitudes)
 
@@ -100,7 +99,7 @@ Mis cifras coinciden con el resumen en: 95.603 solicitudes, 231 que no están en
 | 10 | Solicitudes que no llegan (3.1) | Por qué el endpoint no entrega las Rectificaciones firmadas y las de "R" antiguas |
 | 10 | RUT distinto (3.2) | Cómo se asigna la persona a la solicitud y por qué unos pocos RUT concentran tantas filas |
 | 8 | Estado y fechas de firma (3.3) | En qué momento se actualiza el estado y por qué la fecha de firma casi no aparece en filas Firmadas |
-| 5 | `last_updated` y clave de la tabla (3.4 y 3.6) | Si se puede poblar y cuál es la clave real |
+| 5 | Clave de la tabla (3.6) | Cuál es la clave única de `decrees_requests` |
 | 7 | Acuerdos | Responsable y fecha por cada punto, y cómo vamos a verificar que quedó resuelto |
 
 ### Preguntas para Ingeniería
@@ -110,9 +109,8 @@ Mis cifras coinciden con el resumen en: 95.603 solicitudes, 231 que no están en
 3. ¿Cómo se determina el RUT que va en cada fila de `decrees_requests`? ¿Qué pasa cuando hay más de una persona asociada al decreto?
 4. ¿Por qué aparecen cinco RUT con cientos de filas? ¿Son cuentas de tramitación, usuarios genéricos u otra cosa?
 5. ¿Cuándo y cómo se actualiza el estado cuando una solicitud se firma? ¿Y la fecha de firma?
-6. ¿Pueden poblar `last_updated`? ¿Con qué significado: fecha de cambio en el origen o de carga?
-7. ¿Cuál es la clave única de la tabla?
-8. ¿Silver DEV y PROD son idénticos y siguen la misma lógica? ¿Hay una carga que explique las 2.371 filas creadas el 24-11?
+6. ¿Cuál es la clave única de la tabla?
+7. ¿Silver DEV y PROD son idénticos y siguen la misma lógica? ¿Hay una carga que explique las 2.371 filas creadas el 24-11?
 
 ### Preguntas para el área de origen
 
