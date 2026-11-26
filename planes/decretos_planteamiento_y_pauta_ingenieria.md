@@ -4,11 +4,12 @@ Planteamiento y pauta para conversarlo con Ingeniería · Victor Araneda · 2026
 
 ## 1. Resumen
 
-Comparé el reporte de decretos del sistema de origen (95.603 solicitudes) con `silver_prod.decretos.decrees_requests` (107.864 filas, 95.822 solicitudes distintas). Silver es casi igual al origen, pero hay tres problemas que no son de gold y que conviene resolver en la ingesta:
+Comparé el reporte de decretos del sistema de origen (95.603 solicitudes) con `silver_prod.decretos.decrees_requests` (107.864 filas, 95.822 solicitudes distintas). Silver es casi igual al origen, pero hay cuatro problemas que no son de gold y que conviene resolver en la ingesta:
 
 1. **240 solicitudes del origen no llegan a silver.** 231 están Firmadas y 9 en Aprobado Nivel I. De las 258 Rectificaciones del origen, solo 34 están en silver.
 2. **283 solicitudes tienen en silver otro RUT** que el del origen. No parece azar: unos pocos RUT concentran cientos de filas.
 3. **El estado no se actualiza al firmar.** 2.724 solicitudes figuran Firmadas en el origen y Aprobado Nivel III en silver.
+4. **En 7 casos el mismo decreto aparece en silver con otro id,** y en 5 de ellos ese id es el de otro decreto del origen (sección 3.7).
 
 Según el resumen que preparó el equipo, esto deja fuera de gold 387 decretos reales (231 que no están en silver y 156 con otro RUT), y gold carga el 99,3 % de lo que debería. El resto del documento explica cómo llegué a estas cifras y qué quiero preguntarles.
 
@@ -79,7 +80,33 @@ Silver tiene 459 solicitudes (916 filas) que no están en el reporte: la mayorí
 
 10.581 solicitudes tienen más de una fila en silver (85.241 tienen una, 10.217 dos, y hasta seis). Es esperable con nombramientos compartidos, pero hay que definir cuál es la clave de la tabla: hoy `codigo_decreto` solo no la identifica.
 
-### 3.7 Contraste con el resumen del equipo
+### 3.7 Ids que no se corresponden entre origen y silver
+
+Revisé si, además de los RUT, hay decretos cuyo id cambia entre origen y silver. La conclusión es que **no es un problema general, pero hay casos concretos**.
+
+**Lo general está consistente.** En las 95.363 solicitudes presentes en ambos lados, el mismo id corresponde al mismo decreto: coinciden el tipo, la unidad académica, la fecha de solicitud y la categoría en el 100 % de los casos, incluso en las 283 con otro RUT. Es decir, en esas 283 silver tiene el decreto correcto con la persona equivocada, y buscando por las características del decreto solo en 1 de ellas aparece la persona correcta bajo otro id.
+
+**Los casos concretos son 7.** Son solicitudes del origen que no existen en silver, pero cuya misma persona y mismas características (unidad, tipo y fecha) sí aparecen en silver bajo otro id:
+
+| Id en origen | Id en silver | Tipo | Qué pasa con el id de silver en el origen |
+|---|---|---|---|
+| 118674 | 97275 | Primer nombramiento | Es el id de otra persona, con el mismo tipo, unidad y fecha |
+| 118675 | 98860 | Renovación | Ídem |
+| 118676 | 108786 | Renovación | Ídem |
+| 118677 | 111029 | Cambio de categoría | Ídem |
+| 118678 | 118236 | Renovación | Ídem |
+| 216260 | 216263 | Rectificación | Es la misma persona |
+| 216264 | 216263 | Rectificación | Es la misma persona: dos ids del origen terminan en uno solo |
+
+Los cinco primeros son los cinco ids consecutivos de una misma persona (2024), que en el origen aparece con 5 solicitudes y en silver con 14 filas. Ninguno de sus 5 ids existe en silver. En su lugar, el RUT de esa persona aparece sobre cinco ids que en el origen son decretos de otras personas del mismo lote (igual tipo, unidad y fecha). Esto encaja con la idea de que, al asignar la persona a un decreto, la ingesta puede mezclar decretos de un mismo lote.
+
+También lo miré al revés: de los 459 ids que solo existen en silver, 4 son decretos que el origen tiene con otro id (diferencias de entre 160 y 5.360).
+
+**Lo que descarté.** Los 394 casos en que el número de decreto difiere entre origen y silver con el mismo RUT no son una inconsistencia: son solicitudes sin número de decreto en el origen (rechazadas o en proceso). Y la búsqueda por unidad, tipo y fecha sin considerar a la persona no sirve como prueba, porque muchos decretos comparten esos tres datos.
+
+**Hipótesis (por confirmar con ellos):** cuando varios decretos comparten unidad, tipo y fecha, la ingesta asigna persona e id por orden de llegada en vez de por una clave propia, y el orden cambia entre cargas.
+
+### 3.8 Contraste con el resumen del equipo
 
 Mis cifras coinciden con el resumen en: 95.603 solicitudes, 231 que no están en silver, 240 en total tras sumar las 9 en proceso, y los 156 con otro RUT. Difieren o quedan por revisar en:
 
@@ -97,7 +124,7 @@ Mis cifras coinciden con el resumen en: 95.603 solicitudes, 231 que no están en
 |---|---|---|
 | 5 | Contexto y cifras | Que ven los números del punto 1 y de dónde salen |
 | 10 | Solicitudes que no llegan (3.1) | Por qué el endpoint no entrega las Rectificaciones firmadas y las de "R" antiguas |
-| 10 | RUT distinto (3.2) | Cómo se asigna la persona a la solicitud y por qué unos pocos RUT concentran tantas filas |
+| 10 | RUT distinto e ids que no se corresponden (3.2 y 3.7) | Cómo se asigna la persona a la solicitud y por qué unos pocos RUT concentran tantas filas |
 | 8 | Estado y fechas de firma (3.3) | En qué momento se actualiza el estado y por qué la fecha de firma casi no aparece en filas Firmadas |
 | 5 | Clave de la tabla (3.6) | Cuál es la clave única de `decrees_requests` |
 | 7 | Acuerdos | Responsable y fecha por cada punto, y cómo vamos a verificar que quedó resuelto |
@@ -108,6 +135,7 @@ Mis cifras coinciden con el resumen en: 95.603 solicitudes, 231 que no están en
 2. De las 240 solicitudes, ¿cuáles reconocen como pérdida de la ingesta y cuáles como un criterio del endpoint?
 3. ¿Cómo se determina el RUT que va en cada fila de `decrees_requests`? ¿Qué pasa cuando hay más de una persona asociada al decreto?
 4. ¿Por qué aparecen cinco RUT con cientos de filas? ¿Son cuentas de tramitación, usuarios genéricos u otra cosa?
+   Y para los 7 casos de la sección 3.7: ¿cómo se asigna el id de decreto cuando varios decretos comparten unidad, tipo y fecha? ¿Puede cambiar entre cargas?
 5. ¿Cuándo y cómo se actualiza el estado cuando una solicitud se firma? ¿Y la fecha de firma?
 6. ¿Cuál es la clave única de la tabla?
 7. ¿Silver DEV y PROD son idénticos y siguen la misma lógica? ¿Hay una carga que explique las 2.371 filas creadas el 24-11?
