@@ -25,8 +25,8 @@ Las tareas que se cargan al ClickUp como trabajo histórico ya vienen cerradas y
 ### 5. Busca a las personas por id: hay nombres que se parecen
 "Karina" coincide con Karina Castro y Karina Oportus; "Patricio Alarcón" con Patricio Elías y con María Paz Alarcón; "Ignacio" con cinco personas. Resuelve siempre con `clickup_get_workspace_members` y guarda el id. Una persona sin tareas abiertas (Ignacio Marín el 26-11, con 17 tareas todas cerradas) no es un error de búsqueda. *(2026-11-26)*
 
-### 6. Hay listas antiguas con nombres repetidos
-Existen dos listas llamadas "Productos base" (`901414418086` y `901408157795`) y dos "Revisiones" (`901414381313` y `901410919477`), más Migración PCD, Hotfixs y Rectificaciones. 21 de las tareas abiertas de Victor están en esas listas antiguas. Trabaja siempre con ids de lista y no mezcles las antiguas en Avances ni Riesgos sin confirmarlo con el usuario. *(2026-11-26)*
+### 6. Hay listas del orden anterior con nombres repetidos, y sus tareas están estancadas
+Existen dos listas llamadas "Productos base" (`901414418086` y `901408157795`) y dos "Revisiones" (`901414381313` y `901410919477`), más Migración PCD, Hotfixs y Rectificaciones. El usuario confirmó que siguen vigentes. 21 de las tareas abiertas de Victor están ahí: ninguna tiene fecha de vencimiento y la última actualización de cada una es de entre noviembre de 2024 y mayo de 2026 (más de seis meses). Identifica estas listas siempre por id, y trata lo que no se mueve hace más de 60 días como conteo de tareas estancadas. *(2026-11-26)*
 
 ### 7. El nombre del estado cerrado cambia según la lista
 Los estados cerrados son `complete`, `completada`, `entregada` (en Vistas) y `completadas` (en Necesidades de datos); en listas antiguas `entregada` aparece como abierto. No dependas del nombre: usa `include_closed` y `date_closed_from`. *(2026-11-26)*

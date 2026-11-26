@@ -35,8 +35,8 @@ Las consultas se hacen sobre todo el espacio de trabajo (sin `list_ids`) con `as
 
 ## Parámetros
 - **Estados cerrados** (cuentan como avance): `complete`, `entregada`, `completada` y `completadas` (el plural existe en *Necesidades de datos*). Deja que ClickUp decida qué está cerrado con `include_closed`; el estado `entregada` es cerrado en Vistas pero **abierto** en algunas listas antiguas.
-- **Listas antiguas** (verificar con el usuario si siguen vigentes; hay nombres duplicados con las listas actuales): Migración PCD `901408694563`, *Productos base* antigua `901408157795`, Hotfix y correcciones `901408157805`, Hotfixs y correcciones `901406402976`, Rectificaciones `901406402974`, *Revisiones* antigua `901410919477`.
-  Mientras no se confirme, sus tareas **no entran** en Avances ni en Riesgos: se informan solo como conteo por persona (observación aparte, fuera de las cuatro líneas).
+- **Listas del orden anterior: vigentes (confirmado por el usuario, 2026-11-26).** Entran en todas las consultas como cualquier otra lista. Hay nombres repetidos con las listas actuales, así que **identifícalas siempre por id**: Migración PCD `901408694563`, *Productos base* antigua `901408157795`, Hotfix y correcciones `901408157805`, Hotfixs y correcciones `901406402976`, Rectificaciones `901406402974`, *Revisiones* antigua `901410919477`. Cuando muestres una tarea de una lista con nombre repetido, indica la lista con su id o describe de cuál se trata.
+- **Tarea estancada:** abierta y sin actualizar hace más de **60 días** (`date_updated`; **verificar** el umbral con el usuario). No entra en las cuatro líneas: se informa como conteo por persona en las observaciones, para decidir si se retoma, se cierra o se archiva.
 - **Bloqueo:** tarea abierta con la etiqueta `bloqueada` o en estado `bloqueada`. El estado `inconsistencia` de Vistas: **verificar** si cuenta como bloqueo.
 - **Etiquetas para escalar** (aún no existen en ClickUp; **crearlas requiere el OK del usuario**): `nivel_a` (gobernanza de datos) y `sin_estandar` (caso sin estándar documentado).
 
@@ -64,7 +64,7 @@ Las consultas se hacen sobre todo el espacio de trabajo (sin `list_ids`) con `as
    - Para el Coordinador: <lo que requiere su decisión, o "nada">
    ```
    Cada línea en pocas frases; los nombres de tareas como enlaces markdown de ClickUp. No inventes motivos de bloqueo: si ClickUp no lo dice, escribe "motivo por confirmar".
-   Después, **fuera del formato**, agrega solo las observaciones útiles para quien arma la daily: personas sin tareas abiertas, tareas en listas antiguas, preguntas pendientes.
+   Después, **fuera del formato**, agrega solo las observaciones útiles para quien arma la daily: personas sin tareas abiertas, tareas estancadas, preguntas pendientes.
 7. **Antes de enviarlo**: muéstraselo al usuario y pregunta si hay algo que ajustar. No lo publiques en ClickUp ni lo envíes tú.
 
 ## Límites
