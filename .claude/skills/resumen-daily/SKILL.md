@@ -38,7 +38,7 @@ Las consultas se hacen sobre todo el espacio de trabajo (sin `list_ids`) con `as
 - **Listas del orden anterior: vigentes (confirmado por el usuario, 2026-11-26).** Entran en todas las consultas como cualquier otra lista. Hay nombres repetidos con las listas actuales, así que **identifícalas siempre por id**: Migración PCD `901408694563`, *Productos base* antigua `901408157795`, Hotfix y correcciones `901408157805`, Hotfixs y correcciones `901406402976`, Rectificaciones `901406402974`, *Revisiones* antigua `901410919477`. Cuando muestres una tarea de una lista con nombre repetido, indica la lista con su id o describe de cuál se trata.
 - **Tarea estancada:** abierta y sin actualizar hace más de **60 días** (`date_updated`; **verificar** el umbral con el usuario). No entra en las cuatro líneas: se informa como conteo por persona en las observaciones, para decidir si se retoma, se cierra o se archiva.
 - **Bloqueo:** tarea abierta con la etiqueta `bloqueada` o en estado `bloqueada`. El estado `inconsistencia` de Vistas: **verificar** si cuenta como bloqueo.
-- **Etiquetas para escalar** (aún no existen en ClickUp; **crearlas requiere el OK del usuario**): `nivel_a` (gobernanza de datos) y `sin_estandar` (caso sin estándar documentado).
+- **Escalamientos:** no hay etiquetas en ClickUp para escalar (decisión del usuario, 2026-11-26: el Coordinador es el administrador del espacio). Se manejan en el registro interno [`metodologia/escalamientos.md`](../../../metodologia/escalamientos.md); el usuario levanta los casos personalmente con el Coordinador. **No crees etiquetas ni comentes en ClickUp para escalar.**
 
 ## Pasos
 1. **Fecha y hora**: llama a `clickup_get_user` y usa su `current_time` (no el reloj propio). Calcula el día hábil anterior y el horizonte con las reglas de arriba.
@@ -50,8 +50,7 @@ Las consultas se hacen sobre todo el espacio de trabajo (sin `list_ids`) con `as
 4. **Riesgos de plazo**: `clickup_filter_tasks` con `assignees`, `due_date_to` = horizonte, `include_closed: false`, `fields` con `due_date` y `assignees`.
    Separa: **vencen hoy o en los próximos 3 días hábiles** y **vencidas recientes** (últimos 7 días): nómbralas con su responsable. **Vencidas antiguas** (más de 14 días): solo conteo.
 5. **Para el Coordinador**: revisa los cinco casos del traspaso y escribe solo lo que corresponda; si no hay nada, escribe `nada`.
-   - Decisión de nivel A (gobernanza de datos): tareas con la etiqueta `nivel_a`.
-   - Caso técnico sin estándar documentado: tareas con la etiqueta `sin_estandar`.
+   - Decisión de nivel A y caso técnico sin estándar documentado: las entradas del registro interno con estado `por levantar` o `levantado`. Si al leer las tareas ves señales de un caso que no está en el registro (un comentario que pide definir qué es dato personal, una anomalía nueva), **avísale al usuario** y no lo decidas tú.
    - Solicitud en riesgo de incumplir el SLA de entrega: tareas del paso 4 con plazo comprometido.
    - Pedido de cambio de prioridad de un solicitante o jefatura: **no se puede detectar desde ClickUp**; pregunta al usuario si hay alguno.
    - Bloqueo que depende de otra área (por ejemplo, Ingeniería de Datos) y supera 3 días hábiles: pregunta cuáles dependen de otra área y desde cuándo, porque ClickUp no lo dice.

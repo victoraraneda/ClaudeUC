@@ -45,7 +45,8 @@ Biblioteca de estándares y glosario: [`metodologia/estandares.md`](../../../met
    Necesito: <qué estándar o criterio debe fijar y para cuándo>
    ```
    Si el caso tiene riesgo de plazo, bloquea a otra persona o área, o es de nivel A, indícalo arriba. Puede juntarse con otros en la reunión semanal de 30 minutos.
-6. **Cuando el Coordinador responde:** propón la nueva fila de la biblioteca (siguiente ID E-xx, regla, alcance, origen con fecha y quién lo definió)
+   **Aviso al usuario:** el Coordinador es el administrador de ClickUp y **el usuario levanta el caso personalmente con él**. No crees etiquetas ni comentes en ClickUp para escalar. Dile claramente "este caso hay que levantarlo al Coordinador", con el texto de arriba listo, y ofrece registrarlo en [`metodologia/escalamientos.md`](../../../metodologia/escalamientos.md) (estado `por levantar`); la entrada se agrega cuando él confirme.
+6. **Cuando el Coordinador responde** (el usuario te lo cuenta): marca la entrada del registro como `resuelto`, con el resultado, y propón la nueva fila de la biblioteca (siguiente ID E-xx, regla, alcance, origen con fecha y quién lo definió)
    y el registro de la decisión. La fila se agrega **solo con confirmación del usuario**; luego se socializa en la daily o la retro.
 7. **Entrega** el texto listo para pegar. **No comentes ni muevas tareas en ClickUp sin confirmación** (regla del proyecto).
 

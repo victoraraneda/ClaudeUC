@@ -41,7 +41,7 @@ Solo llega al Coordinador: una decisión de nivel A; un caso técnico sin están
 | E-16 | Flujo de estados en ClickUp (Productos base): intake, backlog, xplore silver, spec gold, build, qa dev, doc, gobd gate, paso a prod, qa prod, complete. | Productos base | CLAUDE.md | por confirmar |
 
 ## 4. Cómo se agrega un estándar nuevo
-1. Aparece un caso que no encaja: es "primera vez". El Senior pide el estándar al Coordinador (ver skill `registro-decision-tecnica`).
+1. Aparece un caso que no encaja: es "primera vez". El Senior lo levanta personalmente al Coordinador y pide el estándar (ver skill `registro-decision-tecnica`); queda anotado en [`escalamientos.md`](escalamientos.md).
 2. Con la respuesta, se agrega una fila aquí con el siguiente ID (E-17, E-18…), su alcance, el origen con fecha y quién lo definió.
 3. Se avisa al equipo en la daily o en la retro, que es donde se socializa.
 4. Un estándar que cambia se corrige en su fila (con fecha); no se deja uno viejo conviviendo con el nuevo.
