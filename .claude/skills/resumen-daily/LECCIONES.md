@@ -11,16 +11,25 @@ Qué se aprendió al armar el resumen de la daily. **Léelo antes de empezar.**
 ## Lecciones
 
 ### 1. Con tantas tareas bloqueadas, el resumen debe ir por conteos
-En las listas del tablero había 36 tareas con la etiqueta `bloqueada` a la vez (32 en Vistas y 4 en Productos base). Listarlas una por una haría ilegible la daily: resume por lista y destaca solo las más antiguas o las que ponen en riesgo una entrega. *(2026-11-26, prueba con el tablero real)*
+En seis listas operativas había 36 tareas con la etiqueta `bloqueada` a la vez (32 en Vistas y 4 en Productos base), y **ninguna está asignada a las cinco personas seguidas** (no verifiqué si tienen otro responsable o ninguno). Listarlas una por una haría ilegible la daily: resume por persona, y las bloqueadas de otras personas déjalas como observación aparte. *(2026-11-26, prueba con el tablero real)*
 
 ### 2. No se puede medir el tiempo en estado: falta un ClickApp
 `clickup_get_bulk_tasks_time_in_status` falla porque el ClickApp "Total time in Status" no está habilitado. Sin eso no se sabe desde cuándo está bloqueada una tarea ni si pasó de 3 días hábiles; hay que preguntarlo al usuario o pedir al administrador que lo habilite (Settings, ClickApps). *(2026-11-26)*
 
 ### 3. Muchas tareas vencidas hace meses inflarían la línea de riesgos
-Había 30 tareas abiertas con plazo vencido o próximo; la mayoría vencieron entre marzo y octubre y casi todas no tienen responsable. Los riesgos reales eran 5 (vencen hoy o mañana, o vencieron ayer). Separa lo vigente de lo antiguo y deja lo antiguo como conteo. *(2026-11-26)*
+En seis listas había 30 tareas abiertas con plazo vencido o próximo; la mayoría vencieron entre marzo y octubre y 20 de las 30 no tienen responsable. Los riesgos reales eran 5. Separa lo vigente de lo antiguo y deja lo antiguo como conteo. *(2026-11-26)*
 
 ### 4. Los avances pueden incluir tareas registradas ya cerradas
-Las tareas que se cargan al ClickUp como trabajo histórico ya vienen cerradas y cuentan como "avance" del día en que se crearon (el 25-11 entraron 7 así). Si el resultado parece inflado, pregunta al usuario si esas cuentan. *(2026-11-26)*
+Las tareas que se cargan al ClickUp como trabajo histórico ya vienen cerradas y cuentan como "avance" del día en que se crearon (el 25-11 entraron 11 así para las cinco personas seguidas). Si el resultado parece inflado, pregunta al usuario si esas cuentan. *(2026-11-26)*
+
+### 5. Busca a las personas por id: hay nombres que se parecen
+"Karina" coincide con Karina Castro y Karina Oportus; "Patricio Alarcón" con Patricio Elías y con María Paz Alarcón; "Ignacio" con cinco personas. Resuelve siempre con `clickup_get_workspace_members` y guarda el id. Una persona sin tareas abiertas (Ignacio Marín el 26-11, con 17 tareas todas cerradas) no es un error de búsqueda. *(2026-11-26)*
+
+### 6. Hay listas antiguas con nombres repetidos
+Existen dos listas llamadas "Productos base" (`901414418086` y `901408157795`) y dos "Revisiones" (`901414381313` y `901410919477`), más Migración PCD, Hotfixs y Rectificaciones. 21 de las tareas abiertas de Victor están en esas listas antiguas. Trabaja siempre con ids de lista y no mezcles las antiguas en Avances ni Riesgos sin confirmarlo con el usuario. *(2026-11-26)*
+
+### 7. El nombre del estado cerrado cambia según la lista
+Los estados cerrados son `complete`, `completada`, `entregada` (en Vistas) y `completadas` (en Necesidades de datos); en listas antiguas `entregada` aparece como abierto. No dependas del nombre: usa `include_closed` y `date_closed_from`. *(2026-11-26)*
 
 ## Propuestas pendientes de OK
 _(ninguna)_
