@@ -602,6 +602,7 @@ Ver `planes/diseno_documentacion_replicable.md`: registro (`gold_dev.gobernanza.
 - **P-32 · v1.3 desplegada en dev (2026-11-23)** en personas y estaciones_regionales. Abiertos: módulo común, modo solo-documentar, B-1 firma de Gobierno, B-5 cuenta de servicio y avisos/previo de prod, cierre del token temporal.
 - **P-32 · modo solo-documentar (2026-11-23):** hecho en la herramienta (v1.4) y probado con nodo sintético; falta desplegar y probar en vivo en dev. Siguen abiertos: módulo común, B-1 firma de Gobierno, B-5 cuenta de servicio y avisos/previo de prod, cierre del token.
 - **P-32 · H6 resuelto (2026-11-23):** modo solo-documentar (v1.4) desplegado y probado en vivo en dev en los 2 VDP. Siguen abiertos: módulo común con Ingeniería, B-1 firma de Gobierno, B-5 cuenta de servicio y avisos/previo de prod, cierre del token temporal.
+- **P-32 · 2026-11-24 a 26:** tabla `gold_dev.gobernanza.documentacion_avisos_v2` creada y bloque v1.5 desplegado en dev (estaciones_regionales y personas). Propuesta a Ingeniería del módulo común redactada y auditada (`planes/propuesta_ingenieria_modulo_comun.md`, informe `planes/auditorias/2026-11-25_propuesta_modulo_comun.md`), **sin enviar**. Siguen abiertos: Fase 0 (prueba de import desde un Volume en dev), `GRANT` y retención de la v2 (nombres reales del grupo de Gobierno y de la cuenta de servicio), cuenta de servicio de ClickUp y cierre del token personal, firma de Gobierno de la spec, `subdominio`, y la decisión de Ingeniería sobre qué hacer si el módulo no se encuentra.
 
 ## E. Herramientas de trabajo
 
@@ -612,3 +613,17 @@ Ver `planes/diseno_documentacion_replicable.md`: registro (`gold_dev.gobernanza.
 - Por verificar: si la cuenta u organización tiene Remote Control habilitado; cómo se responden las aprobaciones de permisos desde el celular (probar con algo inocuo).
 - Regla que se mantiene: el SQL se muestra y se espera el OK explícito antes de ejecutar, también desde el celular.
 - Cuando el usuario lo pida: activar Remote Control (la app pide aprobar) y confirmar en la app móvil que se ve la conversación.
+
+### P-34 · Nuevo rol (traspaso al Analista Senior, 2026-11-18): definiciones y skills pendientes — abierto
+- **Por definir con el usuario o el Coordinador:** qué accesos se piden a un nuevo integrante y quién los gestiona; qué políticas UC están vigentes y dónde están sus documentos oficiales; inventario de las verificaciones automáticas de los analistas junior (nivel C); SLA de entrega (el traspaso lo nombra sin valores); principios y límites del carril rápido; confirmación de cada uno de los 16 estándares de `metodologia/estandares.md`; etapa vigente, fecha de inicio y tasa de muestreo (`metodologia/muestreo.md`).
+- **Skills aún no creadas:** tablas de referencia (diseño, carga y mantenimiento) y protección de datos (depende de definiciones del Coordinador, nivel A).
+- Hecho: `registro-decision-tecnica`, `resumen-daily`, `revision-tecnica-nivel-b`, `muestreo-calibracion`, `onboarding-nuevo-integrante`; criterios de escalamiento analista→Senior confirmados; escalamiento sin etiquetas (se avisa al usuario).
+
+### P-35 · Decretos: diferencias entre el reporte de origen y `silver_prod.decretos.decrees_requests` (2026-11-25/26) — abierto
+- Documento y pauta listos (`planes/decretos_planteamiento_y_pauta_ingenieria.md` y su PDF `_v2`; el PDF sin sufijo está desactualizado), **sin enviar**. Hallazgos: 240 solicitudes que no llegan a silver (231 Firmadas, 9 en Aprobado Nivel I), 283 con otro RUT en silver (cinco RUT concentran cientos de filas), 2.724 Firmadas en origen que silver deja en Aprobado Nivel III, y 7 casos de ids que no se corresponden.
+- Pendiente: elegir el canal y enviar (a Ingeniería solo ids, no listados con RUT); la fecha de extracción del reporte de origen (cierra el punto de las 459 solicitudes que solo están en silver); leer `decrees_current` (no se leyó); reunión con Ingeniería; borrar o reemplazar el PDF antiguo.
+
+### P-36 · ClickUp: tareas estancadas y vencidas del seguimiento de la daily (2026-11-26) — abierto
+- 21 tareas abiertas de Victor están en listas del orden anterior (Migración PCD, Hotfixs y correcciones, Rectificaciones y copias antiguas de Productos base y Revisiones): ninguna tiene fecha y llevan entre 6 y 24 meses sin actualizarse; 14 están en "en revisión". Revisar con el usuario cuáles retomar, cerrar o archivar (cualquier cambio con su OK).
+- `Revisión Víctor` (`1k59w4vek4f`, Productos base) venció el 2026-11-25.
+- Para medir el tiempo en estado haría falta que un administrador habilite el ClickApp "Total time in Status".
