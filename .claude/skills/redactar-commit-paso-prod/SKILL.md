@@ -8,6 +8,11 @@ description: Redacta el mensaje de commit detallado y la solicitud de paso a pro
 Ingeniería hace el push y el paso a PROD. Tu trabajo es que reciban **el mayor detalle posible**.
 **Nunca hagas push, merge ni cambies de rama**; solo redacta el texto y deja listo el checklist.
 
+## Lecciones (leer antes y proponer después)
+- **Antes de reunir la información:** lee [`LECCIONES.md`](LECCIONES.md); recoge errores que ya cometimos en pedidos de paso a prod.
+- **Al terminar:** si aprendiste algo nuevo y verificable, propónselo al usuario (regla, motivo con evidencia, fecha) y guárdalo
+  **solo con su OK**. Sin datos personales. Detalle de las reglas en el propio archivo.
+
 ## Qué reunir (pregunta solo lo que no puedas leer tú)
 1. **Producto**: tabla destino `gold_dev.<esquema>.<tabla>` y archivos entregados en
    `/Workspace/Users/victor.araneda@uc.cl/designer_data/src/Notebook Designer/GOLD` (rama `dev`):

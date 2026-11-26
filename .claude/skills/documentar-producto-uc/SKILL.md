@@ -25,6 +25,11 @@ tarea ClickUp. Si algo falta, repórtalo como brecha; no lo rellenes con texto p
   de prueba). Por eso el flujo de esta skill es **CSV → SQL revisado → aplicación en `gold_dev`**, y se acopla al
   registro cuando exista.
 
+## Lecciones (leer antes y proponer después)
+- **Antes del paso 1:** lee [`LECCIONES.md`](LECCIONES.md); recoge errores que ya cometimos al documentar.
+- **Al terminar:** si aprendiste algo nuevo y verificable, propónselo al usuario (regla, motivo con evidencia, fecha) y guárdalo
+  **solo con su OK**. Sin datos personales. Detalle de las reglas en el propio archivo.
+
 ## Flujo
 1. **Identifica el producto**: tabla `gold_dev.<esquema>.<tabla>` y su tarea ClickUp (lista *Productos base*
    `901414418086`; el nombre técnico está en la tarea, se usa el `task_id`, no se busca por nombre). Lee la tarea

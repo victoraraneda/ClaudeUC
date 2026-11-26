@@ -9,6 +9,11 @@ Los QA del equipo viven como notebooks `QA gold_dev.<esquema>.<tabla>` en
 `/Workspace/Productos_de_datos/QA Dev/` (modelo: `QA gold_dev.academico.decretos`). Esta skill replica su estructura.
 **No ejecutes nada que escriba**; consultas `SELECT` con el CLI (`-p DEFAULT`) y reporta agregados.
 
+## Lecciones (leer antes y proponer después)
+- **Antes de empezar:** lee [`LECCIONES.md`](LECCIONES.md); recoge errores que ya cometimos o falsos hallazgos que ya descartamos.
+- **Al terminar:** si aprendiste algo nuevo y verificable, propónselo al usuario (regla, motivo con evidencia, fecha) y guárdalo
+  **solo con su OK**. Sin datos personales. Detalle de las reglas en el propio archivo.
+
 ## Estructura del QA (como en los notebooks existentes)
 1. **Portada**: tabla evaluada, tarea ClickUp y estado, clave primaria, última ejecución, **granularidad**
    (qué representa una fila), **qué SÍ entra** y **qué NO entra** (sale de la spec de la tarea).
