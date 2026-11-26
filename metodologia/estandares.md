@@ -19,6 +19,9 @@ Estado de cada entrada: todas salen de decisiones ya tomadas en el proyecto (`CL
 ## 2. Qué se escala al Coordinador (y qué no)
 Solo llega al Coordinador: una decisión de nivel A; un caso técnico sin estándar documentado; una solicitud en riesgo de incumplir el SLA de entrega; un pedido de cambio de prioridad de un solicitante o jefatura; un bloqueo que depende de otra área y lleva más de 3 días hábiles. Todo lo demás lo resuelve el Senior y se registra en la tarea.
 
+### Qué escala un analista al Senior (confirmado por el usuario, 2026-11-26)
+Un analista lleva al Senior: un caso sin estándar o dudoso (primera vez); un caso que toca datos personales o sensibles, una definición que afecta a otras unidades, una excepción o un estándar nuevo (nivel A); el riesgo de no llegar al plazo, apenas se note; un bloqueo de otra área de más de 3 días hábiles; un pedido de cambio de prioridad o de alcance de un solicitante o jefatura; un "cambio menor" que termina tocando la lógica (pasa a nivel B); y cualquier cosa que implique escribir en producción o compartir datos personales.
+
 ## 3. Estándares vigentes
 
 | ID | Estándar | Alcance | Origen | Confirmación |

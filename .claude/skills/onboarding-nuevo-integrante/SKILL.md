@@ -12,7 +12,7 @@ Nada de datos personales del nuevo integrante en archivos que se respalden: usa 
 ## Contenido del onboarding (definido por el usuario, 2026-11-26)
 1. **Cultura UC, leve:** las políticas UC, a nivel de comprensión general, no de memorizar.
 2. **Cómo abordar las tareas que se le asignen.**
-3. **Cuándo escalar al Senior** (al usuario).
+3. **Cuándo escalar al Senior** (al usuario), con los criterios del módulo 3, confirmados.
 4. **La metodología de trabajo.**
 
 ## Lecciones (leer antes y proponer después)
@@ -44,8 +44,8 @@ Nada de datos personales del nuevo integrante en archivos que se respalden: usa 
 - **Qué no hace jamás:** escribir en `*_prod`, traer filas con datos personales a un chat o a un archivo, ni ejecutar cambios sin confirmación (estándares E-07 y E-15).
 - **Documentación y paso a producción:** quién hace qué (el paso a prod lo hace Ingeniería; el analista deja el VDP y su `job.json` y redacta el commit; la documentación se llena en Unity Catalog).
 
-### Módulo 3. Cuándo escalar al Senior (propuesta: se enseña el primer día y se practica en cada tarea)
-**Propuesta de criterios, por verificar con el usuario** (el traspaso define qué escala el Senior al Coordinador, pero no qué escala el analista al Senior; estos son un reflejo de esos):
+### Módulo 3. Cuándo escalar al Senior (se enseña el primer día y se practica en cada tarea)
+**Criterios confirmados por el usuario el 2026-11-26** (el traspaso define qué escala el Senior al Coordinador, pero no qué escala el analista al Senior; estos son un reflejo de esos):
 - No encuentra un estándar para el caso, o no está seguro de que aplique: **es "primera vez"; pregunta antes de decidir.**
 - El caso toca datos personales o sensibles, una definición que afecta a otras unidades, una excepción o un estándar nuevo (nivel A): **no lo decide; lo lleva al Senior**, que lo levanta al Coordinador.
 - Siente que no llegará al plazo, o la tarea se atrasa: avisa **apenas lo note**, no al vencer.
