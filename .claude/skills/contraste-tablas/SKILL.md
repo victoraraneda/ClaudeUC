@@ -8,6 +8,11 @@ description: Compara dos tablas de Databricks (por ejemplo una tabla nueva de go
 Valida que una tabla nueva calza con su referencia. **Nunca traigas filas al chat**: solo conteos y agregados
 (CLAUDE.md, reglas de oro). Solo `SELECT`. Lectura de `gold_prod` permitida; otros `_prod`, preguntar primero.
 
+## Lecciones (leer antes y proponer después)
+- **Antes del paso 1:** lee [`LECCIONES.md`](LECCIONES.md); recoge errores que ya cometimos con estos contrastes.
+- **Al terminar:** si aprendiste algo nuevo y verificable, propónselo al usuario (regla, motivo con evidencia, fecha) y guárdalo
+  **solo con su OK**. Sin datos personales. Detalle de las reglas en el propio archivo.
+
 ## Pasos
 1. **Identifica el par** (nueva, referencia). Usa el mapeo de `planes/normalizacion_estudiante.md` para los nombres
    (`persona→personas`, `estado_academico→estados_academicos`, `grados_y_titulos→graduaciones`, etc.).
