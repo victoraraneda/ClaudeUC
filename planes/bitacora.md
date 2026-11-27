@@ -372,6 +372,8 @@ Solo `gold_dev`. Todo lo demás de este proyecto han sido lecturas y archivos lo
 
 - **2026-11-27** — **Decisión del usuario sobre la regla de `derechos_autor`:** las personas con RUT pero estamento vacío o "Sin información" (zona gris) se incluyen **solo si están en `autores_internos`**; las que solo aparecen como coautores no entran. Regla final en `planes/ddaa_verificacion_autores.sql` (bloque 5), medida en solo lectura sobre `silver_dev`: 1.935 filas frente a 1.461 de hoy (474 nuevas, 0 que se pierdan), 566 de 580 registros con al menos una fila (hoy 464), sin llaves duplicadas. **No aplicada a ningún VDP**; cambiaría lo que "entra" al producto, así que falta actualizar su especificación.
 
+- **2026-11-27** — **Documento de la regla y de los datos de la revisión de autores:** `planes/derechos_autor_regla_autores.md` (estructura de `registros_ddaa`, duplicados, personas solo en un grupo, personas no UC, regla final y su efecto: 1.461 a 1.935 filas, 464 a 566 registros; decisiones y pendientes). Sin datos personales. Archivo nuevo, no agregado a las tareas de ClickUp.
+
 ## 5. Cómo mantener esta bitácora
 - Después de **cada** escritura en Databricks, decisión del usuario o archivo nuevo: una línea en la sección 4 y, si
   cambia el estado de la ejecución, actualizar las secciones 1 y 3. No esperar al final de la sesión.
