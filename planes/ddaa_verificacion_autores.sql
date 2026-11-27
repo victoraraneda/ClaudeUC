@@ -59,12 +59,17 @@ LEFT ANTI JOIN pg2 b USING (reg, pid);
 
 -- ============================================================================================
 -- 5) REGLA PROPUESTA para el producto academico.derechos_autor (NO aplicada a ningún VDP)
---    Una fila por (registro, RUT) sobre la UNIÓN de Grupo 1 y Grupo 2, solo personas UC.
+--    Una fila por (registro, RUT) sobre la UNIÓN de Grupo 1 y Grupo 2. Personas incluidas:
+--      - con RUT y estamento UC claro (académico, estudiante, funcionario...), estén en el grupo que estén; y
+--      - con RUT y estamento vacío o "Sin información" (zona gris) SOLO si ya están en autores_internos (decisión del usuario, 2026-11-27).
+--    Nunca entran las personas "solo Persona Externa" ni las que no existen en `personas` o no tienen RUT.
 --    Reemplaza el JOIN `ARRAY_CONTAINS(FROM_JSON(r.autores_internos...), p.id)` del nodo `derechos_autor`.
---    Efecto medido: hoy 1.461 filas (464 registros) -> 2.009 filas (567 de 580 registros); llave id_interno-rut sin duplicados.
 -- ============================================================================================
--- (reutiliza las CTE g1raw, g1, g2 de la BASE; en el VDP los orígenes se llaman `registros_ddaa` y `personas`)
-, autores AS (SELECT reg, pid FROM pg1 UNION SELECT reg, pid FROM pg2)
+-- (reutiliza las CTE g1raw, g1, g2, pg1, pg2, pp de la BASE; en el VDP los orígenes se llaman `registros_ddaa` y `personas`)
+, autores AS (
+    SELECT reg, pid, max(en_g2) AS en_g2
+    FROM (SELECT reg, pid, 0 AS en_g2 FROM pg1 UNION ALL SELECT reg, pid, 1 AS en_g2 FROM pg2)
+    GROUP BY reg, pid)
 SELECT DISTINCT
     CONCAT(r.id_interno, '-', REPLACE(SPLIT(p.rut, '-')[0], '.', '')) AS llave_derecho_autor,
     CAST(r.id_interno AS STRING) AS id_interno_derecho_autor,
@@ -74,4 +79,5 @@ FROM r
 JOIN autores a ON a.reg = r.id
 JOIN pp p ON p.id = a.pid
 WHERE p.rut IS NOT NULL
-  AND (p.estamento IS NULL OR p.estamento <> '["Persona Externa"]');
+  AND (p.estamento IS NULL OR p.estamento <> '["Persona Externa"]')
+  AND ((p.estamento IS NOT NULL AND p.estamento NOT LIKE '%Sin Informaci%') OR a.en_g2 = 1);
