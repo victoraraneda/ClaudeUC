@@ -59,17 +59,15 @@ LEFT ANTI JOIN pg2 b USING (reg, pid);
 
 -- ============================================================================================
 -- 5) REGLA PROPUESTA para el producto academico.derechos_autor (NO aplicada a ningún VDP)
---    Una fila por (registro, RUT) sobre la UNIÓN de Grupo 1 y Grupo 2. Personas incluidas:
---      - con RUT y estamento UC claro (académico, estudiante, funcionario...), estén en el grupo que estén; y
---      - con RUT y estamento vacío o "Sin información" (zona gris) SOLO si ya están en autores_internos (decisión del usuario, 2026-11-27).
---    Nunca entran las personas "solo Persona Externa" ni las que no existen en `personas` o no tienen RUT.
+--    Una fila por (registro, RUT) sobre la UNIÓN de Grupo 1 y Grupo 2.
+--    Entra toda persona que exista en `personas` y tenga RUT. SIN filtro por estamento (decisión del usuario, 2026-11-27).
+--    Quedan fuera solo las personas que no existen en `personas` o no tienen RUT.
 --    Reemplaza el JOIN `ARRAY_CONTAINS(FROM_JSON(r.autores_internos...), p.id)` del nodo `derechos_autor`.
+--    Efecto medido: hoy 1.461 filas (464 registros) -> 2.090 filas (569 registros), 0 filas actuales que se pierdan, llave id_interno-rut sin duplicados.
+--    Ojo: entran 27 personas "solo Persona Externa" (81 filas) y 74 filas de personas sin estamento que solo aparecen como coautores.
 -- ============================================================================================
 -- (reutiliza las CTE g1raw, g1, g2, pg1, pg2, pp de la BASE; en el VDP los orígenes se llaman `registros_ddaa` y `personas`)
-, autores AS (
-    SELECT reg, pid, max(en_g2) AS en_g2
-    FROM (SELECT reg, pid, 0 AS en_g2 FROM pg1 UNION ALL SELECT reg, pid, 1 AS en_g2 FROM pg2)
-    GROUP BY reg, pid)
+, autores AS (SELECT reg, pid FROM pg1 UNION SELECT reg, pid FROM pg2)
 SELECT DISTINCT
     CONCAT(r.id_interno, '-', REPLACE(SPLIT(p.rut, '-')[0], '.', '')) AS llave_derecho_autor,
     CAST(r.id_interno AS STRING) AS id_interno_derecho_autor,
@@ -78,6 +76,4 @@ SELECT DISTINCT
 FROM r
 JOIN autores a ON a.reg = r.id
 JOIN pp p ON p.id = a.pid
-WHERE p.rut IS NOT NULL
-  AND (p.estamento IS NULL OR p.estamento <> '["Persona Externa"]')
-  AND ((p.estamento IS NOT NULL AND p.estamento NOT LIKE '%Sin Informaci%') OR a.en_g2 = 1);
+WHERE p.rut IS NOT NULL;

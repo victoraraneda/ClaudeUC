@@ -6,7 +6,7 @@ Revisión sobre `silver_dev.dtd__patentes.registros_ddaa` · 2026-11-27 · solo 
 
 El producto `academico.derechos_autor` hoy genera filas únicamente para las personas que están en la columna `autores_internos`. Pero la tabla de origen guarda más autores en `autor_principal` y en `autor_a_2` a `autor_a_18`, y esas personas no aparecen en el producto.
 
-Revisé esas columnas contra `autores_internos` y contra la tabla `personas` (siempre `silver_dev.dtd__patentes.personas`, la misma que ya usa el VDP; no es la tabla de académicos ni la de funcionarios de Gold) y definí una regla que incluye a todas las personas UC que se pueden identificar. Con esa regla el producto pasa de **1.461 a 1.935 filas** (474 nuevas, ninguna se pierde) y de **464 a 566 registros** con al menos una fila. La llave `id_interno-rut` no tiene duplicados.
+Revisé esas columnas contra `autores_internos` y contra la tabla `personas` (siempre `silver_dev.dtd__patentes.personas`, la misma que ya usa el VDP; no es la tabla de académicos ni la de funcionarios de Gold) y definí una regla que incluye a todas las personas del Grupo 1 y del Grupo 2 que se pueden identificar por su RUT. Con esa regla el producto pasa de **1.461 a 2.090 filas** (629 nuevas, ninguna se pierde) y de **464 a 569 registros** con al menos una fila. La llave `id_interno-rut` no tiene duplicados.
 
 La regla no está aplicada a ningún VDP. Cambia lo que "entra" al producto, así que antes hay que actualizar su especificación.
 
@@ -92,31 +92,31 @@ El detalle de **cuáles** son esas 179 personas no está en este documento (son 
 ## 4. Cómo funciona hoy el producto
 El nodo `derechos_autor` del VDP cruza `registros_ddaa` con `personas` así: `ARRAY_CONTAINS(FROM_JSON(r.autores_internos, 'ARRAY<STRING>'), p.id)`. Genera una fila por registro y persona con RUT, con la llave `llave_derecho_autor = id_interno-rut` y el RUT tomado de `personas`. No usa ninguna columna del Grupo 1.
 
-## 5. Definición de persona UC
-"Persona" y `personas` se refieren siempre a **`silver_dev.dtd__patentes.personas`**. Que una persona sea UC se decide solo con su `estamento` en esa tabla; **no se validó contra otro registro institucional** (por ejemplo, las tablas de académicos o de funcionarios), lo que queda como una verificación posible.
+## 5. Qué personas entran
+"Persona" y `personas` se refieren siempre a **`silver_dev.dtd__patentes.personas`**.
 
-Una persona se considera UC si cumple todo esto:
-1. Existe en `personas` (su id aparece en cualquiera de los dos grupos).
+**No se usa ningún filtro por estamento** (decisión del usuario, 2026-11-27). Entra toda persona que:
+1. Existe en `personas` (su id aparece en cualquiera de los dos grupos), y
 2. Tiene RUT.
-3. Su estamento **no es solo "Persona Externa"**.
-4. Su estamento es claro (distinto de vacío y de "Sin información"), **o** está en `autores_internos`.
 
-Una persona con estamento `["Persona Externa","Académico(a)"]` cuenta como UC (tiene un estamento UC además del externo). Una con `["Sin Información","Académico(a)"]` cae en la zona gris.
+Quedan fuera solo las que no existen en `personas` (152 personas, 218 pares) o no tienen RUT. Por eso la regla ya no usa la distinción UC / no UC de la sección 3.4: esa clasificación sigue siendo útil para entender los datos, pero no decide quién entra.
+
+**Lo que esto implica:** entran personas que con un filtro por estamento habrían quedado fuera.
+- **27 personas "solo Persona Externa"**, que aportan **81 filas** (filas que no existirían si no fuera por ellas). Sus RUT quedarían en la columna `rut_academico`.
+- **74 filas** de personas con estamento vacío o "Sin información" que aparecen únicamente como coautores (no están en `autores_internos`).
 
 ## 6. La regla
-**Una fila por (registro, RUT) sobre la unión de ambos grupos** (`autor_principal`, `autor_a_2` a `autor_a_18` y `autores_internos`), incluyendo solo a las personas que cumplen la definición de la sección 5. Se mantienen la llave y el resto de las columnas actuales.
+**Una fila por (registro, RUT) sobre la unión de ambos grupos** (`autor_principal`, `autor_a_2` a `autor_a_18` y `autores_internos`), para toda persona con RUT que exista en `personas`. Se mantienen la llave y el resto de las columnas actuales.
 
-En el VDP el cambio es reemplazar el `JOIN` por la unión de autores y agregar el filtro:
+En el VDP el cambio es reemplazar el `JOIN` por la unión de autores:
 
 ```sql
--- autores = unión de los dos grupos, marcando si la persona está en autores_internos
+-- autores = unión de los dos grupos (ids de personas por registro)
 SELECT DISTINCT ...
 FROM registros_ddaa r
 JOIN autores a ON a.reg = r.id
 JOIN personas p ON p.id = a.pid
 WHERE p.rut IS NOT NULL
-  AND (p.estamento IS NULL OR p.estamento <> '["Persona Externa"]')
-  AND ((p.estamento IS NOT NULL AND p.estamento NOT LIKE '%Sin Informaci%') OR a.en_g2 = 1)
 ```
 
 La consulta completa (con la lectura de las 18 columnas) está en el bloque 5 de `planes/ddaa_verificacion_autores.sql`.
@@ -127,20 +127,21 @@ Todas las variantes con la misma base de datos (`silver_dev`):
 | Variante | Filas | Filas nuevas frente a hoy |
 |---|---|---|
 | Hoy (solo `autores_internos`) | 1.461 | |
-| Todas las personas con RUT de ambos grupos (incluye externas y zona gris) | 2.090 | 629 |
-| Sin las "solo Persona Externa" (zona gris incluida) | 2.009 | 548 |
-| **Regla final (zona gris solo si está en `autores_internos`)** | **1.935** | **474** |
+| **Regla final: toda persona con RUT de ambos grupos, sin filtro por estamento** | **2.090** | **629** |
+| Con filtro: sin las "solo Persona Externa" (zona gris incluida) | 2.009 | 548 |
+| Con filtro: zona gris solo si está en `autores_internos` | 1.935 | 474 |
 
-Con la regla final: 0 filas actuales se pierden, 566 registros tienen al menos una fila (hoy 464) y no hay llaves `id_interno-rut` duplicadas.
+Con la regla final: 0 filas actuales se pierden, 569 registros tienen al menos una fila (hoy 464) y no hay llaves `id_interno-rut` duplicadas.
 
-Quedan **14 registros sin ninguna fila**: 2 no tienen `id_interno` ni autores, y 12 no tienen ninguna persona que cumpla la regla.
+Quedan **11 registros sin ninguna fila**: 2 no tienen `id_interno` ni autores, y 9 no tienen ninguna persona con RUT.
 
 ## 8. Decisiones tomadas
-- **Zona gris** (RUT sin estamento): se incluye solo si la persona ya está en `autores_internos` (decisión del usuario, 2026-11-27). Así no se pierde ninguna fila que existe hoy, y no entran quienes solo aparecen como coautores sin estamento.
+- **Sin filtro por estamento** (decisión del usuario, 2026-11-27). Antes se había decidido incluir la zona gris solo si la persona estaba en `autores_internos` (1.935 filas); después se quitó el filtro por completo.
 - La regla no se agrega a las tareas de ClickUp (pedido del usuario).
 
 ## 9. Pendientes y puntos a decidir
 - **Aplicar al VDP:** agrega coautores y cambia lo que "entra" al producto, por lo que probablemente hay que actualizar la especificación antes. No se aplicó nada.
+- **Personas externas en `rut_academico`:** sin filtro por estamento entran 27 personas "solo Persona Externa" (81 filas). La columna se llama `rut_academico`; conviene confirmar que es lo deseado.
 - **152 personas no existen en `personas`** (218 pares, todas como coautores): no se pueden asignar porque no hay RUT. Si son UC, la solución está en cargarlas a `personas`, no en la regla. La lista está en la consulta 1.
 - **131 autores principales no están en `autores_internos`** (120 son UC) y hay 105 registros con `autores_internos` vacío: es un tema de calidad del dato de origen que quizás convenga informar a quien lo mantiene.
 - **Rol del autor:** el producto no distingue autor principal de coautor. Si se quiere, se puede agregar una columna de rol; no está hecho.
@@ -148,6 +149,6 @@ Quedan **14 registros sin ninguna fila**: 2 no tienen `id_interno` ni autores, y
 
 ## 10. Alcance y límites
 - La revisión se hizo sobre `silver_dev`, no sobre producción, con los datos del 2026-11-27.
-- "Persona UC" es una definición de trabajo basada en `estamento`; no se consideraron `vigencia` ni `fallecido`.
+- Sin el filtro por estamento, entra toda persona con RUT en `personas`; no se validó contra otro registro institucional (por ejemplo, las tablas de académicos o de funcionarios) ni se consideraron `vigencia` ni `fallecido`.
 - No se muestra ningún nombre ni RUT: todo son conteos. Las listas se obtienen con `planes/ddaa_verificacion_autores.sql` (solo `SELECT`, para correr en Databricks).
-- Cifras comprobadas con consultas ejecutadas el mismo día; las consultas 1 a 5 del archivo SQL dieron 179, 4, 974 (847 + 127), 131 y la regla (1.935 filas con la versión final).
+- Cifras comprobadas con consultas ejecutadas el mismo día; las consultas 1 a 4 del archivo SQL dieron 179, 4, 974 (847 + 127) y 131, y la regla final dio 2.090 filas.
