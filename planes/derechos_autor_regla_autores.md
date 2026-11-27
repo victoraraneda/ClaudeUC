@@ -6,7 +6,7 @@ Revisión sobre `silver_dev.dtd__patentes.registros_ddaa` · 2026-11-27 · solo 
 
 El producto `academico.derechos_autor` hoy genera filas únicamente para las personas que están en la columna `autores_internos`. Pero la tabla de origen guarda más autores en `autor_principal` y en `autor_a_2` a `autor_a_18`, y esas personas no aparecen en el producto.
 
-Revisé esas columnas contra `autores_internos` y contra la tabla `personas` y definí una regla que incluye a todas las personas UC que se pueden identificar. Con esa regla el producto pasa de **1.461 a 1.935 filas** (474 nuevas, ninguna se pierde) y de **464 a 566 registros** con al menos una fila. La llave `id_interno-rut` no tiene duplicados.
+Revisé esas columnas contra `autores_internos` y contra la tabla `personas` (siempre `silver_dev.dtd__patentes.personas`, la misma que ya usa el VDP; no es la tabla de académicos ni la de funcionarios de Gold) y definí una regla que incluye a todas las personas UC que se pueden identificar. Con esa regla el producto pasa de **1.461 a 1.935 filas** (474 nuevas, ninguna se pierde) y de **464 a 566 registros** con al menos una fila. La llave `id_interno-rut` no tiene duplicados.
 
 La regla no está aplicada a ningún VDP. Cambia lo que "entra" al producto, así que antes hay que actualizar su especificación.
 
@@ -93,6 +93,8 @@ El detalle de **cuáles** son esas 179 personas no está en este documento (son 
 El nodo `derechos_autor` del VDP cruza `registros_ddaa` con `personas` así: `ARRAY_CONTAINS(FROM_JSON(r.autores_internos, 'ARRAY<STRING>'), p.id)`. Genera una fila por registro y persona con RUT, con la llave `llave_derecho_autor = id_interno-rut` y el RUT tomado de `personas`. No usa ninguna columna del Grupo 1.
 
 ## 5. Definición de persona UC
+"Persona" y `personas` se refieren siempre a **`silver_dev.dtd__patentes.personas`**. Que una persona sea UC se decide solo con su `estamento` en esa tabla; **no se validó contra otro registro institucional** (por ejemplo, las tablas de académicos o de funcionarios), lo que queda como una verificación posible.
+
 Una persona se considera UC si cumple todo esto:
 1. Existe en `personas` (su id aparece en cualquiera de los dos grupos).
 2. Tiene RUT.
