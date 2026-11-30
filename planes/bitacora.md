@@ -388,6 +388,12 @@ Solo `gold_dev`. Todo lo demás de este proyecto han sido lecturas y archivos lo
 
 - **2026-11-30** — **Tareas a realizar anotadas por el usuario** (bloque "TAREAS A REALIZAR" al inicio de la sección 1): hablar con Vicente Quintero y con Benja sobre el origen del reporte de decretos; verificar el estado de avance de vistas y VDP; enviar el documento de limpieza a Vicente Farías; definir con Vicente Quintero los tags y niveles institucionales. Solo anotadas, nada ejecutado. No se agregaron a ClickUp.
 
+- **2026-11-30 (tarde) Documento de limpieza unificado en un solo capítulo + consejo.** *Solo archivos locales, nada en Databricks ni ClickUp.*
+  Se verificó la coherencia entre la limpieza general y la de Airtable y se integraron los puntos de Airtable a las secciones generales (detalle por tabla en 1.12 y pendientes en 1.13).
+  Archivos: `auditoria_airtable/reglas_carga_silver_unificado.md` (v1, la que auditó el consejo) y `reglas_carga_silver_unificado_v2.md` (con las correcciones). Los originales (`reglas_carga_silver_airtable.md/.docx/.pdf`) **no se tocaron**.
+  Consejo en modo ligero (5 auditores): sentencia v1 aprobar con cambios, v2 aprobar para revisión de Ingeniería en dev, prod detener. Informe: `planes/auditorias/2026-11-30_documento_limpieza_unificado.md`.
+  Lecciones: mi parche duplicó una nota de RUT y dejó ENLACE sin pasos 6 y 7 (releer la fila tras parchar). **Pendiente del usuario:** decidir si la v2 reemplaza al `.md/.pdf/.docx` originales y qué versión se envía a Vicente Farías; **pendiente mío:** generar PDF y Word de la v2 cuando lo confirme. Cifras por verificar contra datos: 2.704 vs 2.698, 13.029+29.992 vs 43.068, 32.179 vs 32.177, 36 vs 37 tablas SCD2.
+
 ## 5. Cómo mantener esta bitácora
 - Después de **cada** escritura en Databricks, decisión del usuario o archivo nuevo: una línea en la sección 4 y, si
   cambia el estado de la ejecución, actualizar las secciones 1 y 3. No esperar al final de la sesión.
