@@ -392,7 +392,7 @@ Solo `gold_dev`. Todo lo demás de este proyecto han sido lecturas y archivos lo
   Se verificó la coherencia entre la limpieza general y la de Airtable y se integraron los puntos de Airtable a las secciones generales (detalle por tabla en 1.12 y pendientes en 1.13).
   Archivos: `auditoria_airtable/reglas_carga_silver_unificado.md` (v1, la que auditó el consejo) y `reglas_carga_silver_unificado_v2.md` (con las correcciones). Los originales (`reglas_carga_silver_airtable.md/.docx/.pdf`) **no se tocaron**.
   Consejo en modo ligero (5 auditores): sentencia v1 aprobar con cambios, v2 aprobar para revisión de Ingeniería en dev, prod detener. Informe: `planes/auditorias/2026-11-30_documento_limpieza_unificado.md`.
-  Lecciones: mi parche duplicó una nota de RUT y dejó ENLACE sin pasos 6 y 7 (releer la fila tras parchar). **Pendiente del usuario:** decidir si la v2 reemplaza al `.md/.pdf/.docx` originales y qué versión se envía a Vicente Farías; **pendiente mío:** generar PDF y Word de la v2 cuando lo confirme. Cifras por verificar contra datos: 2.704 vs 2.698, 13.029+29.992 vs 43.068, 32.179 vs 32.177, 36 vs 37 tablas SCD2.
+  Lecciones: mi parche duplicó una nota de RUT y dejó ENLACE sin pasos 6 y 7 (releer la fila tras parchar). **Pendiente del usuario:** decidir si la v2 reemplaza al `.md/.pdf/.docx` originales y qué versión se envía a Vicente Farías; **PDF y Word de la v2 generados** (`reglas_carga_silver_unificado_v2.pdf/.docx`, locales, sin push). Cifras por verificar contra datos: 2.704 vs 2.698, 13.029+29.992 vs 43.068, 32.179 vs 32.177, 36 vs 37 tablas SCD2.
 
 ## 5. Cómo mantener esta bitácora
 - Después de **cada** escritura en Databricks, decisión del usuario o archivo nuevo: una línea en la sección 4 y, si
