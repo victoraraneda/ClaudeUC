@@ -15,6 +15,12 @@ memoria.** Esta bitácora no reemplaza a `CLAUDE.md` (reglas y contexto) ni a `p
 5. Al terminar cada acción relevante, actualizar la sección 1 y agregar una línea en la 4 (ver sección 5).
 
 ## 1. Estado actual y siguiente paso (se sobrescribe)
+### TAREAS A REALIZAR (anotadas por el usuario el 2026-11-30)
+1. **Hablar con Vicente Quintero sobre el origen del reporte de donde saca los decretos.** También hablar con Benja. Contexto: el reporte de origen de decretos tiene como última solicitud la del 25-09 y no se sabe en qué fecha se extrajo; con eso se cierra el punto de las 459 solicitudes que solo están en silver (ver P-35 y `planes/decretos_planteamiento_y_pauta_ingenieria.md`). *Verificar: "Benja" se asume como Benjamín Vergara (aparece en ClickUp); confirmar.*
+2. **Verificar el estado de avance de vistas y VDP.** Fuentes de apoyo: la lista Vistas de ClickUp, los 36 VDP de `pcd` (solo `pcd.fact_decreto` está en producción) y los pendientes del bloque "Pendientes" de más abajo.
+3. **Enviar el documento de limpieza a Vicente Farías** (`auditoria_airtable/reglas_carga_silver_airtable.pdf`, también en Word y `.md`). Antes de enviarlo, decidir si se aplican las correcciones de `planes/revision_coherencia_reglas_silver.md` (en especial las dos primeras: transición del RUT en A5 y rangos de emojis en la validación), porque hoy el documento las tiene sin corregir.
+4. **Definir con Vicente Quintero los tags y niveles institucionales que vamos a necesitar.** Relacionado con P-17 y P-34: vocabularios de `sensibilidad_dato` y `clasificacion_producto` como tags gobernados, el tag `subdominio` (sin definir) y la confirmación de los 16 estándares de `metodologia/estandares.md`.
+
 ### CIERRE DE JORNADA 2026-11-26 (leer esto primero al retomar; las notas de abajo son el detalle por hora)
 
 **Dónde estamos, en una página**
@@ -379,6 +385,8 @@ Solo `gold_dev`. Todo lo demás de este proyecto han sido lecturas y archivos lo
 - **2026-11-30** — **Checklist de una página para Ingeniería** (`planes/checklist_ingenieria_documentacion_vdp.md` y PDF): Volume por ambiente, permisos (`READ VOLUME` a `git.pcd`, `WRITE VOLUME` solo al CI), lectura del secret scope, prueba de import, paso de CI, cuenta de ClickUp de solo lectura y cierre del token personal, tabla de avisos de prod y retención. Preparado, **sin enviar** (adjuntar el DDL de la tabla de avisos aparte). Además: `herramientas/md_a_pdf.py` ahora acepta `--compacto`. Hallazgo del día: el 2026-11-27 `funcionario.personas` se ejecutó con el bloque v1.5 como otra identidad y quedó `APLICADO_SIN_LECTURA` (no pudo leer ClickUp), sin romper la carga: confirma la necesidad del acceso al scope.
 
 - **2026-11-30** — **Documento de limpieza (reglas de carga a Silver): comparativa y revisión de coherencia entre los dos capítulos (solo archivos; sin cambios al documento original ni a sus PDF y Word).** `auditoria_airtable/comparativa_limpieza_general_vs_airtable.md` (general frente a Airtable, por tema) y `planes/revision_coherencia_reglas_silver.md` (10 hallazgos con corrección propuesta). Los más importantes: A5 omite la transición del RUT (`rut_numero` junto a la columna original; riesgo de dejar en `NULL` el `dv` de 15 VDP) y la validación de emojis (R5 y 1.8) cubre solo `U+2600–U+27BF` mientras la limpieza elimina también `U+1F000–U+1FAFF` y otros (`🔴` no se detectaría). Otros: arreglos con dos soluciones, columnas de auditoría de silver frente a las de Gold (R15), alcance de R12, correos, requisitos sin criterio de validación, cifras de A1. **Pendiente: visto bueno del usuario para aplicar las correcciones al `.md` y regenerar PDF y Word.**
+
+- **2026-11-30** — **Tareas a realizar anotadas por el usuario** (bloque "TAREAS A REALIZAR" al inicio de la sección 1): hablar con Vicente Quintero y con Benja sobre el origen del reporte de decretos; verificar el estado de avance de vistas y VDP; enviar el documento de limpieza a Vicente Farías; definir con Vicente Quintero los tags y niveles institucionales. Solo anotadas, nada ejecutado. No se agregaron a ClickUp.
 
 ## 5. Cómo mantener esta bitácora
 - Después de **cada** escritura en Databricks, decisión del usuario o archivo nuevo: una línea en la sección 4 y, si
