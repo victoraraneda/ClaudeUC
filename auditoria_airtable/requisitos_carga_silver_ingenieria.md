@@ -2,7 +2,7 @@
 
 Victor Araneda · Dirección de Datos y Cómputo · 2026-11-30 · Versión 1
 
-Este documento reúne **solo lo que se le pide a Ingeniería** para cargar `silver_dev` y, más adelante, `silver_prod`. Las mediciones, los casos (Airtable) y el análisis de impacto están en los documentos *Reglas de carga a Silver (unificado, v2)* y *Impacto de la v2 en `gold_dev`*. Lo marcado **(por confirmar)** es una propuesta que necesita respuesta de Ingeniería antes de exigirse.
+Este documento reúne **solo lo que se le pide a Ingeniería** para cargar `silver_dev` y, más adelante, `silver_prod`. Las mediciones, los casos (Airtable) y el análisis de impacto están en los documentos *Reglas de carga a Silver (unificado, v2)* y *Impacto de la v2 en `gold_dev`*.
 
 ## 1. Contrato por tabla
 | # | Requisito |
@@ -31,7 +31,7 @@ Este documento reúne **solo lo que se le pide a Ingeniería** para cargar `silv
 
 **Según la clase:** CORTA convierte `\n` y `\t` en espacio y colapsa los espacios; LARGA conserva `\n`, convierte la tabulación en espacio y colapsa los espacios dobles; LISTA reemplaza los saltos por `; ` y absorbe el separador existente; ENLACE aplica solo los pasos 1, 2 (eliminar extraños), 3, 5, 6 y 7.
 
-**Nulos disfrazados** (sin distinguir mayúsculas, después del recorte): `n/a`, `na`, `null`, `none`, `nan`, `undefined`, `-`, `--`, `.`, `sin dato`, `sin datos`, `s/i`, `nd`, `n/d`, `#n/a`. La lista es versionada. **(por confirmar)** `na` en columnas de nombres.
+**Nulos disfrazados** (sin distinguir mayúsculas, después del recorte): `n/a`, `na`, `null`, `none`, `nan`, `undefined`, `-`, `--`, `.`, `sin dato`, `sin datos`, `s/i`, `nd`, `n/d`, `#n/a`. La lista es versionada. La lista aplica a toda columna de texto; si en una columna `na` es un dato real (por ejemplo, un nombre), se registra como excepción con tabla, columna, motivo y quién la aprobó.
 
 **Otras reglas del texto**
 - Los identificadores técnicos de origen no se normalizan con `lower()` ni `upper()`.
@@ -45,10 +45,10 @@ Este documento reúne **solo lo que se le pide a Ingeniería** para cargar `silv
 | Fechas | `to_date` o `to_timestamp` con formato explícito; una columna no mezcla formatos. Lo que no convierte va a `NULL` y su valor original a la tabla de rechazos |
 | Números | `TRY_CAST`, quitando antes `$`, `%` y separador de miles |
 | Booleanos y años | `BOOLEAN` con lista cerrada (`Sí/No/x/1/0`); años `INT` |
-| Zona horaria | `TIMESTAMP` con la zona de origen explícita en el contrato **(por confirmar cuál se usa hoy)** |
+| Zona horaria | `TIMESTAMP` con la zona horaria de origen explícita en el contrato |
 | RUT | `rut` solo dígitos, sin puntos, guion ni dígito verificador, y `dv` aparte en la misma tabla (`K` mayúscula); validar módulo 11; inválidos con `rut_valido = false`, sin descartarlos; si la fuente no trae DV, `dv` queda `NULL` |
-| Correo | `lower(trim())` y formato válido; si hay varios, el primero en la columna principal y los demás en una columna de arreglo `<nombre>_adicionales` **(por confirmar)** |
-| Teléfono | Solo dígitos y `+`, sin letras **(estándar por confirmar)** |
+| Correo | `lower(trim())` y formato válido; si hay varios, el primero en la columna principal y los demás en una columna de arreglo `<nombre>_adicionales` |
+| Teléfono | Solo dígitos y `+`, sin letras |
 | Arreglos | `STRING` con JSON array válido (comillas dobles, UTF-8), igual en todas las tablas, nunca texto plano con separadores; la limpieza del texto se aplica a cada elemento; arreglo vacío a `NULL`. Los VDP los convierten con `FROM_JSON` |
 
 **Códigos que parecen números.** Se decide por columna sobre bronze, antes de tipar. Sea `n` los valores no nulos y `L` los que traen algo distinto de dígitos, `.`, `,`, `-` y espacios:
@@ -68,7 +68,7 @@ Excepción: `numero_curso` y los códigos de carrera (`id_carrera`, `cod_carrera
 | K4 | Las columnas que apuntan a otra tabla se validan; el resultado se informa y las huérfanas no se eliminan |
 | K5 | Antes de validar referencias, se inventarían las tablas referenciadas que no se ingieren y se decide si se cargan |
 | K6 | Si bronze repite un id, se confirma si son versiones o duplicados antes de cargar |
-| K7 | Toda tabla trae `fecha_creacion_silver` (primera carga a silver) y `fecha_actualizacion_silver`; las SCD2, además, `__START_AT` y `__END_AT` **(por confirmar la lista)**. `fuente_origen`, `fecha_creacion_origen`, `fecha_actualizacion_origen`, `fecha_creacion` y `fecha_actualizacion` son de Gold y no se piden a silver |
+| K7 | Toda tabla trae `fecha_creacion_silver` (primera carga a silver) y `fecha_actualizacion_silver`; las SCD2, además, `__START_AT` y `__END_AT`. `fuente_origen`, `fecha_creacion_origen`, `fecha_actualizacion_origen`, `fecha_creacion` y `fecha_actualizacion` son de Gold y no se piden a silver |
 
 ## 5. Validación posterior a la carga
 Un job por tabla y columna de texto, sobre filas vigentes, que cuente las filas que incumplen. **Falla** (la tabla no se promueve a `silver_prod`): todo salvo lo marcado como alerta. **Alerta** (se registra sin bloquear): formato de RUT y correo, columnas 100 % nulas y referencias huérfanas.
@@ -87,10 +87,10 @@ Un job por tabla y columna de texto, sobre filas vigentes, que cuente las filas 
 | Viñetas | viñetas distintas de `- ` al inicio de línea y repeticiones `- - ` |
 | Arreglos | columna de arreglo no nula con `FROM_JSON(…, 'ARRAY<STRING>')` igual a `NULL`; arreglos con texto plano sin corchetes |
 
-Además: reportar por tabla las filas de bronze frente a las vigentes de silver y las columnas cargadas frente al contrato. Estos criterios miden contra las mismas reglas que aplica la limpieza; por eso cada tabla nueva se revisa también con una muestra de valores cambiados que lee una persona. **(por confirmar)** Dueño del job: Ingeniería, en cada carga; idempotente, y un fallo en una tabla no detiene las demás.
+Además: reportar por tabla las filas de bronze frente a las vigentes de silver y las columnas cargadas frente al contrato. Estos criterios miden contra las mismas reglas que aplica la limpieza; por eso cada tabla nueva se revisa también con una muestra de valores cambiados que lee una persona. El job lo opera Ingeniería en cada carga; es idempotente y un fallo en una tabla no detiene las demás.
 
 ## 6. Tabla de rechazos
-Guarda tabla, columna, clave y **motivo**; el valor original solo se guarda en columnas que no son identificadores personales (RUT, teléfono, correo y nombre no se guardan; se recuperan de bronze con la clave). Vive en un esquema de gobernanza, con acceso restringido y una retención que define Gobierno de Datos. **(por confirmar)**
+Guarda tabla, columna, clave y **motivo**; el valor original solo se guarda en columnas que no son identificadores personales (RUT, teléfono, correo y nombre no se guardan; se recuperan de bronze con la clave). Vive en un esquema de gobernanza, con acceso restringido y una retención que define Gobierno de Datos.
 
 ## 7. Cambios que pueden romper consumidores
 Todo cambio de tipo, formato o nombre en una columna que ya consumen VDP, vistas o cubos se hace en cinco pasos:
@@ -107,13 +107,16 @@ Todo cambio de tipo, formato o nombre en una columna que ya consumen VDP, vistas
 - Toda excepción a una regla se registra con tabla, columna, motivo y quién la aprobó.
 - Los cambios a estos requisitos pasan por revisión de Ingeniería y de la Dirección de Datos.
 - Producción no lee de desarrollo: se revisa el linaje y se avisa cuando un objeto de `_prod` lee de `_dev`.
-- Cómo se promueve una tabla de `silver_dev` a `silver_prod` y con qué versión de estos requisitos: **por definir con Ingeniería**.
+- Una tabla se promueve de `silver_dev` a `silver_prod` solo si el job de validación no tiene fallas, y la carga registra con qué versión de estos requisitos corrió.
 
-## 9. Respuestas que necesito de Ingeniería
-1. Lista de columnas de auditoría de silver (K7) y origen de `fecha_creacion_silver`.
-2. Tabla de rechazos: qué guarda, dónde vive, quién accede y cuánto se retiene (sección 6).
-3. Quién opera el job de validación, con qué frecuencia y qué bloquea (sección 5).
-4. Cómo se promueve `silver_dev` a `silver_prod` (sección 8).
-5. Nombre final de las columnas de RUT y confirmación de la transición (sección 7).
-6. Regla de correos con varias direcciones, estándar de teléfono y zona horaria de los `TIMESTAMP` (sección 3).
-7. Prueba de la limpieza en dev con casos de borde: `"\n"`, `"a \n"`, `"n/a\n"`, mojibake de `Ñ`, `É`, `Ó`, `U+0085`, `U+2028`, y LISTA con `;` en el borde.
+## 9. Qué debe entregar Ingeniería
+1. La lista de columnas de auditoría de silver aplicada a todas las tablas (K7) y la regla que fija `fecha_creacion_silver` en la primera carga.
+2. La tabla de rechazos creada en el esquema de gobernanza, con acceso restringido y la retención que fije Gobierno de Datos (sección 6).
+3. El job de validación operando en cada carga, con falla y alerta según la sección 5.
+4. La promoción de `silver_dev` a `silver_prod` condicionada al resultado del job (sección 8).
+5. La transición del RUT: `rut_numero` y `dv` junto a la columna original, con el nombre final de cada columna de RUT definido en el contrato (sección 7).
+6. Las reglas de correos, teléfono y zona horaria de los `TIMESTAMP` aplicadas en el contrato (sección 3).
+7. La prueba de la limpieza en dev con casos de borde: `"
+"`, `"a 
+"`, `"n/a
+"`, mojibake de `Ñ`, `É`, `Ó`, `U+0085`, `U+2028`, y LISTA con `;` en el borde, antes de cargar `silver_dev`.
