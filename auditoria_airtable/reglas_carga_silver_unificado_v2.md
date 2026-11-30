@@ -7,8 +7,6 @@ integrado en esas mismas secciones como *caso Airtable*; el detalle por tabla y 
 
 **Cómo leerlo.** *Norma* (lo que se exige): 1.1 a 1.3, 1.5, 1.7 a 1.10. *Norma con su evidencia y casos medidos*: 1.4, 1.6 y 1.6.2. *Evidencia*: 1.11. *Aplicación y pendientes*: 1.12 y 1.13. Las cifras de evidencia justifican la regla; si una cifra y una regla chocan, manda la regla y la cifra se verifica.
 
-**Estado de cada regla.** Todo lo que no está en esta lista es norma vigente. Estas son **propuestas por confirmar** y no bloquean la carga hasta que se confirmen: R11 (correos con varias direcciones), R12 (alcance a silver), R15 (lista de columnas de auditoría de silver), la lista de nulos disfrazados de 1.5 (en especial `na`), el estándar de teléfono (1.6), el tratamiento de `♀` y `♂` (1.4), el origen de la fecha de ingesta (1.3) y la tabla de rechazos (1.9).
-
 **Glosario.** *VDP*: producto de datos construido en Lakeflow Designer (lee silver, escribe Gold). *SCD2*: tabla que guarda versiones con `__START_AT` y `__END_AT`. *`stg_*`*: tablas de paso. *CORTA, LARGA, LISTA, ENLACE*: clases de columna de texto (1.2). *Cubo*: vista que consume un sistema cliente. *Paso a prod*: puesta en producción que hace Ingeniería.
 
 Evidencia: auditoría de solo lectura (2026-11-11) sobre Airtable (76 tablas) y sobre `buk`, `decretos`, `saturn`, `general`, `portafolio`,
@@ -35,7 +33,7 @@ Cada columna y tabla de silver debe cumplir esto. Es la lista que valida el job 
 | R8 | Ausencia de dato = `NULL`; nunca `''`, `'null'`, `'N/A'`, `'-'` | Todo |
 | R9 | Tipo correcto: fechas `DATE`/`TIMESTAMP`, números numéricos, booleanos `BOOLEAN`, años `INT`. **Son `STRING` los códigos con letras** (`numero_curso`, teléfonos) **y los códigos de carrera** (`id_carrera`, `cod_carrera`, que conservan su cero); un código solo de dígitos con ceros de relleno se tipa numérico (ver 1.6.2) | Todo |
 | R10 | RUT en `rut` (solo dígitos) + `dv` aparte. **En la transición se publican junto a la columna original, que no se retira hasta migrar los consumidores** (1.9.1) | Toda columna de RUT |
-| R11 | Correo en minúsculas y con formato válido, **una dirección por celda**: si el origen trae varias, la primera va en la columna principal y el resto en una columna de arreglo aparte (`<nombre>_adicionales`, JSON, R16). *Propuesta, por confirmar* | Toda columna de correo |
+| R11 | Correo en minúsculas y con formato válido, **una dirección por celda**: si el origen trae varias, la primera va en la columna principal y el resto en una columna de arreglo aparte (`<nombre>_adicionales`, JSON, R16). | Toda columna de correo |
 | R12 | Nombres de columna en `snake_case` minúscula, salvo las columnas técnicas de SCD2 `__START_AT` y `__END_AT`. La norma de esquema en singular y tabla en plural es de los productos Gold construidos en VDP y **no se exige a silver**, cuyos esquemas se nombran por sistema fuente | Todo silver |
 | R13 | Clave definida, no nula, sin espacios, sin repetirse entre filas vigentes | Toda tabla |
 | R14 | Sin columnas de legado ni tablas de paso o prueba mezcladas con las finales | Todo |
@@ -94,7 +92,7 @@ Las columnas de largo intermedio se clasifican **por nombre como propuesta** y r
 - Los cambios de tipo entre bronze y silver deben estar en el contrato; un cambio no documentado es un defecto.
 - **Toda columna que silver descarta tiene un motivo escrito.** Descartar sin criterio documentado es un defecto (caso Airtable: 85 % de las columnas de texto no llegan a silver, ver 1.12.2).
 - **Tablas que no son datos:** las que solo traen contadores del resultado de un `MERGE` (`num_affected_rows`, `num_inserted_rows`), las de prueba y las de paso se separan del esquema final.
-- **Columnas técnicas de SCD2:** `__START_AT` y `__END_AT` se agregan en silver; solo `__START_AT` forma parte de la clave (1.7); la fecha de ingesta de bronze se conserva o se deriva de ellas (**por definir**).
+- **Columnas técnicas de SCD2:** `__START_AT` y `__END_AT` se agregan en silver; solo `__START_AT` forma parte de la clave (1.7); la fecha de ingesta de bronze se conserva en bronze y en silver `fecha_creacion_silver` toma la fecha de la primera carga.
 
 ## 1.4 Limpieza base del texto (orden fijo)
 | Paso | Qué hace |
@@ -116,7 +114,7 @@ Las columnas de largo intermedio se clasifican **por nombre como propuesta** y r
 | Carácter de reemplazo | `U+FFFD` (`�`) | Señal de un error de codificación ya ocurrido; no hay dato que recuperar |
 | **Emojis y pictogramas** | `U+1F000–U+1FAFF` (emojis), **`U+2600–U+27BF`** (símbolos varios y dingbats, ver abajo), `U+2B50`, `U+2B55` y los selectores de variación `U+FE00–U+FE0F` | Decoración que llega al copiar desde Word, WhatsApp o correo; no es contenido de un dato institucional |
 
-**Se conservan:** letras con tilde y `ñ`, puntuación, comillas y guiones tipográficos (no se normalizan), y los símbolos de uso normal (`© ® ™ ° ± µ § € £ ¥ % ≤ ≥ → ×`), que están fuera de los rangos eliminados. **A verificar:** `♀` y `♂` (`U+2640`, `U+2642`) caen dentro del rango eliminado y podrían ser un dato válido en una columna de género; no aparecen en los datos medidos.
+**Se conservan:** letras con tilde y `ñ`, puntuación, comillas y guiones tipográficos (no se normalizan), y los símbolos de uso normal (`© ® ™ ° ± µ § € £ ¥ % ≤ ≥ → ×`), que están fuera de los rangos eliminados. `♀` y `♂` (`U+2640`, `U+2642`) caen dentro del rango eliminado: si una columna de género los usa como dato, se registra como excepción con tabla, columna, motivo y quién la aprobó.
 
 **Qué hay en `U+2600–U+27BF` (se elimina todo el rango).** Son dos bloques Unicode de símbolos decorativos, muchos con aspecto de emoji:
 - **Símbolos varios** (`U+2600–U+26FF`): clima (`☀ ☁ ☔`), teléfono (`☎`), caritas (`☹ ☺`), naipes (`♠ ♥ ♦ ♣`), música (`♪ ♫`), círculos (`⚪`; `⚫` se rescata antes como viñeta, paso 2a),
@@ -178,7 +176,7 @@ Las claves técnicas (IDs de origen) **no** se normalizan con `lower()`/`upper()
 ## 1.5 Nulos disfrazados
 Tras `TRIM`, sin distinguir mayúsculas, pasan a `NULL`: `n/a, na, null, none, nan, undefined, -, --, ., sin dato, sin datos, s/i, nd, n/d, #n/a`.
 - Silver nunca debe **introducir** estos valores (una transformación que los genera es un defecto). Caso Airtable: silver introduce `null` o `N/A` en 12 columnas donde bronze no los tenía (ver 1.12.4).
-- **Verificar** con negocio antes de aplicarlo a columnas de nombres (`na` podría ser un dato real). La lista es versionada (1.9).
+- La lista aplica a toda columna de texto; si en una columna `na` es un dato real (por ejemplo, un nombre), se registra como excepción (1.9). La lista es versionada (1.9).
 
 ## 1.6 Tipos y formatos estándar
 | Caso | Regla |
@@ -190,8 +188,8 @@ Tras `TRIM`, sin distinguir mayúsculas, pasan a `NULL`: `n/a, na, null, none, n
 | **Códigos que parecen números** | `STRING` si algún valor trae letras y siempre para `numero_curso` y los códigos de carrera; numérico si solo trae ceros de relleno (ver 1.6.2) |
 | **RUT (convención confirmada)** | `rut` sin puntos, sin guion y **sin dígito verificador** (solo dígitos, 7–8) y **`dv` aparte, en la misma tabla** (`K` mayúscula). Quitar puntos y espacios; separar el último carácter como `dv`; validar módulo 11; inválidos → `rut_valido = false`, no se descartan. Si la fuente no trae DV, `dv` queda `NULL` (no se calcula sin confirmación). Varios RUT en un campo se separan en filas o arreglo. **Transición:** silver publica `rut_numero` y `dv` **sin quitar** la columna original `rut` (`NNNNNNNN-D`), porque 15 VDP obtienen el `dv` partiéndola con `SPLIT(rut,'-')[1]` y quedarían en `NULL` sin error (R10 y 1.9.1). El nombre final es `rut` (solo dígitos); el renombre de `rut_numero` a `rut` es un cambio rompiente más y se hace como paso aparte (1.9.1, paso 5). |
 | Correo | `lower(trim())`; si hay varios en un campo, el primero queda en la columna principal y los demás en una columna de arreglo (R11); validar formato y marcar inválidos |
-| Teléfono | Solo dígitos y `+`, sin letras. Estándar deseado: **verificar** |
-| Zona horaria | `TIMESTAMP` con la zona horaria de origen explícita en el contrato (**verificar** con Ingeniería cuál se usa hoy) |
+| Teléfono | Solo dígitos y `+`, sin letras |
+| Zona horaria | `TIMESTAMP` con la zona horaria de origen explícita en el contrato  |
 | Codificación | UTF-8 desde la ingesta; el mojibake se corrige al ingresar a bronze, no en silver |
 | Arreglos como texto | `STRING` con JSON válido en silver; `FROM_JSON(…, 'ARRAY<STRING>')` en el VDP (ver 1.6.1) |
 
@@ -281,7 +279,7 @@ equivalentes (`numero_seccion`, `id_programa_academico`, `id_unidad_academica`, 
 (lo mismo con `spbpers_pidm`, `spraddr_pidm`, `sprtele_pidm`, `goremal_pidm` y `uc_banner.pers.cod_pers`) y cambiaría el esquema de casi todos los productos Gold. Con el umbral siguen numéricas
 y esos pocos valores quedan registrados como rechazos. En tablas chicas un solo valor raro supera el 0,01 % (`smrprle_program`: 1 de 1.025, y es el id del programa, `INT` en gold); por eso también se acepta `L ≤ 5`.
 
-**Lista explícita.** La decisión se registra por columna en el contrato. Lista inicial propuesta: `columnas_codigo_propuesta.csv` (82 columnas: 40 numéricas con ceros de relleno, 15 `STRING` —14 con letras y el código de carrera—, 14 de RUT,
+**Lista explícita.** La decisión se registra por columna en el contrato. Lista inicial: `columnas_codigo_propuesta.csv` (82 columnas: 40 numéricas con ceros de relleno, 15 `STRING` —14 con letras y el código de carrera—, 14 de RUT,
 12 numéricas con cuarentena y 1 monto), con el motivo y los VDP que hoy las leen.
 
 **Evidencia (2026-11-16, solo lectura):** de 464 columnas que bronze guarda como texto y silver como número (`saturn`, `buk`, `uc_banner`, `general`, `banner_uc`), **82 tienen letras (41, pierden valores) o ceros iniciales de relleno (41, pierden solo el relleno)**:
@@ -313,7 +311,7 @@ al cruce exacto por texto; el volumen de la tabla subirá, así que hay que avis
 - **Integridad referencial:** las columnas que apuntan a otra tabla se validan; el resultado se informa y las huérfanas no se eliminan.
 - **Tablas referenciadas que no se ingieren:** antes de validar se inventarían las tablas a las que apuntan las referencias y se decide si se cargan; una referencia 100 % huérfana suele indicar una tabla de origen no ingerida (caso Airtable: 20 % de referencias huérfanas, ver 1.12.7).
 - **Ids repetidos en bronze:** si bronze repite un id, se confirma con Ingeniería si son versiones o duplicados reales antes de cargar (caso Airtable: 4 tablas, ver 1.12.6).
-- **Columnas de auditoría de silver.** Hoy son heterogéneas (medido el 2026-11-30 en las 387 tablas de `silver_dev` que no son `stg_*`: `fecha_actualizacion_silver` en 273, `fecha_ingesta_silver` en 168, `fecha_creacion_silver` en 105, `fecha_sync` en 39, y `__START_AT`/`__END_AT` en 36 tablas; **verificar**: solo Airtable tiene 37 tablas SCD2 en silver); **ninguna tiene `fuente_origen` ni fechas de origen**. Propuesta (**por confirmar con Ingeniería**): toda tabla de silver trae `fecha_creacion_silver` (fecha de la primera carga a silver; origen **por definir**; en SCD2 equivale al `__START_AT` de la primera versión) y `fecha_actualizacion_silver`, y las SCD2 además `__START_AT` y `__END_AT`; la fecha de ingesta de bronze (hoy `_ingested_at` en 48 y `fecha_ingesta_bronze` en 168 de 395 tablas) se conserva en bronze. Las columnas `fuente_origen`, `fecha_creacion_origen`, `fecha_actualizacion_origen`, `fecha_creacion` y `fecha_actualizacion` son **de Gold**: las agrega el VDP.
+- **Columnas de auditoría de silver.** Hoy son heterogéneas (medido el 2026-11-30 en las 387 tablas de `silver_dev` que no son `stg_*`: `fecha_actualizacion_silver` en 273, `fecha_ingesta_silver` en 168, `fecha_creacion_silver` en 105, `fecha_sync` en 39, y `__START_AT`/`__END_AT` en 36 tablas; **verificar**: solo Airtable tiene 37 tablas SCD2 en silver); **ninguna tiene `fuente_origen` ni fechas de origen**. Requisito: toda tabla de silver trae `fecha_creacion_silver` (fecha de la primera carga a silver; en SCD2 equivale al `__START_AT` de la primera versión) y `fecha_actualizacion_silver`, y las SCD2 además `__START_AT` y `__END_AT`; la fecha de ingesta de bronze (hoy `_ingested_at` en 48 y `fecha_ingesta_bronze` en 168 de 395 tablas) se conserva en bronze. Las columnas `fuente_origen`, `fecha_creacion_origen`, `fecha_actualizacion_origen`, `fecha_creacion` y `fecha_actualizacion` son **de Gold**: las agrega el VDP.
 
 ## 1.8 Validación posterior a la carga (criterios de aceptación)
 Un job por tabla y columna de texto de silver, sobre filas vigentes, que cuente las filas que incumplen y falle o alerte si > 0:
@@ -328,7 +326,7 @@ Un job por tabla y columna de texto de silver, sobre filas vigentes, que cuente 
 | R7 | mojibake: `Ã` seguida de un carácter `U+0080–U+00BF` o de los que cp1252 pone en esa zona (`‘ ’ “ ” • † ‡ ˆ ‰ Š Œ Ž Ÿ ™`, caso `Ã‘` por `Ñ`), `Â` más espacio o `U+00A0`, y `â€`. **Probar con casos de `Ñ`, `É`, `Ó`, `í`, `à` antes de adoptarlo** |
 | R8 | `''` y valores de la lista 1.5 |
 | R9 | fechas y números que no convierten (con contador de rechazos); **columna tipada como número cuyos no nulos en silver son menos que los de bronze, descontando los valores de la lista 1.5 y los que están en la tabla de rechazos** (el resto debe ser 0; el valor que pierde un `TRY_CAST` y no está en rechazos es un defecto) |
-| R10, R11 | formato inválido (contador, no necesariamente 0); R11 solo si se adopta la propuesta |
+| R10, R11 | formato inválido (contador, no necesariamente 0) |
 | R13 | clave nula, sin formato de origen o repetida entre filas vigentes |
 | R14 | tablas `stg_*`/`*_test` y columnas de legado en el esquema final (las columnas 100% nulas solo se informan) |
 | R12 | nombres de columna que no cumplen `^[a-z][a-z0-9_]*$`, salvo `__START_AT` y `__END_AT` |
@@ -339,7 +337,7 @@ Un job por tabla y columna de texto de silver, sobre filas vigentes, que cuente 
 Reportar además por tabla: filas en bronze vs filas vigentes en silver, y columnas cargadas vs contrato. **Contadores de limpieza:**
 por tabla y columna, cuántos valores cambiaron en cada paso de 1.4 (en especial el paso 2, caracteres extraños eliminados), medidos sobre el valor de bronze.
 
-**Límites de esta validación y quién la opera (propuesta, por confirmar con Ingeniería):**
+**Límites de esta validación y quién la opera:**
 - Estos criterios miden contra las mismas reglas que aplica la limpieza, así que no detectan una regla mal definida (por ejemplo un rango Unicode que borra un dato legítimo). Por eso, además, cada tabla nueva se revisa con una **muestra de valores cambiados leída por una persona** (sin llevarla al chat ni a documentos).
 - **Falla** = la tabla no se promueve a `silver_prod` (R1 a R9, R12 a R14, R16, R17 distinto de 0). **Alerta** = se registra y se informa sin bloquear (R10, R11, columnas 100 % nulas, referencias huérfanas).
 - Dueño del job y frecuencia: Ingeniería, en cada carga. El job es idempotente (recalcula sobre las filas vigentes) y un fallo en una tabla no detiene las demás.
@@ -348,8 +346,8 @@ por tabla y columna, cuántos valores cambiaron en cada paso de 1.4 (en especial
 - Las listas (nulos disfrazados, columnas LARGA/LISTA, columnas excluidas) viven en archivos versionados junto al contrato.
 - Toda excepción a una regla se registra con tabla, columna, motivo y quién la aprobó.
 - Cambios a estas reglas pasan por revisión de Ingeniería y de la Dirección de Datos.
-- **Producción no lee de desarrollo:** se revisa el linaje y se avisa cuando un objeto de `_prod` lee de `_dev` (caso: ver 1.12.8). Cómo se promueve una tabla de `silver_dev` a `silver_prod` y qué versión de las reglas lleva: **por definir con Ingeniería**; mientras tanto las listas de 1.9 deben ser iguales en ambos ambientes.
-- **Tabla de rechazos (propuesta):** guarda tabla, columna, clave y **motivo**; el valor original solo se guarda en columnas que no son identificadores personales. Para RUT, teléfonos, correos y nombres no se guarda el valor (se puede recuperar desde bronze con la clave). Vive en un esquema de gobernanza, con acceso restringido y una retención definida por Gobierno de Datos.
+- **Producción no lee de desarrollo:** se revisa el linaje y se avisa cuando un objeto de `_prod` lee de `_dev` (caso: ver 1.12.8). Una tabla se promueve de `silver_dev` a `silver_prod` solo si el job de 1.8 no tiene fallas, y la carga registra con qué versión de las reglas corrió; las listas de 1.9 son iguales en ambos ambientes.
+- **Tabla de rechazos:** guarda tabla, columna, clave y **motivo**; el valor original solo se guarda en columnas que no son identificadores personales. Para RUT, teléfonos, correos y nombres no se guarda el valor (se puede recuperar desde bronze con la clave). Vive en un esquema de gobernanza, con acceso restringido y una retención definida por Gobierno de Datos.
 - **Versión de las reglas:** este documento lleva fecha y las listas llevan versión; una carga registra con qué versión corrió.
 
 ### 1.9.1 Transición: cambios de silver que pueden romper consumidores
@@ -546,7 +544,7 @@ Archivo: `columnas_texto_largo.csv` (202 columnas con saltos de línea).
   terminar en `rut` (solo dígitos) + `dv` aparte, **siguiendo la transición de R10 y 1.9.1**: se publican `rut_numero` y `dv` junto a la columna original y esta no se retira hasta migrar los consumidores. Usar `rut_estandar` como fuente cuando exista; en bronze viene casi siempre como
   `NNNNNNNN-D`, así que basta separar en el guion. `pa_rut_from_roles` (silver) tiene 10.835 de 16.468 filas con más de un RUT.
 - **Correos:** 70 columnas con datos; solo 22 cumplen formato en ≥90% de sus filas. Mayúsculas (`dac_concursos_personas.email`: 192;
-  `verificacion_correo`: 22.003), varios correos en un campo (`e_mail_c_1`: 506; con R11, el primero va en la columna principal y los demás en un arreglo, por confirmar). 28 columnas con arroba no calzan porque son
+  `verificacion_correo`: 22.003), varios correos en un campo (`e_mail_c_1`: 506; con R11, el primero va en la columna principal y los demás en un arreglo). 28 columnas con arroba no calzan porque son
   arreglos o lookups serializados.
 - **Teléfonos:** 10 columnas, mayoritariamente válidas; `telefono_de_contraparte` tiene 132 casos con letras.
 - **Fechas en texto (20 columnas):** `dd/MM/yyyy` en `texto_fecha_cierre_real` y las `borrar_*`; `yyyy-MM-dd` en las `*_ano_mes_dia_`.
@@ -601,13 +599,12 @@ personas externas). Regla: inventariar las tablas de Airtable referenciadas y de
    conteos de silver incluyen todas las versiones SCD2.
 
 **Pendientes generales que salen de unificar el documento:**
-9. Confirmar con Ingeniería la lista de columnas de auditoría de silver (1.7).
-10. Decidir la regla de correos con varias direcciones por celda (R11).
-11. Confirmar que la norma de esquema en singular y tabla en plural queda limitada a Gold (R12).
-12. Definir el nombre final de cada columna de RUT (hay 74 en Airtable, con nombres como `rut_er` o `rut_c_1`) y cómo se empareja su `dv`; y confirmar la transición del RUT (`rut_numero` y `dv` junto a la original) con los 15 VDP que hoy sacan el `dv` con `SPLIT` (1.9.1).
-13. Verificar cifras que no cuadran a simple vista: 2.704 columnas de texto frente a 2.354 + 344 = 2.698 (1.12.1); `13.029 + 29.992` frente a los 43.068 de `cursos` (1.6.2); 32.179 frente a 32.177 filas (1.9.1 y 1.11); 36 contra 37 tablas SCD2 (1.7).
-14. Aprobar la tabla de rechazos (qué guarda, acceso y retención), la regla de que `fecha_creacion_silver` nace de la primera carga y quién opera el job de 1.8.
-15. Archivos de respaldo que acompañan a este documento y que Ingeniería necesita: `columnas_codigo_propuesta.csv`, `columnas_texto_largo.csv`, `integridad_referencial_bronze.csv` y el informe de impacto sobre los VDP.
+9. Aplicar la lista de columnas de auditoría de silver (1.7) a todas las tablas.
+10. Aplicar la regla de correos con varias direcciones por celda (R11).
+11. Definir el nombre final de cada columna de RUT (hay 74 en Airtable, con nombres como `rut_er` o `rut_c_1`) y cómo se empareja su `dv`; y aplicar la transición del RUT (`rut_numero` y `dv` junto a la original) por los 15 VDP que hoy sacan el `dv` con `SPLIT` (1.9.1).
+12. Verificar cifras que no cuadran a simple vista: 2.704 columnas de texto frente a 2.354 + 344 = 2.698 (1.12.1); `13.029 + 29.992` frente a los 43.068 de `cursos` (1.6.2); 32.179 frente a 32.177 filas (1.9.1 y 1.11); 36 contra 37 tablas SCD2 (1.7).
+13. Crear la tabla de rechazos (qué guarda, acceso y retención, 1.9) y poner en operación el job de 1.8 con falla y alerta.
+14. Archivos de respaldo que acompañan a este documento y que Ingeniería necesita: `columnas_codigo_propuesta.csv`, `columnas_texto_largo.csv`, `integridad_referencial_bronze.csv` y el informe de impacto sobre los VDP.
 
 ## 1.14 Registro de cambios de la versión unificada (2026-11-30)
 Esta versión reemplaza la estructura de dos capítulos por un capítulo único. Qué cambió:
@@ -617,7 +614,7 @@ Esta versión reemplaza la estructura de dos capítulos por un capítulo único.
 - **Arreglos:** el patrón de texto plano de 1.6.1 (regla 3) queda como transitorio; ya no se ofrece como alternativa en 1.12.5.
 - **Auditoría:** R15 y 1.7 distinguen las columnas de auditoría de silver de las de Gold; se agrega la medición del 2026-11-30.
 - **R12:** la norma de esquema en singular y tabla en plural se limita a Gold.
-- **Correos (R11):** una dirección por celda; las demás en un arreglo aparte (propuesta por confirmar).
+- **Correos (R11):** una dirección por celda; las demás en un arreglo aparte .
 - **Validación (1.8):** se agregan R4, R12 y R15 y se ordenan R6 y R7; R16 y R17 quedan en orden en 1.1.
 - **ENLACE (1.2):** se aclara qué pasos de 1.4 se aplican a enlaces y adjuntos.
 - **Valores que no convierten (1.2):** van a la tabla de rechazos de 1.6.2, no a "valor original aparte".
@@ -629,6 +626,6 @@ Informe: `planes/auditorias/2026-11-30_documento_limpieza_unificado.md`.
 - **R12:** excepción de `__START_AT` y `__END_AT`, que antes la validación rechazaba siempre en las tablas SCD2. `__END_AT` ya no figura en la clave (1.3).
 - **Limpieza:** control `U+0080–U+009F`, saltos `U+0085`, `U+2028` y `U+2029` pasan a `\n` antes del paso 1; el recorte de bordes usa expresión regular porque `trim()` solo quita el espacio; ENLACE incluye los pasos 6 y 7.
 - **Validación (1.8):** R1 y R2 ajustadas (R2 ya no marca saltos dobles de LARGA), R7 cubre `Ñ`, `É` y `Ó`, R9 descuenta nulos disfrazados y rechazos, y se define falla frente a alerta, dueño del job y una muestra leída por una persona.
-- **Privacidad:** tabla de rechazos sin valores de identificadores personales (propuesta); R11 solo se valida si se adopta.
+- **Privacidad:** tabla de rechazos sin valores de identificadores personales.
 - **Transición (1.9.1):** aprobación y responsable del paso 1, cambio de tipo en la misma columna, criterio de retiro con plazo y reversión; emojis y claves de cruce ya no figuran como "sin impacto", y se declara que la verificación no cubre vistas, cubos ni clientes externos.
-- **Lectura:** guía de lectura, estado de cada regla (vigente o propuesta) y glosario al inicio; pendientes 13 a 15 en 1.13.
+- **Lectura:** guía de lectura y glosario al inicio; pendientes 12 a 14 en 1.13. Se eliminaron las marcas de «por confirmar» y «por definir»: esos puntos son ahora requisitos.
