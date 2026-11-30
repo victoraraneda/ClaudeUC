@@ -61,13 +61,18 @@ hr{border:0;border-top:1px solid #d5dbe3;margin:12pt 0}"""
 
 def main():
     a = sys.argv[1:]
+    a_ = a
     if len(a) < 2: raise SystemExit(__doc__)
     entrada, salida = pathlib.Path(a[0]), pathlib.Path(a[1]).resolve()
     titulo = a[a.index("--titulo") + 1] if "--titulo" in a else entrada.stem
     nav = next((p for p in NAVEGADORES if pathlib.Path(p).exists()), None)
     if not nav: raise SystemExit("No se encontró Edge ni Chrome.")
     cuerpo = convertir(entrada.read_text(encoding="utf-8"))
-    doc = f"<!doctype html><html lang='es'><head><meta charset='utf-8'><title>{html.escape(titulo)}</title><style>{CSS}</style></head><body>{cuerpo}</body></html>"
+    css = CSS
+    if "--compacto" in a_:
+        css = (CSS.replace("margin:18mm 16mm","margin:12mm 13mm").replace("font-size:10.5pt;line-height:1.45","font-size:9.3pt;line-height:1.32")
+                  .replace("font-size:9.5pt;page-break","font-size:8.6pt;page-break").replace("h1{font-size:20pt","h1{font-size:15pt").replace("h2{font-size:14pt;margin:16pt 0 6pt","h2{font-size:11.5pt;margin:9pt 0 4pt"))
+    doc = f"<!doctype html><html lang='es'><head><meta charset='utf-8'><title>{html.escape(titulo)}</title><style>{css}</style></head><body>{cuerpo}</body></html>"
     tmp = pathlib.Path(tempfile.mkdtemp()) / "doc.html"; tmp.write_text(doc, encoding="utf-8")
     perfil = tempfile.mkdtemp()
     # El navegador puede devolver el control antes de terminar de escribir el PDF: se espera a que aparezca y su tamaño se estabilice.
