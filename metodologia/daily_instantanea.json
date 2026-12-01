@@ -1,0 +1,67 @@
+{
+  "descripcion": "Foto de los productos de los analistas para detectar cambios de etapa entre una daily y la siguiente (ClickUp no entrega el historial de estados: el ClickApp Total time in Status no esta habilitado). Sin datos personales: solo ids de tareas, nombres de producto y estados.",
+  "fecha": "2026-12-01",
+  "hora": "10:40",
+  "nota": "Primera foto: sirve de linea base. La proxima daily compara contra esto.",
+  "productos": [
+    {
+      "id": "86bbkrm70",
+      "nombre": "Proyectos de creacion artistica",
+      "estado": "build",
+      "date_updated": "1796063157203",
+      "comentarios": {"total": 3, "ultimo_id": "1800240000042799", "ultimo_date": "1795712874778"},
+      "subtareas": {
+        "Intake": "complete",
+        "Exploracion Silver": "complete",
+        "Especificacion Gold": "complete",
+        "Build": "build",
+        "QA DEV": "intake",
+        "Documentacion": "intake",
+        "Gate GOBD": "intake",
+        "QA PROD": "intake"
+      }
+    },
+    {
+      "id": "86b8trwar",
+      "nombre": "Personas (Funcionario)",
+      "estado": "paso a prod",
+      "date_updated": "1796132116607",
+      "comentarios": {"total": 25, "ultimo_id": "1800240000005018", "ultimo_date": "1794858283779"},
+      "subtareas": {
+        "Intake": "complete",
+        "Exploracion Silver": "complete",
+        "Especificacion Gold": "complete",
+        "Build": "build",
+        "QA DEV": "complete",
+        "Documentacion": "backlog",
+        "Gate GOBD": "backlog",
+        "QA PROD": "backlog"
+      }
+    },
+    {
+      "id": "86bcty5at",
+      "nombre": "ref_personas (tabla de referencia)",
+      "estado": "paso a prod",
+      "date_updated": "1795470364155",
+      "comentarios": {"total": 4, "ultimo_id": "90140274553626", "ultimo_date": "1791375794221"},
+      "subtareas": {
+        "Definicion": "complete",
+        "Desarrollo": "backlog",
+        "QA DEV": "backlog",
+        "Pedir paso a PROD": "backlog",
+        "QA PROD": "backlog"
+      }
+    },
+    {
+      "id": "86bb4c2cr",
+      "nombre": "Mini proyecto sobre gobernanza y gestion de diccionarios",
+      "estado": "backlog",
+      "date_updated": "1796094051856",
+      "comentarios": {"total": 0},
+      "subtareas": "3 subtareas (no leidas en esta foto)"
+    }
+  ],
+  "tareas_de_analistas_sin_padre_en_la_lista": [
+    {"id": "86batzt72", "nombre": "Validar Vistas en DB", "estado": "intake", "date_updated": "1784693455376"}
+  ]
+}
