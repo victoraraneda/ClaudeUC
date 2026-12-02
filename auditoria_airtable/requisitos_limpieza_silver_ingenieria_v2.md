@@ -25,7 +25,26 @@ Si hay duda, definimos las columnas de la siguiente manera. Si la columna mide: 
 
 **Según la clase:** CORTA convierte `\n` y `\t` en espacio y colapsa los espacios; LARGA conserva `\n`, convierte la tabulación en espacio y colapsa los espacios dobles; LISTA reemplaza los saltos por `; ` y absorbe el separador existente; ENLACE aplica solo los pasos 1, 2 (eliminar extraños), 3, 5, 6 y 7.
 
-**Nulos disfrazados** (sin distinguir mayúsculas, después del recorte): `n/a`, `na`, `null`, `none`, `nan`, `undefined`, `-`, `--`, `.`, `sin dato`, `sin datos`, `s/i`, `nd`, `n/d`, `#n/a`. La lista es versionada y la entrega la Dirección de Datos. Si en una columna `na` es un dato real (por ejemplo, un nombre), la Dirección de Datos la declara como excepción en la lista, con tabla, columna y motivo.
+**Nulos disfrazados.** Después del recorte (paso 5), si el valor **completo** es igual a uno de estos, sin distinguir mayúsculas, pasa a `NULL` (no basta con que lo contenga):
+| Valor | Se identifica como |
+|---|---|
+| `n/a` | no aplica |
+| `na` | no aplica |
+| `null` | la palabra «null» escrita como texto |
+| `none` | la palabra «none» |
+| `nan` | «not a number» escrito como texto |
+| `undefined` | la palabra «undefined» |
+| `-` | un solo guion |
+| `--` | dos guiones |
+| `.` | un solo punto |
+| `sin dato` | sin dato |
+| `sin datos` | sin datos |
+| `s/i` | sin información |
+| `nd` | no disponible |
+| `n/d` | no disponible |
+| `#n/a` | error de planilla «#N/A» |
+
+En SQL: `CASE WHEN lower(c) IN ('n/a','na','null','none','nan','undefined','-','--','.','sin dato','sin datos','s/i','nd','n/d','#n/a') THEN NULL ELSE c END`. La lista es versionada y la entrega la Dirección de Datos. Si en una columna `na` es un dato real (por ejemplo, un nombre), se declara como excepción en la lista, con tabla, columna y motivo.
 
 **Otras reglas del texto**
 - Los identificadores técnicos de origen no se normalizan con `lower()` ni `upper()`.
