@@ -2,12 +2,8 @@
 
 Victor Araneda · Dirección de Datos y Cómputo · 2026-12-02 · Versión 2 (reemplaza a la v1 del 2026-11-30)
 
-**Alcance.** Este documento pide a Ingeniería **solo reglas generales y automatizables de limpieza de texto**: espacios, saltos de línea, caracteres extraños, emojis y viñetas, normalización Unicode y nulos disfrazados. No define pipeline, contratos por tabla, tipos, claves, gobierno ni reglas de negocio: esos temas se conversan aparte (ver sección 7) y no se piden aquí. Esta versión recorta la v1 a pedido del comentario de Ingeniería del 2026-12-02.
-
-**Quién decide qué.** Ingeniería implementa las reglas de este documento. La **Dirección de Datos** define las listas que las reglas usan (qué columnas son LARGA o LISTA, cuáles son excepciones, la lista de nulos disfrazados) y las entrega a Ingeniería en archivos versionados.
-
 ## 1. Clases de columna de texto
-Las reglas dependen de la clase de la columna. Las columnas son CORTA salvo que la lista de la Dirección de Datos diga otra cosa.
+Las reglas dependen de la clase de la columna.
 - **CORTA** (por defecto: identificadores, códigos, títulos, nombres, correos, estados): un salto de línea es siempre un defecto.
 - **LARGA** (texto libre de varios párrafos: resumen, descripción, observaciones): conserva los saltos de línea.
 - **LISTA** (ítems separados por salto de línea).
