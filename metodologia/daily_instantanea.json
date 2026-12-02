@@ -1,8 +1,8 @@
 {
   "descripcion": "Foto de los productos de los analistas para detectar cambios de etapa entre una daily y la siguiente (ClickUp no entrega el historial de estados: el ClickApp Total time in Status no esta habilitado). Sin datos personales: solo ids de tareas, nombres de producto y estados.",
-  "fecha": "2026-12-01",
-  "hora": "10:40",
-  "nota": "Primera foto: sirve de linea base. La proxima daily compara contra esto.",
+  "fecha": "2026-12-02",
+  "hora": "10:05",
+  "nota": "Actualizada por la daily automatica del 2026-12-02. La proxima daily compara contra esto. Se agregan los dos arboles de tareas Entrega de datos a Portafolio Academico creados el 01-12.",
   "productos": [
     {
       "id": "86bbkrm70",
@@ -25,7 +25,7 @@
       "id": "86b8trwar",
       "nombre": "Personas (Funcionario)",
       "estado": "paso a prod",
-      "date_updated": "1796132116607",
+      "date_updated": "1796155960549",
       "comentarios": {"total": 25, "ultimo_id": "1800240000005018", "ultimo_date": "1794858283779"},
       "subtareas": {
         "Intake": "complete",
@@ -58,10 +58,48 @@
       "estado": "backlog",
       "date_updated": "1796094051856",
       "comentarios": {"total": 0},
-      "subtareas": "3 subtareas (no leidas en esta foto)"
+      "subtareas": {
+        "Encargar levantamiento": "completada",
+        "Revisar comentarios": "completada",
+        "Entregar levantamiento Info. Personal a equipo de Portafolio": "backlog"
+      }
+    },
+    {
+      "id": "1k59w4vg8cj",
+      "nombre": "Entrega de datos a Portafolio Academico (columna nueva en vista, 7 pasos)",
+      "estado": "intake",
+      "date_updated": "1796176070791",
+      "comentarios": {"total": "no leidos"},
+      "subtareas": {
+        "1 Definir en la Spec": "complete",
+        "1.5 Revisar inconsistencias": "complete",
+        "2 Incluir la columna nueva": "backlog",
+        "3 Solicitar paso a PROD del producto": "backlog",
+        "4 QA de la vista DEV": "backlog",
+        "5 Paso a PROD de la vista": "backlog",
+        "6 QA de la vista PROD": "backlog",
+        "7 Solicitar entrega a SFTP": "backlog"
+      }
+    },
+    {
+      "id": "1k59w4vg8ev",
+      "nombre": "Entrega de datos a Portafolio Academico (proyectos y tres vistas)",
+      "estado": "intake",
+      "date_updated": "1796176017073",
+      "comentarios": {"total": "no leidos"},
+      "subtareas": {
+        "Revision Vicente + entrega de siguientes acciones": "complete",
+        "Correcciones del producto tras la revision": "intake",
+        "Solicitar paso a PROD del producto": "intake",
+        "Vistas: construir las tres vistas": "intake",
+        "Vistas: QA DEV": "intake",
+        "Vistas: paso a PROD": "intake",
+        "Vistas: QA PROD": "intake",
+        "Vistas: solicitar entrega a SFTP": "intake"
+      }
     }
   ],
   "tareas_de_analistas_sin_padre_en_la_lista": [
-    {"id": "86batzt72", "nombre": "Validar Vistas en DB", "estado": "intake", "date_updated": "1784693455376"}
+    {"id": "86batzt72", "nombre": "Validar Vistas en DB", "estado": "no aparece abierta el 2026-12-02 (verificar si se cerro o se reasigno)", "date_updated": "1784693455376"}
   ]
 }

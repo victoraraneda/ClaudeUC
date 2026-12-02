@@ -1,5 +1,7 @@
 # Plan B (versión 2): cierre de la incidencia de decretos si no llegamos con todo lo necesario
 
+> **2026-12-02: el alcance se redujo a solo `silver_prod`.** Ver `planes/plan_decretos_solo_silver_prod_2026-12-02.md` (versión 3). Este documento queda como historial; lo de Gold y Dev contra Prod ya no aplica.
+
 2026-12-01 · Victor Araneda · Complementa `planes/plan_incidencia_decretos_2026-12-01.md` (plan A) · Tarea [Decretos](https://app.clickup.com/t/86b8trvvp) · Plazo del Coordinador: viernes 4 de diciembre
 **Versión 2:** incorpora las 11 correcciones del consejo (`planes/auditorias/2026-12-01_plan_b_incidencia_decretos.md`); el detalle de qué cambió está en la sección 10.
 

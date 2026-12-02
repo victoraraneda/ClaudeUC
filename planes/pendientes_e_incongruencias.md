@@ -607,6 +607,7 @@ Ver `planes/diseno_documentacion_replicable.md`: registro (`gold_dev.gobernanza.
 ## E. Herramientas de trabajo
 
 ### P-33 · Usar esta sesión también desde el celular (Remote Control) — pendiente, para más adelante (2026-11-25)
+- **2026-12-02 Intento de activarlo: bloqueado.** El interruptor Remote Control falló con «Remote Control is disabled by your organization's policy. Contact your organization admin for access». No es un problema de configuración local: hay que pedir el acceso al administrador de la organización. Hasta entonces la sesión solo se usa en el PC.
 - Idea del usuario: poder consultar y trabajar desde el celular manteniendo la misma sesión. La app tiene el interruptor Remote Control en la barra de la sesión; al activarlo la sesión se puede seguir y dirigir desde claude.ai/code o desde la app móvil de Claude.
 - La sesión sigue corriendo en este PC (CLI de Databricks, archivos, conectores): el PC debe estar encendido, con la app abierta y con internet. Se puede pedir a la app que lo mantenga despierto (no evita la suspensión por cerrar la tapa).
 - Si se cambia de computador, la sesión no se traslada: la continuidad pasa por el respaldo de GitHub, `CLAUDE.md` y `planes/bitacora.md`.

@@ -1,0 +1,187 @@
+[
+ {
+  "caso": "P0 base: la tabla de ensayo tiene 245 sobrantes y las mismas filas que la fuente",
+  "ok": true,
+  "detalle": "268 columnas, 245 sobrantes"
+ },
+ {
+  "caso": "P1 version base (parametros por defecto): con 245 sobrantes NO elimina nada y avisa",
+  "ok": true,
+  "detalle": "3 sobran 245 columnas fuera de COLUMNAS_GOLD que NO estan aprobadas para eliminar: ['x_001', 'x_002', 'x_003', 'x_004', 'x_005', 'x_006', 'x_007', 'x_008'] ...\n"
+ },
+ {
+  "caso": "P2 lista aprobada pero DROP_EXTRA=False: no elimina (la limpieza es explicita)",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "caso": "P3 DRY_RUN con limpieza: no cambia nada (esquema, version)",
+  "ok": true,
+  "detalle": "[columnas][DRY_RUN] se eliminarian 245 columnas aprobadas\n[fechas][DRY_RUN] nuevos=0 cambiados=0 eliminados=0\n"
+ },
+ {
+  "caso": "P4 tabla sin column mapping y ACTIVAR_COLUMN_MAPPING=False: falla antes de escribir y no cambia nada",
+  "ok": true,
+  "detalle": "gold_dev.security_prueba.tm_patentes_v3 no tiene column mapping y ACTIVAR_COLUMN_MAPPING=False: no se puede eliminar. No se escribio nada."
+ },
+ {
+  "caso": "P5 lista con una columna del contrato: falla antes de escribir",
+  "ok": true,
+  "detalle": "COLUMNAS_A_ELIMINAR incluye columnas del contrato (COLUMNAS_GOLD o fechas): ['huella_registro']"
+ },
+ {
+  "caso": "P6 limpieza real: activa column mapping, elimina las 245 aprobadas con UN solo ALTER, ignora un nombre inexistente y deja la no aprobada",
+  "ok": true,
+  "detalle": "24 columnas; mapping=name; ops DROP=1"
+ },
+ {
+  "caso": "P7 limpieza real: mismas filas y datos conservados idénticos (sin actualizaciones espurias)",
+  "ok": true,
+  "detalle": "filas 3332 de 3332"
+ },
+ {
+  "caso": "P8 idempotente: segunda corrida sin cambios ni nuevo DROP",
+  "ok": true,
+  "detalle": "{'upd': 0, 'ins': 0, 'del': 0}"
+ },
+ {
+  "caso": "P9 columnas fuera de la huella vacías: el MERGE las rellena (los 3332 registros)",
+  "ok": true,
+  "detalle": "actualizadas {'upd': 3332, 'ins': 0, 'del': 0}; diferencias restantes 0"
+ },
+ {
+  "caso": "P10 un campo cambia sin cambiar la huella: se actualizan solo las 6 filas de esos 5 ids",
+  "ok": true,
+  "detalle": "esperadas 6; {'upd': 6, 'ins': 0, 'del': 0}"
+ },
+ {
+  "caso": "P11 se restauran esas filas",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "caso": "P12 arreglo con otro orden y mismos elementos: NO se actualiza",
+  "ok": true,
+  "detalle": "{'upd': 0, 'ins': 0, 'del': 0}"
+ },
+ {
+  "caso": "P13 arreglo con elementos distintos: SÍ se actualiza (1 fila)",
+  "ok": true,
+  "detalle": "{'upd': 1, 'ins': 0, 'del': 0}"
+ },
+ {
+  "caso": "P14 filas que salen de la fuente se borran y al volver se insertan",
+  "ok": true,
+  "detalle": "{'upd': 0, 'ins': 0, 'del': 2} {'upd': 0, 'ins': 2, 'del': 0}"
+ },
+ {
+  "caso": "P15 falta una columna esperada en la entrada: el nodo falla (guardia existente)",
+  "ok": true,
+  "detalle": "El VDP ya no entrega columnas esperadas del Gold: ['unidad_academica']"
+ },
+ {
+  "caso": "P16 llaves duplicadas en la entrada: el nodo falla (guardia existente)",
+  "ok": true,
+  "detalle": "Llaves duplicadas ['id_patente', 'rut_academico'] en el resultado del VDP"
+ },
+ {
+  "caso": "sabaticos-1 version base: no elimina nada (2 sobrantes)",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "caso": "sabaticos-2 limpieza: elimina las 2 aprobadas con un solo ALTER, deja las columnas del contrato, mismas filas y datos",
+  "ok": true,
+  "detalle": "17 columnas"
+ },
+ {
+  "caso": "sabaticos-3 idempotente: sin cambios y sin nuevo DROP",
+  "ok": true,
+  "detalle": "{'upd': 0, 'ins': 0, 'del': 0}"
+ },
+ {
+  "caso": "sabaticos-4 arreglos en otro orden (5 columnas de arreglo): no se actualiza ninguna fila",
+  "ok": true,
+  "detalle": "{'upd': 0, 'ins': 0, 'del': 0}"
+ },
+ {
+  "caso": "acuerdos-1 version base: no elimina nada (126 sobrantes)",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "caso": "acuerdos-2 limpieza: elimina las 126 aprobadas con un solo ALTER, deja las columnas del contrato, mismas filas y datos",
+  "ok": true,
+  "detalle": "26 columnas"
+ },
+ {
+  "caso": "acuerdos-3 idempotente: sin cambios y sin nuevo DROP",
+  "ok": true,
+  "detalle": "{'upd': 0, 'ins': 0, 'del': 0}"
+ },
+ {
+  "caso": "acuerdos-4 arreglos en otro orden (4 columnas de arreglo): no se actualiza ninguna fila",
+  "ok": true,
+  "detalle": "{'upd': 0, 'ins': 0, 'del': 0}"
+ },
+ {
+  "caso": "secretos-1 version base: no elimina nada (108 sobrantes)",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "caso": "secretos-2 limpieza: elimina las 108 aprobadas con un solo ALTER, deja las columnas del contrato, mismas filas y datos",
+  "ok": true,
+  "detalle": "11 columnas"
+ },
+ {
+  "caso": "secretos-3 idempotente: sin cambios y sin nuevo DROP",
+  "ok": true,
+  "detalle": "{'upd': 0, 'ins': 0, 'del': 0}"
+ },
+ {
+  "caso": "secretos-4 sin columnas de arreglo: no aplica",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "caso": "spinoffs-1 version base: no elimina nada (130 sobrantes)",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "caso": "spinoffs-2 limpieza: elimina las 130 aprobadas con un solo ALTER, deja las columnas del contrato, mismas filas y datos",
+  "ok": true,
+  "detalle": "14 columnas"
+ },
+ {
+  "caso": "spinoffs-3 idempotente: sin cambios y sin nuevo DROP",
+  "ok": true,
+  "detalle": "{'upd': 0, 'ins': 0, 'del': 0}"
+ },
+ {
+  "caso": "spinoffs-4 arreglos en otro orden (1 columnas de arreglo): no se actualiza ninguna fila",
+  "ok": true,
+  "detalle": "{'upd': 0, 'ins': 0, 'del': 0}"
+ },
+ {
+  "caso": "patentes-1 version base: no elimina nada (245 sobrantes)",
+  "ok": true,
+  "detalle": ""
+ },
+ {
+  "caso": "patentes-2 limpieza: elimina las 245 aprobadas con un solo ALTER, deja las columnas del contrato, mismas filas y datos",
+  "ok": true,
+  "detalle": "23 columnas"
+ },
+ {
+  "caso": "patentes-3 idempotente: sin cambios y sin nuevo DROP",
+  "ok": true,
+  "detalle": "{'upd': 0, 'ins': 0, 'del': 0}"
+ },
+ {
+  "caso": "patentes-4 arreglos en otro orden (1 columnas de arreglo): no se actualiza ninguna fila",
+  "ok": true,
+  "detalle": "{'upd': 0, 'ins': 0, 'del': 0}"
+ }
+]

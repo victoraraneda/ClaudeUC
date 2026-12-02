@@ -1,0 +1,97 @@
+{
+ "6_un_solo_ALTER_con_245_columnas": [
+  "OK",
+  "DataFrame[]"
+ ],
+ "6b_columnas_que_quedan": 1,
+ "1_viaje_en_el_tiempo_muestra_datos_borrados": [
+  "OK",
+  3
+ ],
+ "2_historial_operacion": "DROP COLUMNS",
+ "2b_historial_registra_nombres": true,
+ "3_RESTORE_a_la_version_previa": [
+  "OK",
+  {
+   "table_size_after_restore": 110617,
+   "num_of_files_after_restore": 1,
+   "num_removed_files": 0,
+   "num_restored_files": 0,
+   "removed_files_size": 0,
+   "restored_files_size": 0
+  }
+ ],
+ "3b_columnas_tras_RESTORE": 246,
+ "4_REORG_PURGE": [
+  "OK",
+  [
+   [
+    "abfss://lakehouse@pcddtlakelakehousedev.dfs.core.windows.net/__unitystorage/catalogs/e7543f46-cb4e-4432-80ef-e86d612ca8b2/tables/90663fe4-7bf9-4f56-97e7-463891045f05",
+    [
+     1,
+     1,
+     [
+      1110,
+      1110,
+      1110.0,
+      1,
+      1110
+     ],
+     [
+      110617,
+      110617,
+      110617.0,
+      1,
+      110617
+     ],
+     0,
+     null,
+     null,
+     0,
+     1,
+     1,
+     0,
+     true,
+     0,
+     0,
+     1796148648699,
+     1796148653855,
+     8,
+     1,
+     null,
+     [
+      0,
+      0
+     ],
+     null,
+     1,
+     1,
+     337,
+     0,
+     null,
+     null,
+     0
+    ]
+   ]
+  ]
+ ],
+ "4c_no_se_pudo_desactivar_el_chequeo_de_retencion": "[CONFIG_NOT_AVAILABLE.WITHOUT_SUGGESTION] Configuration spark.databricks.delta.retentionDurationCheck.enabled is not available.  SQLSTATE: 42K0I\n\nJVM ",
+ "4b_VACUUM_0_horas": [
+  "OK",
+  1
+ ],
+ "4d_viaje_en_el_tiempo_tras_purge_y_vacuum": [
+  "ERROR",
+  "[DELTA_UNSUPPORTED_TIME_TRAVEL_BEYOND_DELETED_FILE_RETENTION_DURATION] Cannot time travel beyond delta.deletedFileRetentionDuration (0 HOURS) set on the table."
+ ],
+ "5_lotes_de_50_si_falla_el_2do": {
+  "resultado_2do_lote": "ERROR",
+  "columnas_antes": 101,
+  "columnas_despues": 51
+ },
+ "5b_un_solo_ALTER_si_una_columna_no_existe": {
+  "resultado": "ERROR",
+  "columnas_antes": 101,
+  "columnas_despues": 101
+ }
+}

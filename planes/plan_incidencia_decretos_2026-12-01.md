@@ -1,5 +1,7 @@
 # Plan para cerrar la incidencia de decretos
 
+> **2026-12-02: el alcance se redujo a solo `silver_prod`.** Ver `planes/plan_decretos_solo_silver_prod_2026-12-02.md` (versión 3). Este documento queda como historial; lo de Gold y Dev contra Prod ya no aplica.
+
 2026-12-01 · Victor Araneda (lidera) · Tarea madre [Decretos](https://app.clickup.com/t/86b8trvvp) (en `qa prod`, con la etiqueta `bloqueada`) · Subtarea [INCIDENCIA - No llegan académicos a Silver](https://app.clickup.com/t/1k59w4veke7) (urgente, asignada a Victor) · **Plazo que pide el Coordinador: viernes 4 de diciembre**
 
 ## 1. Qué se pidió
