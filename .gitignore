@@ -7,3 +7,5 @@ Personal/
 # Reportes de reuniones (pueden traer datos personales): solo locales
 reuniones/
 planes/decretos_comparacion_silver_gold_*.xlsx
+# Borradores locales (no suben a GitHub)
+borradores_locales/
