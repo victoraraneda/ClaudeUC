@@ -1,6 +1,6 @@
 # Requisitos de limpieza de datos para la carga a Silver
 
-Victor Araneda · Dirección de Datos y Cómputo · 2026-12-02 · Versión 2 (reemplaza a la v1 del 2026-11-30)
+Victor Araneda · Dirección de Datos y Cómputo · 2026-12-02 · Versión 3
 
 ## 1. Clases de columna de texto
 Las reglas dependen de la clase de la columna.
@@ -48,8 +48,7 @@ En SQL: `CASE WHEN lower(c) IN ('n/a','na','null','none','nan','undefined','-','
 
 **Otras reglas del texto**
 - Los identificadores técnicos de origen no se normalizan con `lower()` ni `upper()`.
-- El mojibake se corrige al ingresar a bronze (UTF-8); si llega a silver, no se elimina: se reporta.
-- Eliminar no es silencioso: la limpieza informa cuántos valores tenían caracteres eliminados, por paso y columna, medido sobre el valor de bronze.
+- El mojibake se corrige al ingresar a bronze (UTF-8).
 - Las viñetas quedan en una sola forma: `- ` al inicio de línea.
 - Si una columna guarda un arreglo como texto (JSON), la limpieza se aplica a cada elemento.
 
@@ -87,7 +86,6 @@ La limpieza se prueba en dev con casos de borde, antes de aplicarla a `silver_de
 
 ## 6. Qué se pide a Ingeniería
 1. Aplicar los pasos 0 a 7 de la sección 2 según la clase de cada columna, con las listas que se entregaron.
-2. Informar cuántos valores se modificaron por paso y columna (sección 2, «Otras reglas»).
-3. Aplicar las reglas de tipos y formatos de la sección 3 (fechas, números, zona horaria, RUT, correo y teléfono) e informar los contadores.
-4. Ejecutar la prueba de la sección 5 y compartir el resultado.
-5. Revisar las condiciones de la sección 4 sobre las tablas limpiadas y avisar de las que no den 0.
+2. Aplicar las reglas de tipos y formatos de la sección 3 (fechas, números, zona horaria, RUT, correo y teléfono) e informar los contadores.
+3. Ejecutar la prueba de la sección 5 y compartir el resultado.
+4. Revisar las condiciones de la sección 4 sobre las tablas limpiadas y avisar de las que no den 0.

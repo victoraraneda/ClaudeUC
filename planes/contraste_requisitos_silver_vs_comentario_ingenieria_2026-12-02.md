@@ -27,7 +27,7 @@ Leí la v1 completa (`auditoria_airtable/requisitos_carga_silver_ingenieria.md`)
 Esos temas no son ajenos al proyecto: la tabla de rechazos, la validación y la transición del RUT son trabajo real, pero **de otra conversación** y con otros dueños (Dirección de Datos y Gobierno). Quedan en la v1 como historial y como base para esa conversación; no se borraron.
 
 ## 5. Qué se cambió
-- **Nuevo:** `auditoria_airtable/requisitos_limpieza_silver_ingenieria_v2.md` (y su PDF). Alcance explícito en el encabezado; reglas de limpieza intactas; una sección «Quién decide qué» (Ingeniería implementa; la Dirección de Datos entrega las listas); una sección «Qué queda fuera».
+- **Nuevo:** `auditoria_airtable/requisitos_limpieza_silver_ingenieria_v3.md` (y su PDF). Alcance explícito en el encabezado; reglas de limpieza intactas; una sección «Quién decide qué» (Ingeniería implementa; la Dirección de Datos entrega las listas); una sección «Qué queda fuera».
 - **No se tocó** la v1 ni los otros documentos (`reglas_carga_silver_unificado_v2`, informe a Ingeniería v2, impactos en VDP), que siguen como respaldo interno. **Pendiente de revisar:** `planes/informe_ingenieria_reglas_silver_v2.md`, por si Ingeniería recibió también ese resumen con el alcance amplio.
 
 ## 6. Borrador de respuesta a Ingeniería (sin enviar)

@@ -1,0 +1,553 @@
+id;nombre;estado;asignado;prioridad;vencimiento;actualizada;cerrada;etiquetas;url
+1k59w4vghch;Depositar en SFTP — cubo_derechos_obtentor_ciencias_2030;backlog;VICTOR MANUEL ARANEDA SEPULVEDA;Baja;2026-12-24;2026-12-03 11:15;;;https://app.clickup.com/t/1k59w4vghch
+1k59w4vghcg;QA PROD — cubo_derechos_obtentor_ciencias_2030;backlog;Patricio Alarcón Cozano;Baja;2026-12-23;2026-12-03 11:15;;;https://app.clickup.com/t/1k59w4vghcg
+1k59w4vghcf;Paso a PROD — cubo_derechos_obtentor_ciencias_2030;backlog;VICTOR MANUEL ARANEDA SEPULVEDA;Baja;2026-12-22;2026-12-03 11:15;;;https://app.clickup.com/t/1k59w4vghcf
+1k59w4vghce;Depositar en SFTP — cubo_secretos_comerciales_ciencias_2030;backlog;VICTOR MANUEL ARANEDA SEPULVEDA;Baja;2026-12-24;2026-12-03 11:15;;;https://app.clickup.com/t/1k59w4vghce
+1k59w4vghcd;QA PROD — cubo_secretos_comerciales_ciencias_2030;backlog;Patricio Alarcón Cozano;Baja;2026-12-23;2026-12-03 11:15;;;https://app.clickup.com/t/1k59w4vghcd
+1k59w4vghcc;Paso a PROD — cubo_secretos_comerciales_ciencias_2030;backlog;VICTOR MANUEL ARANEDA SEPULVEDA;Baja;2026-12-22;2026-12-03 11:15;;;https://app.clickup.com/t/1k59w4vghcc
+1k59w4vghcb;Depositar en SFTP — cubo_centro_anid_ciencias_2030;backlog;VICTOR MANUEL ARANEDA SEPULVEDA;Baja;2026-12-24;2026-12-03 11:15;;;https://app.clickup.com/t/1k59w4vghcb
+1k59w4vghca;QA PROD — cubo_centro_anid_ciencias_2030;backlog;Patricio Alarcón Cozano;Baja;2026-12-23;2026-12-03 11:15;;;https://app.clickup.com/t/1k59w4vghca
+1k59w4vghc9;Paso a PROD — cubo_centro_anid_ciencias_2030;backlog;VICTOR MANUEL ARANEDA SEPULVEDA;Baja;2026-12-22;2026-12-03 11:15;;;https://app.clickup.com/t/1k59w4vghc9
+1k59w4vghc8;Depositar en SFTP — cubo_acuerdos_transferencia_ciencias_2030;backlog;VICTOR MANUEL ARANEDA SEPULVEDA;Baja;2026-12-24;2026-12-03 11:15;;;https://app.clickup.com/t/1k59w4vghc8
+1k59w4vghc7;QA PROD — cubo_acuerdos_transferencia_ciencias_2030;backlog;Patricio Alarcón Cozano;Baja;2026-12-23;2026-12-03 11:15;;;https://app.clickup.com/t/1k59w4vghc7
+1k59w4vghc6;Paso a PROD — cubo_acuerdos_transferencia_ciencias_2030;backlog;VICTOR MANUEL ARANEDA SEPULVEDA;Baja;2026-12-22;2026-12-03 11:15;;;https://app.clickup.com/t/1k59w4vghc6
+1k59w4vghc5;Depositar en SFTP — cubo_spinoffs_ciencias_2030;backlog;VICTOR MANUEL ARANEDA SEPULVEDA;Baja;2026-12-24;2026-12-03 11:15;;;https://app.clickup.com/t/1k59w4vghc5
+1k59w4vghc4;QA PROD — cubo_spinoffs_ciencias_2030;backlog;Patricio Alarcón Cozano;Baja;2026-12-23;2026-12-03 11:15;;;https://app.clickup.com/t/1k59w4vghc4
+1k59w4vghc3;Paso a PROD — cubo_spinoffs_ciencias_2030;backlog;VICTOR MANUEL ARANEDA SEPULVEDA;Baja;2026-12-22;2026-12-03 11:15;;;https://app.clickup.com/t/1k59w4vghc3
+1k59w4vghc1;Depositar en SFTP — cubo_derechos_autor_ciencias_2030;backlog;VICTOR MANUEL ARANEDA SEPULVEDA;Baja;2026-12-24;2026-12-03 11:14;;;https://app.clickup.com/t/1k59w4vghc1
+1k59w4vghc0;QA PROD — cubo_derechos_autor_ciencias_2030;backlog;Patricio Alarcón Cozano;Baja;2026-12-23;2026-12-03 11:14;;;https://app.clickup.com/t/1k59w4vghc0
+1k59w4vghbz;Paso a PROD — cubo_derechos_autor_ciencias_2030;backlog;VICTOR MANUEL ARANEDA SEPULVEDA;Baja;2026-12-22;2026-12-03 11:14;;;https://app.clickup.com/t/1k59w4vghbz
+1k59w4vghby;Depositar en SFTP — cubo_patentes_no_prioridad_ciencias_2030;backlog;VICTOR MANUEL ARANEDA SEPULVEDA;Baja;2026-12-24;2026-12-03 11:14;;;https://app.clickup.com/t/1k59w4vghby
+1k59w4vghbx;QA PROD — cubo_patentes_no_prioridad_ciencias_2030;backlog;Patricio Alarcón Cozano;Baja;2026-12-23;2026-12-03 11:14;;;https://app.clickup.com/t/1k59w4vghbx
+1k59w4vghbw;Paso a PROD — cubo_patentes_no_prioridad_ciencias_2030;backlog;VICTOR MANUEL ARANEDA SEPULVEDA;Baja;2026-12-22;2026-12-03 11:14;;;https://app.clickup.com/t/1k59w4vghbw
+1k59w4vghbv;Depositar en SFTP — cubo_patentes_prioridad_ciencias_2030;backlog;VICTOR MANUEL ARANEDA SEPULVEDA;Baja;2026-12-24;2026-12-03 11:14;;;https://app.clickup.com/t/1k59w4vghbv
+1k59w4vghbu;QA PROD — cubo_patentes_prioridad_ciencias_2030;backlog;Patricio Alarcón Cozano;Baja;2026-12-23;2026-12-03 11:14;;;https://app.clickup.com/t/1k59w4vghbu
+1k59w4vghbt;Paso a PROD — cubo_patentes_prioridad_ciencias_2030;backlog;VICTOR MANUEL ARANEDA SEPULVEDA;Baja;2026-12-22;2026-12-03 11:14;;;https://app.clickup.com/t/1k59w4vghbt
+1k59w4vghbr;QA DEV — cubo_derechos_obtentor_ciencias_2030;backlog;Karina Oportus Ortega;Baja;2026-12-21;2026-12-03 11:14;;;https://app.clickup.com/t/1k59w4vghbr
+1k59w4vghbq;QA DEV — cubo_secretos_comerciales_ciencias_2030;backlog;Karina Oportus Ortega;Baja;2026-12-21;2026-12-03 11:14;;;https://app.clickup.com/t/1k59w4vghbq
+1k59w4vghbp;Depositar en SFTP — cubo_pa_estacion_regional_pa;backlog;VICTOR MANUEL ARANEDA SEPULVEDA;Alta;2027-01-07;2026-12-03 11:14;;;https://app.clickup.com/t/1k59w4vghbp
+1k59w4vghbn;QA PROD — cubo_pa_estacion_regional_pa;backlog;Patricio Alarcón Cozano;Alta;2027-01-06;2026-12-03 11:14;;;https://app.clickup.com/t/1k59w4vghbn
+1k59w4vghbm;Paso a PROD — cubo_pa_estacion_regional_pa;backlog;Ignacio Marín Rojas;Alta;2027-01-04;2026-12-03 11:14;;;https://app.clickup.com/t/1k59w4vghbm
+1k59w4vghbk;QA DEV — cubo_pa_estacion_regional_pa;backlog;Belén Zelada Alzamora;Alta;2026-12-30;2026-12-03 11:14;;;https://app.clickup.com/t/1k59w4vghbk
+1k59w4vghbj;Construir — cubo_pa_estacion_regional_pa;backlog;Ignacio Marín Rojas;Alta;2026-12-29;2026-12-03 11:14;;;https://app.clickup.com/t/1k59w4vghbj
+1k59w4vghbh;Depositar en SFTP — cubo_proyecto_creacion_artistica_pa;backlog;VICTOR MANUEL ARANEDA SEPULVEDA;Alta;2027-01-06;2026-12-03 11:14;;;https://app.clickup.com/t/1k59w4vghbh
+1k59w4vghbg;QA PROD — cubo_proyecto_creacion_artistica_pa;backlog;Patricio Alarcón Cozano;Alta;2027-01-05;2026-12-03 11:14;;;https://app.clickup.com/t/1k59w4vghbg
+1k59w4vghbf;Paso a PROD — cubo_proyecto_creacion_artistica_pa;backlog;Karina Oportus Ortega;Alta;2027-01-04;2026-12-03 11:14;;;https://app.clickup.com/t/1k59w4vghbf
+1k59w4vghbe;QA DEV — cubo_proyecto_creacion_artistica_pa;backlog;Ignacio Marín Rojas;Alta;2026-12-30;2026-12-03 11:14;;;https://app.clickup.com/t/1k59w4vghbe
+1k59w4vghbd;Construir — cubo_proyecto_creacion_artistica_pa;backlog;Karina Oportus Ortega;Alta;2026-12-29;2026-12-03 11:14;;;https://app.clickup.com/t/1k59w4vghbd
+1k59w4vghbc;Depositar en SFTP — cubo_persona_pa;backlog;VICTOR MANUEL ARANEDA SEPULVEDA;Alta;2026-12-31;2026-12-03 11:14;;;https://app.clickup.com/t/1k59w4vghbc
+1k59w4vghbb;QA PROD — cubo_persona_pa;backlog;Patricio Alarcón Cozano;Alta;2026-12-30;2026-12-03 11:14;;;https://app.clickup.com/t/1k59w4vghbb
+1k59w4vghba;Paso a PROD — cubo_persona_pa;backlog;Belén Zelada Alzamora;Alta;2026-12-29;2026-12-03 11:14;;;https://app.clickup.com/t/1k59w4vghba
+1k59w4vghb9;QA DEV — cubo_persona_pa;backlog;Karina Oportus Ortega;Alta;2026-12-28;2026-12-03 11:14;;;https://app.clickup.com/t/1k59w4vghb9
+1k59w4vghb7;Construir — cubo_persona_pa;backlog;Belén Zelada Alzamora;Alta;2026-12-23;2026-12-03 11:12;;;https://app.clickup.com/t/1k59w4vghb7
+1k59w4vghb6;Depositar en SFTP — cubo_proyectos_divulgacion_pa;backlog;VICTOR MANUEL ARANEDA SEPULVEDA;Alta;2026-12-30;2026-12-03 11:12;;;https://app.clickup.com/t/1k59w4vghb6
+1k59w4vghb5;QA PROD — cubo_proyectos_divulgacion_pa;backlog;Patricio Alarcón Cozano;Alta;2026-12-29;2026-12-03 11:12;;;https://app.clickup.com/t/1k59w4vghb5
+1k59w4vghb4;Paso a PROD — cubo_proyectos_divulgacion_pa;backlog;Belén Zelada Alzamora;Alta;2026-12-28;2026-12-03 11:12;;;https://app.clickup.com/t/1k59w4vghb4
+1k59w4vghb3;QA DEV — cubo_proyectos_divulgacion_pa;backlog;Karina Oportus Ortega;Alta;2026-12-24;2026-12-03 11:12;;;https://app.clickup.com/t/1k59w4vghb3
+1k59w4vghb2;Construir — cubo_proyectos_divulgacion_pa;backlog;Belén Zelada Alzamora;Alta;2026-12-21;2026-12-03 11:12;;;https://app.clickup.com/t/1k59w4vghb2
+1k59w4vghb1;Depositar en SFTP — cubo_contrato_pa;backlog;VICTOR MANUEL ARANEDA SEPULVEDA;Alta;2026-12-24;2026-12-03 11:12;;;https://app.clickup.com/t/1k59w4vghb1
+1k59w4vghb0;QA PROD — cubo_contrato_pa;backlog;Ignacio Marín Rojas;Alta;2026-12-23;2026-12-03 11:12;;;https://app.clickup.com/t/1k59w4vghb0
+1k59w4vghaz;Paso a PROD — cubo_contrato_pa;backlog;Belén Zelada Alzamora;Alta;2026-12-21;2026-12-03 11:12;;;https://app.clickup.com/t/1k59w4vghaz
+1k59w4vghay;QA DEV — cubo_contrato_pa;backlog;Karina Oportus Ortega;Alta;2026-12-18;2026-12-03 11:12;;;https://app.clickup.com/t/1k59w4vghay
+1k59w4vghax;Corregir — cubo_contrato_pa;backlog;Belén Zelada Alzamora;Alta;2026-12-17;2026-12-03 11:12;;;https://app.clickup.com/t/1k59w4vghax
+1k59w4vghav;Depositar en SFTP — cubo_patentes_no_prioridad_pa;backlog;VICTOR MANUEL ARANEDA SEPULVEDA;Alta;2026-12-28;2026-12-03 11:12;;;https://app.clickup.com/t/1k59w4vghav
+1k59w4vghan;QA PROD — cubo_patentes_no_prioridad_pa;backlog;Patricio Alarcón Cozano;Alta;2026-12-24;2026-12-03 11:12;;;https://app.clickup.com/t/1k59w4vghan
+1k59w4vgham;Paso a PROD — cubo_patentes_no_prioridad_pa;backlog;Ignacio Marín Rojas;Alta;2026-12-22;2026-12-03 11:12;;;https://app.clickup.com/t/1k59w4vgham
+1k59w4vghak;QA DEV — cubo_patentes_no_prioridad_pa;backlog;Belén Zelada Alzamora;Alta;2026-12-21;2026-12-03 11:12;;;https://app.clickup.com/t/1k59w4vghak
+1k59w4vghaj;Corregir — cubo_patentes_no_prioridad_pa;backlog;Ignacio Marín Rojas;Alta;2026-12-18;2026-12-03 11:12;;;https://app.clickup.com/t/1k59w4vghaj
+1k59w4vghab;Depositar en SFTP — cubo_patentes_prioridad_pa;backlog;VICTOR MANUEL ARANEDA SEPULVEDA;Alta;2026-12-23;2026-12-03 11:12;;;https://app.clickup.com/t/1k59w4vghab
+1k59w4vghaa;QA PROD — cubo_patentes_prioridad_pa;backlog;Karina Oportus Ortega;Alta;2026-12-22;2026-12-03 11:12;;;https://app.clickup.com/t/1k59w4vghaa
+1k59w4vgha9;Paso a PROD — cubo_patentes_prioridad_pa;backlog;Ignacio Marín Rojas;Alta;2026-12-21;2026-12-03 11:12;;;https://app.clickup.com/t/1k59w4vgha9
+1k59w4vgha8;QA DEV — cubo_patentes_prioridad_pa;backlog;Karina Oportus Ortega;Alta;2026-12-18;2026-12-03 11:12;;;https://app.clickup.com/t/1k59w4vgha8
+1k59w4vgha7;Corregir — cubo_patentes_prioridad_pa;backlog;Ignacio Marín Rojas;Alta;2026-12-17;2026-12-03 11:12;;;https://app.clickup.com/t/1k59w4vgha7
+1k59w4vgha6;Depositar en SFTP — cubo_decreto_acceso_academico_pa;backlog;VICTOR MANUEL ARANEDA SEPULVEDA;Alta;2027-01-05;2026-12-03 11:12;;;https://app.clickup.com/t/1k59w4vgha6
+1k59w4vgha5;QA PROD — cubo_decreto_acceso_academico_pa;backlog;Patricio Alarcón Cozano;Alta;2027-01-04;2026-12-03 11:12;;;https://app.clickup.com/t/1k59w4vgha5
+1k59w4vgha4;Paso a PROD — cubo_decreto_acceso_academico_pa;backlog;Karina Oportus Ortega;Alta;2026-12-30;2026-12-03 11:12;;;https://app.clickup.com/t/1k59w4vgha4
+1k59w4vgha3;QA DEV — cubo_decreto_acceso_academico_pa;backlog;Belén Zelada Alzamora;Alta;2026-12-28;2026-12-03 11:12;;;https://app.clickup.com/t/1k59w4vgha3
+1k59w4vgh9z;Corregir — cubo_decreto_acceso_academico_pa;backlog;Karina Oportus Ortega;Alta;2026-12-23;2026-12-03 11:11;;;https://app.clickup.com/t/1k59w4vgh9z
+1k59w4vgh9y;Depositar en SFTP — cubo_decreto_pa;backlog;VICTOR MANUEL ARANEDA SEPULVEDA;Alta;2026-12-21;2026-12-03 11:11;;;https://app.clickup.com/t/1k59w4vgh9y
+1k59w4vgh9r;QA PROD — cubo_decreto_pa;backlog;Patricio Alarcón Cozano;Alta;2026-12-18;2026-12-03 11:11;;;https://app.clickup.com/t/1k59w4vgh9r
+1k59w4vgh9q;Paso a PROD — cubo_decreto_pa;backlog;Karina Oportus Ortega;Alta;2026-12-17;2026-12-03 11:11;;;https://app.clickup.com/t/1k59w4vgh9q
+1k59w4vgh9p;QA DEV — cubo_decreto_pa;backlog;Ignacio Marín Rojas;Alta;2026-12-16;2026-12-03 11:11;;;https://app.clickup.com/t/1k59w4vgh9p
+1k59w4vgh9n;Corregir — cubo_decreto_pa;backlog;Karina Oportus Ortega;Alta;2026-12-15;2026-12-03 11:11;;;https://app.clickup.com/t/1k59w4vgh9n
+1k59w4vgh9m;Depositar en SFTP — cubo_grado_academico_uc_pa;backlog;VICTOR MANUEL ARANEDA SEPULVEDA;Alta;2026-12-23;2026-12-03 11:11;;;https://app.clickup.com/t/1k59w4vgh9m
+1k59w4vgh9k;QA PROD — cubo_grado_academico_uc_pa;backlog;Patricio Alarcón Cozano;Alta;2026-12-22;2026-12-03 11:11;;;https://app.clickup.com/t/1k59w4vgh9k
+1k59w4vgh9j;Paso a PROD — cubo_grado_academico_uc_pa;backlog;VICTOR MANUEL ARANEDA SEPULVEDA;Alta;2026-12-21;2026-12-03 11:11;;;https://app.clickup.com/t/1k59w4vgh9j
+1k59w4vgh9h;QA DEV — cubo_grado_academico_uc_pa;backlog;Karina Oportus Ortega;Alta;2026-12-18;2026-12-03 11:11;;;https://app.clickup.com/t/1k59w4vgh9h
+1k59w4vgh9g;Corregir — cubo_grado_academico_uc_pa;backlog;VICTOR MANUEL ARANEDA SEPULVEDA;Alta;2026-12-17;2026-12-03 11:11;;;https://app.clickup.com/t/1k59w4vgh9g
+1k59w4vgh9f;Depositar en SFTP — cubo_centro_anid_pa;backlog;VICTOR MANUEL ARANEDA SEPULVEDA;Alta;2026-12-21;2026-12-03 11:11;;;https://app.clickup.com/t/1k59w4vgh9f
+1k59w4vgh9e;QA PROD — cubo_centro_anid_pa;backlog;Patricio Alarcón Cozano;Alta;2026-12-18;2026-12-03 11:11;;;https://app.clickup.com/t/1k59w4vgh9e
+1k59w4vgh9d;Paso a PROD — cubo_centro_anid_pa;backlog;VICTOR MANUEL ARANEDA SEPULVEDA;Alta;2026-12-17;2026-12-03 11:11;;;https://app.clickup.com/t/1k59w4vgh9d
+1k59w4vgh9c;QA DEV — cubo_centro_anid_pa;backlog;Belén Zelada Alzamora;Alta;2026-12-16;2026-12-03 11:11;;;https://app.clickup.com/t/1k59w4vgh9c
+1k59w4vgh9b;Corregir — cubo_centro_anid_pa;backlog;VICTOR MANUEL ARANEDA SEPULVEDA;Alta;2026-12-15;2026-12-03 11:11;;;https://app.clickup.com/t/1k59w4vgh9b
+1k59w4vgh9a;Depositar en SFTP — cubo_especialidades_medicas_pa;backlog;VICTOR MANUEL ARANEDA SEPULVEDA;Alta;2026-12-18;2026-12-03 11:11;;;https://app.clickup.com/t/1k59w4vgh9a
+1k59w4vgh99;QA PROD — cubo_especialidades_medicas_pa;backlog;Patricio Alarcón Cozano;Alta;2026-12-17;2026-12-03 11:11;;;https://app.clickup.com/t/1k59w4vgh99
+1k59w4vgh98;Paso a PROD — cubo_especialidades_medicas_pa;backlog;VICTOR MANUEL ARANEDA SEPULVEDA;Alta;2026-12-16;2026-12-03 11:11;;;https://app.clickup.com/t/1k59w4vgh98
+1k59w4vgh97;QA DEV — cubo_especialidades_medicas_pa;backlog;Ignacio Marín Rojas;Alta;2026-12-15;2026-12-03 11:11;;;https://app.clickup.com/t/1k59w4vgh97
+1k59w4vgh96;Corregir — cubo_especialidades_medicas_pa;backlog;VICTOR MANUEL ARANEDA SEPULVEDA;Alta;2026-12-14;2026-12-03 11:11;;;https://app.clickup.com/t/1k59w4vgh96
+1k59w4vgh95;Depositar en SFTP — cubo_proyectos_internos_pa;backlog;VICTOR MANUEL ARANEDA SEPULVEDA;Alta;2026-12-18;2026-12-03 11:11;;;https://app.clickup.com/t/1k59w4vgh95
+1k59w4vgh94;QA PROD — cubo_proyectos_internos_pa;backlog;Belén Zelada Alzamora;Alta;2026-12-17;2026-12-03 11:11;;;https://app.clickup.com/t/1k59w4vgh94
+1k59w4vgh93;Paso a PROD — cubo_proyectos_internos_pa;backlog;Ignacio Marín Rojas;Alta;2026-12-16;2026-12-03 11:11;;;https://app.clickup.com/t/1k59w4vgh93
+1k59w4vgh92;QA DEV — cubo_proyectos_internos_pa;backlog;Belén Zelada Alzamora;Alta;2026-12-15;2026-12-03 11:11;;;https://app.clickup.com/t/1k59w4vgh92
+1k59w4vgh8f;Construir — cubo_proyectos_internos_pa;backlog;Ignacio Marín Rojas;Alta;2026-12-10;2026-12-03 11:08;;;https://app.clickup.com/t/1k59w4vgh8f
+1k59w4vgh8e;Depositar en SFTP — cubo_proyectos_internacionales_pa;backlog;VICTOR MANUEL ARANEDA SEPULVEDA;Alta;2026-12-18;2026-12-03 11:08;;;https://app.clickup.com/t/1k59w4vgh8e
+1k59w4vgh8d;QA PROD — cubo_proyectos_internacionales_pa;backlog;Belén Zelada Alzamora;Alta;2026-12-17;2026-12-03 11:08;;;https://app.clickup.com/t/1k59w4vgh8d
+1k59w4vgh8c;Paso a PROD — cubo_proyectos_internacionales_pa;backlog;Ignacio Marín Rojas;Alta;2026-12-15;2026-12-03 11:08;;;https://app.clickup.com/t/1k59w4vgh8c
+1k59w4vgh8b;QA DEV — cubo_proyectos_internacionales_pa;backlog;Belén Zelada Alzamora;Alta;2026-12-14;2026-12-03 11:08;;;https://app.clickup.com/t/1k59w4vgh8b
+1k59w4vgh8a;Construir — cubo_proyectos_internacionales_pa;backlog;Ignacio Marín Rojas;Alta;2026-12-09;2026-12-03 11:08;;;https://app.clickup.com/t/1k59w4vgh8a
+1k59w4vgh89;Depositar en SFTP — cubo_proyectos_nacionales_pa;backlog;VICTOR MANUEL ARANEDA SEPULVEDA;Alta;2026-12-18;2026-12-03 11:08;;;https://app.clickup.com/t/1k59w4vgh89
+1k59w4vgh88;QA PROD — cubo_proyectos_nacionales_pa;backlog;Belén Zelada Alzamora;Alta;2026-12-16;2026-12-03 11:08;;;https://app.clickup.com/t/1k59w4vgh88
+1k59w4vgh87;Paso a PROD — cubo_proyectos_nacionales_pa;backlog;Ignacio Marín Rojas;Alta;2026-12-14;2026-12-03 11:08;;;https://app.clickup.com/t/1k59w4vgh87
+1k59w4vgh86;QA DEV — cubo_proyectos_nacionales_pa;backlog;Belén Zelada Alzamora;Alta;2026-12-11;2026-12-03 11:08;;;https://app.clickup.com/t/1k59w4vgh86
+1k59w4vgh85;Construir — cubo_proyectos_nacionales_pa;backlog;Ignacio Marín Rojas;Alta;2026-12-04;2026-12-03 11:08;;;https://app.clickup.com/t/1k59w4vgh85
+1k59w4vgh84;Depositar en SFTP — cubo_cursos_dictados_pa;backlog;VICTOR MANUEL ARANEDA SEPULVEDA;Alta;2026-12-10;2026-12-03 11:08;;;https://app.clickup.com/t/1k59w4vgh84
+1k59w4vgh83;Depositar en SFTP — cubo_secretos_comerciales_pa;backlog;VICTOR MANUEL ARANEDA SEPULVEDA;Alta;2026-12-11;2026-12-03 11:08;;;https://app.clickup.com/t/1k59w4vgh83
+1k59w4vgh82;QA PROD — cubo_secretos_comerciales_pa;backlog;Patricio Alarcón Cozano;Alta;2026-12-10;2026-12-03 11:08;;;https://app.clickup.com/t/1k59w4vgh82
+1k59w4vgh81;Paso a PROD — cubo_secretos_comerciales_pa;backlog;Ignacio Marín Rojas;Alta;2026-12-03;2026-12-03 11:08;;;https://app.clickup.com/t/1k59w4vgh81
+1k59w4vgh80;Depositar en SFTP — cubo_spinoffs_pa;backlog;VICTOR MANUEL ARANEDA SEPULVEDA;Alta;2026-12-11;2026-12-03 11:08;;;https://app.clickup.com/t/1k59w4vgh80
+1k59w4vgh7z;QA PROD — cubo_spinoffs_pa;backlog;Patricio Alarcón Cozano;Alta;2026-12-10;2026-12-03 11:08;;;https://app.clickup.com/t/1k59w4vgh7z
+1k59w4vgh7y;Paso a PROD — cubo_spinoffs_pa;backlog;Ignacio Marín Rojas;Alta;2026-12-03;2026-12-03 11:08;;;https://app.clickup.com/t/1k59w4vgh7y
+1k59w4vgh7x;Depositar en SFTP — cubo_acuerdos_tranferencia_pa;backlog;VICTOR MANUEL ARANEDA SEPULVEDA;Alta;2026-12-11;2026-12-03 11:08;;;https://app.clickup.com/t/1k59w4vgh7x
+1k59w4vgh7w;QA PROD — cubo_acuerdos_tranferencia_pa;backlog;Patricio Alarcón Cozano;Alta;2026-12-10;2026-12-03 11:08;;;https://app.clickup.com/t/1k59w4vgh7w
+1k59w4vgh7v;Paso a PROD — cubo_acuerdos_tranferencia_pa;backlog;Ignacio Marín Rojas;Alta;2026-12-03;2026-12-03 11:08;;;https://app.clickup.com/t/1k59w4vgh7v
+1k59w4vgh7u;Depositar en SFTP — cubo_derechos_obtentor_pa;backlog;VICTOR MANUEL ARANEDA SEPULVEDA;Alta;2026-12-04;2026-12-03 13:12;;;https://app.clickup.com/t/1k59w4vgh7u
+1k59w4vgh7t;QA PROD — cubo_derechos_obtentor_pa;backlog;Patricio Alarcón Cozano;Alta;2026-12-03;2026-12-03 11:08;;;https://app.clickup.com/t/1k59w4vgh7t
+1k59w4vgh7r;Depositar en SFTP — cubo_derechos_autor_pa;backlog;VICTOR MANUEL ARANEDA SEPULVEDA;Alta;2026-12-04;2026-12-03 13:12;;;https://app.clickup.com/t/1k59w4vgh7r
+1k59w4vgh7j;QA PROD — cubo_derechos_autor_pa;backlog;Patricio Alarcón Cozano;Alta;2026-12-03;2026-12-03 11:04;;;https://app.clickup.com/t/1k59w4vgh7j
+1k59w4vg8ca;QA de volumetría y estructura de la vista (PROD);backlog;Patricio Alarcón Cozano;Urgente;2026-12-09;2026-12-03 12:06;;;https://app.clickup.com/t/1k59w4vg8ca
+1k59w4vg8c9;Pedir paso a PROD de la vista;entregada;Ignacio Marín Rojas;Urgente;2026-12-03;2026-12-03 12:23;2026-12-03 12:23;;https://app.clickup.com/t/1k59w4vg8c9
+1k59w4vfv9d;Estimar fecha de disponibilidad de datos de cursos dictados para PA y comunicar a Tomás;entregada;Vicente Quintero;Alta;2026-12-03;2026-12-03 10:49;2026-12-03 10:49;;https://app.clickup.com/t/1k59w4vfv9d
+86bcvdd14;Registrar qué columnas se van a añadir al cubo;entregada;Vicente Quintero;Urgente;2026-11-02;2026-11-02 13:17;2026-11-02 13:17;;https://app.clickup.com/t/86bcvdd14
+86bbxh4wk;Vistas DB cubo_hitos_eg;backlog;sin asignar;Baja;;2026-12-03 11:40;;bloqueada;https://app.clickup.com/t/86bbxh4wk
+86bbxh4tc;Vistas DB cubo_becas_beneficios_eg;backlog;sin asignar;Baja;;2026-12-03 11:40;;bloqueada;https://app.clickup.com/t/86bbxh4tc
+86bbxh4hz;Vistas DB cubo_academico_eg;inconsistencia;sin asignar;Baja;;2026-12-03 11:40;;;https://app.clickup.com/t/86bbxh4hz
+86bbw54k5;Vistas DB cubo_estudiantes;backlog;sin asignar;Baja;;2026-12-03 11:40;;bloqueada;https://app.clickup.com/t/86bbw54k5
+86bbw5422;Vistas DB cubo_lista_programas_agronomia;backlog;sin asignar;Baja;;2026-12-03 11:40;;bloqueada;https://app.clickup.com/t/86bbw5422
+86bbw501d;Vistas DB cubo_persona_saga;backlog;sin asignar;Baja;;2026-12-03 11:40;;bloqueada;https://app.clickup.com/t/86bbw501d
+86bbw4zkq;Vistas DB cubo_decreto_acceso_academico_pa;inconsistencia;Karina Oportus Ortega;Alta;;2026-12-03 11:45;;;https://app.clickup.com/t/86bbw4zkq
+86bbw4z06;Vistas DB cubo_contrato_pa;inconsistencia;Belén Zelada Alzamora;Alta;;2026-12-03 11:46;;;https://app.clickup.com/t/86bbw4z06
+86bb1pqfy;QA PROD;backlog;sin asignar;Sin prioridad;;2026-07-22 01:58;;;https://app.clickup.com/t/86bb1pqfy
+86bb1pqfu;Gate GOBD;backlog;sin asignar;Sin prioridad;;2026-07-22 01:58;;;https://app.clickup.com/t/86bb1pqfu
+86bb1pqfp;Documentación;backlog;sin asignar;Sin prioridad;;2026-07-22 01:58;;;https://app.clickup.com/t/86bb1pqfp
+86bb1pqfh;QA DEV;backlog;sin asignar;Sin prioridad;;2026-07-22 01:58;;;https://app.clickup.com/t/86bb1pqfh
+86bb1pqfe;Build;backlog;sin asignar;Sin prioridad;;2026-07-22 01:58;;;https://app.clickup.com/t/86bb1pqfe
+86bb1pqf9;Especificación Gold;backlog;sin asignar;Sin prioridad;;2026-07-22 01:58;;;https://app.clickup.com/t/86bb1pqf9
+86bb1pqf5;Exploración Silver;backlog;sin asignar;Sin prioridad;;2026-07-22 01:58;;;https://app.clickup.com/t/86bb1pqf5
+86bb1pqf1;Intake;backlog;sin asignar;Sin prioridad;;2026-07-22 01:58;;;https://app.clickup.com/t/86bb1pqf1
+86baxvf0a;Corregir en DEV 1;entregada;Karina Oportus Ortega;Sin prioridad;;2026-07-30 09:53;2026-07-15 12:43;;https://app.clickup.com/t/86baxvf0a
+86baxpqfr;Vistas DB cubo_semestres_suspendidos_saga;backlog;sin asignar;Baja;;2026-12-03 11:40;;bloqueada;https://app.clickup.com/t/86baxpqfr
+86baxpqg5;Validar en PROD;backlog;sin asignar;Sin prioridad;;2026-07-14 15:24;;;https://app.clickup.com/t/86baxpqg5
+86baxpqg3;Solicitar paso a PROD;backlog;sin asignar;Sin prioridad;;2026-07-14 15:24;;;https://app.clickup.com/t/86baxpqg3
+86baxpqg1;Documentar;backlog;sin asignar;Sin prioridad;;2026-07-14 15:24;;;https://app.clickup.com/t/86baxpqg1
+86baxpqfz;Validar en DEV;backlog;sin asignar;Sin prioridad;;2026-07-14 15:24;;;https://app.clickup.com/t/86baxpqfz
+86baxpqfu;Corregir en DEV;backlog;sin asignar;Sin prioridad;;2026-07-14 15:24;;;https://app.clickup.com/t/86baxpqfu
+86bax4c5p;Vistas DB cubo_estudiantes_cddoc;backlog;sin asignar;Baja;;2026-12-03 11:40;;bloqueada;https://app.clickup.com/t/86bax4c5p
+86bax4c6b;Validar en PROD;backlog;sin asignar;Sin prioridad;;2026-07-13 16:22;;;https://app.clickup.com/t/86bax4c6b
+86bax4c67;Solicitar paso a PROD;backlog;sin asignar;Sin prioridad;;2026-07-13 16:22;;;https://app.clickup.com/t/86bax4c67
+86bax4c65;Documentar;backlog;sin asignar;Sin prioridad;;2026-07-13 16:22;;;https://app.clickup.com/t/86bax4c65
+86bax4c62;Validar en DEV;backlog;sin asignar;Sin prioridad;;2026-07-13 16:22;;;https://app.clickup.com/t/86bax4c62
+86bax4c5x;Corregir en DEV;backlog;sin asignar;Sin prioridad;;2026-07-13 16:22;;;https://app.clickup.com/t/86bax4c5x
+86bax3um7;Vistas DB cubo_unidad_facultad_cddoc;backlog;sin asignar;Baja;;2026-12-03 11:40;;bloqueada;https://app.clickup.com/t/86bax3um7
+86bax3umr;Validar en PROD;backlog;sin asignar;Sin prioridad;;2026-07-13 16:01;;;https://app.clickup.com/t/86bax3umr
+86bax3umf;Solicitar paso a PROD;backlog;sin asignar;Sin prioridad;;2026-07-13 16:01;;;https://app.clickup.com/t/86bax3umf
+86bax3ume;Documentar;backlog;sin asignar;Sin prioridad;;2026-07-13 16:01;;;https://app.clickup.com/t/86bax3ume
+86bax3umb;Validar en DEV;backlog;sin asignar;Sin prioridad;;2026-07-13 16:01;;;https://app.clickup.com/t/86bax3umb
+86bax3um8;Corregir en DEV;backlog;sin asignar;Sin prioridad;;2026-07-13 16:01;;;https://app.clickup.com/t/86bax3um8
+86bax3u7q;Vistas DB cubo_unidad_contractual_cddoc;backlog;sin asignar;Baja;;2026-12-03 11:40;;bloqueada;https://app.clickup.com/t/86bax3u7q
+86bax3u91;Validar en PROD;backlog;sin asignar;Sin prioridad;;2026-07-13 16:00;;;https://app.clickup.com/t/86bax3u91
+86bax3u8r;Solicitar paso a PROD;backlog;sin asignar;Sin prioridad;;2026-07-13 16:00;;;https://app.clickup.com/t/86bax3u8r
+86bax3u8f;Documentar;backlog;sin asignar;Sin prioridad;;2026-07-13 16:00;;;https://app.clickup.com/t/86bax3u8f
+86bax3u85;Validar en DEV;backlog;sin asignar;Sin prioridad;;2026-07-13 16:00;;;https://app.clickup.com/t/86bax3u85
+86bax3u7w;Corregir en DEV;backlog;sin asignar;Sin prioridad;;2026-07-13 16:00;;;https://app.clickup.com/t/86bax3u7w
+86bax3hrr;Vistas DB cubo_patentes_prioridad_pa;inconsistencia;Ignacio Marín Rojas;Alta;;2026-12-03 11:45;;;https://app.clickup.com/t/86bax3hrr
+86bax3ht5;Validar en PROD;backlog;sin asignar;Sin prioridad;;2026-07-13 15:51;;;https://app.clickup.com/t/86bax3ht5
+86bax3ht2;Solicitar paso a PROD;backlog;sin asignar;Sin prioridad;;2026-07-13 15:51;;;https://app.clickup.com/t/86bax3ht2
+86bax3ht1;Documentar;backlog;sin asignar;Sin prioridad;;2026-07-13 15:51;;;https://app.clickup.com/t/86bax3ht1
+86bax3hrz;Validar en DEV;backlog;sin asignar;Sin prioridad;;2026-07-13 15:51;;;https://app.clickup.com/t/86bax3hrz
+86bax3hru;Corregir en DEV;entregada;sin asignar;Sin prioridad;;2026-07-30 09:53;2026-07-20 14:04;;https://app.clickup.com/t/86bax3hru
+86bax3g9j;Vistas DB cubo_grado_academico_no_uc_ciencias_2030;inconsistencia;VICTOR MANUEL ARANEDA SEPULVEDA;Baja;;2026-12-03 11:52;;;https://app.clickup.com/t/86bax3g9j
+86bax3gb7;Validar en PROD;backlog;sin asignar;Sin prioridad;;2026-07-13 15:49;;;https://app.clickup.com/t/86bax3gb7
+86bax3gaz;Solicitar paso a PROD;backlog;sin asignar;Sin prioridad;;2026-07-13 15:49;;;https://app.clickup.com/t/86bax3gaz
+86bax3gan;Documentar;backlog;sin asignar;Sin prioridad;;2026-07-13 15:49;;;https://app.clickup.com/t/86bax3gan
+86bax3gac;Validar en DEV;backlog;sin asignar;Sin prioridad;;2026-07-13 15:49;;;https://app.clickup.com/t/86bax3gac
+86bax3g9m;Corregir en DEV;backlog;sin asignar;Sin prioridad;;2026-07-13 15:49;;;https://app.clickup.com/t/86bax3g9m
+86bax35g0;Vistas DB cubo_especialidades_medicas_pa;inconsistencia;VICTOR MANUEL ARANEDA SEPULVEDA;Alta;;2026-12-03 11:45;;;https://app.clickup.com/t/86bax35g0
+86bax35gx;Validar en PROD;backlog;sin asignar;Sin prioridad;;2026-07-13 15:37;;;https://app.clickup.com/t/86bax35gx
+86bax35gr;Solicitar paso a PROD;backlog;sin asignar;Sin prioridad;;2026-07-13 15:37;;;https://app.clickup.com/t/86bax35gr
+86bax35gh;Documentar;backlog;sin asignar;Sin prioridad;;2026-07-13 15:37;;;https://app.clickup.com/t/86bax35gh
+86bax35gb;Validar en DEV;backlog;sin asignar;Sin prioridad;;2026-07-13 15:37;;;https://app.clickup.com/t/86bax35gb
+86bax35g5;Corregir en DEV;backlog;sin asignar;Sin prioridad;;2026-07-13 15:37;;;https://app.clickup.com/t/86bax35g5
+86bax32wu;Vistas DB cubo_centro_anid_pa;inconsistencia;VICTOR MANUEL ARANEDA SEPULVEDA;Alta;;2026-12-03 11:45;;;https://app.clickup.com/t/86bax32wu
+86bax32xk;Validar en PROD;backlog;sin asignar;Sin prioridad;;2026-07-13 15:34;;;https://app.clickup.com/t/86bax32xk
+86bax32xc;Solicitar paso a PROD;backlog;sin asignar;Sin prioridad;;2026-07-13 15:34;;;https://app.clickup.com/t/86bax32xc
+86bax32x7;Documentar;backlog;sin asignar;Sin prioridad;;2026-07-13 15:34;;;https://app.clickup.com/t/86bax32x7
+86bax32x2;Validar en DEV;backlog;sin asignar;Sin prioridad;;2026-07-13 15:34;;;https://app.clickup.com/t/86bax32x2
+86bax32wv;Corregir en DEV;entregada;sin asignar;Sin prioridad;;2026-07-30 09:53;2026-07-21 11:23;;https://app.clickup.com/t/86bax32wv
+86bawzuf3;Vistas DB cubo_publicaciones_pa;backlog;sin asignar;Alta;;2026-12-03 11:47;;bloqueada;https://app.clickup.com/t/86bawzuf3
+86bawzufh;Validar en PROD;backlog;sin asignar;Sin prioridad;;2026-07-13 13:39;;;https://app.clickup.com/t/86bawzufh
+86bawzuff;Solicitar paso a PROD;backlog;sin asignar;Sin prioridad;;2026-07-13 13:39;;;https://app.clickup.com/t/86bawzuff
+86bawzufc;Documentar;backlog;sin asignar;Sin prioridad;;2026-07-13 13:39;;;https://app.clickup.com/t/86bawzufc
+86bawzuf8;Validar en DEV;backlog;sin asignar;Sin prioridad;;2026-07-13 13:39;;;https://app.clickup.com/t/86bawzuf8
+86bawzuf6;Corregir en DEV;entregada;sin asignar;Sin prioridad;;2026-07-30 09:53;2026-07-14 18:32;;https://app.clickup.com/t/86bawzuf6
+86baw0h9m;Validar en PROD;backlog;sin asignar;Sin prioridad;;2026-07-10 18:58;;;https://app.clickup.com/t/86baw0h9m
+86baw0h8n;Pedir paso a PROD;backlog;sin asignar;Sin prioridad;;2026-07-10 18:58;;;https://app.clickup.com/t/86baw0h8n
+86baw0h7q;Documentar solución;paso a prod;sin asignar;Sin prioridad;;2026-10-22 12:12;;;https://app.clickup.com/t/86baw0h7q
+86baw0gy2;Desarrollar en DEV;entregada;Karina Oportus Ortega;Sin prioridad;2026-07-13;2026-07-30 09:53;2026-07-14 13:10;;https://app.clickup.com/t/86baw0gy2
+86baw0gwz;Definir vista;entregada;Vicente Quintero;Sin prioridad;2026-07-10;2026-07-30 09:53;2026-07-10 18:58;;https://app.clickup.com/t/86baw0gwz
+86baw0gcg;Validar en PROD;backlog;sin asignar;Sin prioridad;;2026-10-22 12:12;;;https://app.clickup.com/t/86baw0gcg
+86baw0gcb;Pedir paso a PROD;backlog;sin asignar;Sin prioridad;;2026-10-22 12:12;;;https://app.clickup.com/t/86baw0gcb
+86baw0gbg;Documentar solución;backlog;sin asignar;Sin prioridad;;2026-10-22 12:12;;;https://app.clickup.com/t/86baw0gbg
+86baw0g8w;Validar en DEV;entregada;Patricio Alarcón Cozano;Sin prioridad;2026-07-15;2026-07-30 09:53;2026-07-14 18:22;;https://app.clickup.com/t/86baw0g8w
+86baw0g6d;Desarrollar en DEV;entregada;Karina Oportus Ortega;Sin prioridad;2026-07-14;2026-07-30 09:53;2026-07-14 17:08;;https://app.clickup.com/t/86baw0g6d
+86baw0g5r;Definir vista;entregada;Vicente Quintero;Sin prioridad;2026-07-10;2026-07-30 09:53;2026-07-10 18:57;;https://app.clickup.com/t/86baw0g5r
+86baw08fx;Académicos;paso a prod;sin asignar;Alta;;2026-10-18 19:47;;;https://app.clickup.com/t/86baw08fx
+86bavy4uc;Estudiantes regulares para votaciones;backlog;sin asignar;Baja;;2026-09-04 14:37;;pendiente;https://app.clickup.com/t/86bavy4uc
+86bavwvmx;Vistas DB cubo_proyectos_investigacion_educacion;backlog;sin asignar;Baja;;2026-12-03 11:40;;bloqueada;https://app.clickup.com/t/86bavwvmx
+86bavwvpc;Validar en PROD;backlog;sin asignar;Sin prioridad;;2026-07-10 16:08;;;https://app.clickup.com/t/86bavwvpc
+86bavwvpa;Solicitar paso a PROD;backlog;sin asignar;Sin prioridad;;2026-07-10 16:08;;;https://app.clickup.com/t/86bavwvpa
+86bavwvp3;Documentar;backlog;sin asignar;Sin prioridad;;2026-07-10 16:08;;;https://app.clickup.com/t/86bavwvp3
+86bavwvnp;Validar en DEV;backlog;sin asignar;Sin prioridad;;2026-07-10 16:08;;;https://app.clickup.com/t/86bavwvnp
+86bavwvn1;Corregir en DEV;entregada;sin asignar;Sin prioridad;;2026-07-30 09:53;2026-07-17 16:51;;https://app.clickup.com/t/86bavwvn1
+86bavwugy;Vistas DB cubo_proyectos_internos_pa;backlog;Ignacio Marín Rojas;Alta;;2026-12-03 11:45;;bloqueada;https://app.clickup.com/t/86bavwugy
+86bavwuhk;Validar en PROD;backlog;sin asignar;Sin prioridad;;2026-07-10 16:07;;;https://app.clickup.com/t/86bavwuhk
+86bavwuhg;Solicitar paso a PROD;backlog;sin asignar;Sin prioridad;;2026-07-10 16:07;;;https://app.clickup.com/t/86bavwuhg
+86bavwuhd;Documentar;backlog;sin asignar;Sin prioridad;;2026-07-10 16:07;;;https://app.clickup.com/t/86bavwuhd
+86bavwuh8;Validar en DEV;backlog;sin asignar;Sin prioridad;;2026-07-10 16:07;;;https://app.clickup.com/t/86bavwuh8
+86bavwuh1;Corregir en DEV;entregada;sin asignar;Sin prioridad;;2026-07-30 09:53;2026-07-17 16:42;;https://app.clickup.com/t/86bavwuh1
+86bavwq1u;Vistas DB cubo_proyectos_internos_ciencias_2030;backlog;sin asignar;Baja;;2026-12-03 11:40;;bloqueada;https://app.clickup.com/t/86bavwq1u
+86bavwq21;Validar en PROD;backlog;sin asignar;Sin prioridad;;2026-07-10 16:02;;;https://app.clickup.com/t/86bavwq21
+86bavwq1z;Solicitar paso a PROD;backlog;sin asignar;Sin prioridad;;2026-07-10 16:02;;;https://app.clickup.com/t/86bavwq1z
+86bavwq1x;Documentar;backlog;sin asignar;Sin prioridad;;2026-07-10 16:02;;;https://app.clickup.com/t/86bavwq1x
+86bavwq1w;Validar en DEV;backlog;sin asignar;Sin prioridad;;2026-07-10 16:02;;;https://app.clickup.com/t/86bavwq1w
+86bavwq1v;Corregir en DEV;entregada;sin asignar;Sin prioridad;;2026-07-30 09:53;2026-07-17 12:30;;https://app.clickup.com/t/86bavwq1v
+86bavwp6u;Vistas DB cubo_proyectos_internacionales_pa;backlog;Ignacio Marín Rojas;Alta;;2026-12-03 11:45;;bloqueada;https://app.clickup.com/t/86bavwp6u
+86bavwp79;Validar en PROD;backlog;sin asignar;Sin prioridad;;2026-07-10 16:01;;;https://app.clickup.com/t/86bavwp79
+86bavwp78;Solicitar paso a PROD;backlog;sin asignar;Sin prioridad;;2026-07-10 16:01;;;https://app.clickup.com/t/86bavwp78
+86bavwp73;Documentar;backlog;sin asignar;Sin prioridad;;2026-07-10 16:01;;;https://app.clickup.com/t/86bavwp73
+86bavwp70;Validar en DEV;backlog;sin asignar;Sin prioridad;;2026-07-10 16:01;;;https://app.clickup.com/t/86bavwp70
+86bavwp6x;Corregir en DEV;entregada;sin asignar;Sin prioridad;;2026-07-30 09:53;2026-07-17 11:42;;https://app.clickup.com/t/86bavwp6x
+86bavwhxf;Vistas DB cubo_proyectos_internacionales_ciencias_2030;backlog;sin asignar;Baja;;2026-12-03 11:40;;bloqueada;https://app.clickup.com/t/86bavwhxf
+86bavwhxw;Validar en PROD;backlog;sin asignar;Sin prioridad;;2026-07-10 15:54;;;https://app.clickup.com/t/86bavwhxw
+86bavwhxu;Solicitar paso a PROD;backlog;sin asignar;Sin prioridad;;2026-07-10 15:54;;;https://app.clickup.com/t/86bavwhxu
+86bavwhxt;Documentar;backlog;sin asignar;Sin prioridad;;2026-07-10 15:54;;;https://app.clickup.com/t/86bavwhxt
+86bavwhxm;Validar en DEV;backlog;sin asignar;Sin prioridad;;2026-07-10 15:54;;;https://app.clickup.com/t/86bavwhxm
+86bavwhxh;Corregir en DEV;entregada;sin asignar;Sin prioridad;;2026-07-30 09:53;2026-07-17 10:55;;https://app.clickup.com/t/86bavwhxh
+86bavwfdr;Vistas DB cubo_proyectos_divulgacion_pa;backlog;Belén Zelada Alzamora;Alta;;2026-12-03 11:46;;bloqueada;https://app.clickup.com/t/86bavwfdr
+86bavwfeq;Validar en PROD;backlog;sin asignar;Sin prioridad;;2026-07-10 15:51;;;https://app.clickup.com/t/86bavwfeq
+86bavwfek;Solicitar paso a PROD;backlog;sin asignar;Sin prioridad;;2026-07-10 15:51;;;https://app.clickup.com/t/86bavwfek
+86bavwfef;Documentar;backlog;sin asignar;Sin prioridad;;2026-07-10 15:51;;;https://app.clickup.com/t/86bavwfef
+86bavwfe7;Validar en DEV;backlog;sin asignar;Sin prioridad;;2026-07-10 15:51;;;https://app.clickup.com/t/86bavwfe7
+86bavwfe2;Corregir en DEV;entregada;sin asignar;Sin prioridad;;2026-07-30 09:53;2026-07-15 19:04;;https://app.clickup.com/t/86bavwfe2
+86bavu6f3;Vistas DB cubo_proyectos_divulgacion_ciencias_2030;backlog;sin asignar;Baja;;2026-12-03 11:40;;bloqueada;https://app.clickup.com/t/86bavu6f3
+86bavu6ga;Validar en PROD;backlog;sin asignar;Sin prioridad;;2026-07-10 14:00;;;https://app.clickup.com/t/86bavu6ga
+86bavu6g2;Solicitar paso a PROD;backlog;sin asignar;Sin prioridad;;2026-07-10 14:00;;;https://app.clickup.com/t/86bavu6g2
+86bavu6fw;Documentar;backlog;sin asignar;Sin prioridad;;2026-07-10 14:00;;;https://app.clickup.com/t/86bavu6fw
+86bavu6fj;Validar en DEV;backlog;sin asignar;Sin prioridad;;2026-07-10 14:00;;;https://app.clickup.com/t/86bavu6fj
+86bavu6f9;Corregir en DEV;entregada;sin asignar;Sin prioridad;;2026-07-30 09:53;2026-07-15 18:58;;https://app.clickup.com/t/86bavu6f9
+86bavu594;Vistas DB cubo_proyecto_creacion_artistica_pa;backlog;Karina Oportus Ortega;Alta;;2026-12-03 11:46;;bloqueada;https://app.clickup.com/t/86bavu594
+86bavu59g;Validar en PROD;backlog;sin asignar;Sin prioridad;;2026-07-10 13:58;;;https://app.clickup.com/t/86bavu59g
+86bavu59f;Solicitar paso a PROD;backlog;sin asignar;Sin prioridad;;2026-07-10 13:58;;;https://app.clickup.com/t/86bavu59f
+86bavu59d;Documentar;backlog;sin asignar;Sin prioridad;;2026-07-10 13:58;;;https://app.clickup.com/t/86bavu59d
+86bavu59b;Validar en DEV;backlog;sin asignar;Sin prioridad;;2026-07-10 13:58;;;https://app.clickup.com/t/86bavu59b
+86bavu596;Corregir en DEV;backlog;sin asignar;Sin prioridad;;2026-07-10 13:58;;;https://app.clickup.com/t/86bavu596
+86bavr2at;Vistas DB cubo_spinoffs_ciencias_2030;qa dev listo;sin asignar;Baja;;2026-12-03 11:48;;;https://app.clickup.com/t/86bavr2at
+86bavr2b4;Validar en PROD;backlog;sin asignar;Sin prioridad;;2026-07-10 12:26;;;https://app.clickup.com/t/86bavr2b4
+86bavr2b3;Solicitar paso a PROD;backlog;sin asignar;Sin prioridad;;2026-07-10 12:26;;;https://app.clickup.com/t/86bavr2b3
+86bavr2b2;Documentar;backlog;sin asignar;Sin prioridad;;2026-07-10 12:26;;;https://app.clickup.com/t/86bavr2b2
+86bavr2b0;Validar en DEV;backlog;sin asignar;Sin prioridad;;2026-07-10 12:26;;;https://app.clickup.com/t/86bavr2b0
+86bavr2au;Corregir en DEV;entregada;sin asignar;Sin prioridad;;2026-07-30 09:53;2026-07-13 10:19;;https://app.clickup.com/t/86bavr2au
+86bavquk2;Vistas DB cubo_secretos_comerciales_ciencias_2030;qa dev;sin asignar;Baja;;2026-12-03 11:49;;;https://app.clickup.com/t/86bavquk2
+86bavqukj;Validar en PROD;backlog;sin asignar;Sin prioridad;;2026-07-10 12:17;;;https://app.clickup.com/t/86bavqukj
+86bavqukd;Solicitar paso a PROD;backlog;sin asignar;Sin prioridad;;2026-07-10 12:17;;;https://app.clickup.com/t/86bavqukd
+86bavqukc;Documentar;backlog;sin asignar;Sin prioridad;;2026-07-10 12:17;;;https://app.clickup.com/t/86bavqukc
+86bavquka;Validar en DEV;backlog;sin asignar;Sin prioridad;;2026-07-10 12:17;;;https://app.clickup.com/t/86bavquka
+86bavquk5;Corregir en DEV;entregada;sin asignar;Sin prioridad;;2026-07-30 09:53;2026-07-10 17:26;;https://app.clickup.com/t/86bavquk5
+86bavq4jw;Validar en PROD;backlog;sin asignar;Sin prioridad;;2026-07-10 11:44;;;https://app.clickup.com/t/86bavq4jw
+86bavq4d3;Solicitar paso a PROD;backlog;sin asignar;Sin prioridad;;2026-07-10 11:44;;;https://app.clickup.com/t/86bavq4d3
+86bavq49t;Validar en DEV;backlog;sin asignar;Sin prioridad;;2026-07-10 11:43;;;https://app.clickup.com/t/86bavq49t
+86bavpca7;Correccion en DEV;backlog;sin asignar;Sin prioridad;;2026-07-10 11:08;;;https://app.clickup.com/t/86bavpca7
+86bavbth9;Validar en DEV;entregada;Patricio Alarcón Cozano;Sin prioridad;2026-07-14;2026-07-30 09:53;2026-07-15 13:56;;https://app.clickup.com/t/86bavbth9
+86bavbqxd;Validar en DEV;backlog;sin asignar;Sin prioridad;;2026-07-14 10:21;;;https://app.clickup.com/t/86bavbqxd
+86bavbpwa;Validar en DEV;backlog;sin asignar;Sin prioridad;;2026-07-14 10:22;;;https://app.clickup.com/t/86bavbpwa
+86bauqwdh;Pedir paso a PROD;backlog;sin asignar;Sin prioridad;;2026-07-08 18:17;;;https://app.clickup.com/t/86bauqwdh
+86bauqw2b;Documentar Solución;backlog;sin asignar;Sin prioridad;;2026-07-08 18:17;;;https://app.clickup.com/t/86bauqw2b
+86bauqvxf;Corregir en DEV;backlog;sin asignar;Sin prioridad;;2026-07-08 18:17;;;https://app.clickup.com/t/86bauqvxf
+86bauqvpw;Validar en DEV;entregada;sin asignar;Sin prioridad;;2026-07-30 09:53;2026-07-14 12:18;;https://app.clickup.com/t/86bauqvpw
+86baudju7;Validar en PROD;backlog;sin asignar;Sin prioridad;;2026-07-08 12:45;;;https://app.clickup.com/t/86baudju7
+86baudju2;Solicitar paso a PROD;backlog;sin asignar;Sin prioridad;;2026-07-08 12:45;;;https://app.clickup.com/t/86baudju2
+86baudju1;Documentar;backlog;sin asignar;Sin prioridad;;2026-07-08 12:45;;;https://app.clickup.com/t/86baudju1
+86baudjtb;Validar en DEV;backlog;sin asignar;Sin prioridad;;2026-07-08 12:45;;;https://app.clickup.com/t/86baudjtb
+86baudjtc;Corregir en DEV;backlog;sin asignar;Sin prioridad;;2026-09-08 13:03;;;https://app.clickup.com/t/86baudjtc
+86baudjrf;Vistas DB cubo_derechos_obtentor_ciencias_2030;qa dev;sin asignar;Baja;;2026-12-03 11:50;;;https://app.clickup.com/t/86baudjrf
+86baudfxp;Vistas DB cubo_decreto_pa;inconsistencia;Karina Oportus Ortega;Alta;;2026-12-03 11:45;;;https://app.clickup.com/t/86baudfxp
+86baudfyf;Validar en PROD;backlog;sin asignar;Sin prioridad;;2026-07-08 12:41;;;https://app.clickup.com/t/86baudfyf
+86baudfy8;Solicitar paso a PROD;backlog;sin asignar;Sin prioridad;;2026-07-08 12:41;;;https://app.clickup.com/t/86baudfy8
+86baudfy5;Documentar;backlog;sin asignar;Sin prioridad;;2026-07-08 12:41;;;https://app.clickup.com/t/86baudfy5
+86baudfy1;Validar en DEV;backlog;sin asignar;Sin prioridad;;2026-07-08 12:41;;;https://app.clickup.com/t/86baudfy1
+86baudfxt;Corregir en DEV;entregada;sin asignar;Sin prioridad;;2026-07-30 09:53;2026-07-10 15:41;;https://app.clickup.com/t/86baudfxt
+86bauddn3;Validar en PROD;backlog;sin asignar;Sin prioridad;;2026-07-08 12:38;;;https://app.clickup.com/t/86bauddn3
+86bauddn1;Documentar;backlog;sin asignar;Sin prioridad;;2026-07-08 12:38;;;https://app.clickup.com/t/86bauddn1
+86bauddn0;Solicitar paso a PROD;backlog;sin asignar;Sin prioridad;;2026-07-08 12:38;;;https://app.clickup.com/t/86bauddn0
+86bauddmy;Validar en DEV;backlog;sin asignar;Sin prioridad;;2026-07-08 12:38;;;https://app.clickup.com/t/86bauddmy
+86bauddmx;Corregir en DEV;backlog;sin asignar;Sin prioridad;;2026-09-08 12:42;;;https://app.clickup.com/t/86bauddmx
+86bauddmw;Vistas DB cubo_derechos_autor_ciencias_2030;qa dev listo;sin asignar;Baja;;2026-12-03 11:48;;;https://app.clickup.com/t/86bauddmw
+86bauddj3;Validar en PROD;backlog;sin asignar;Sin prioridad;;2026-07-08 12:38;;;https://app.clickup.com/t/86bauddj3
+86bauddj2;Solicitar paso a PROD;backlog;sin asignar;Sin prioridad;;2026-07-08 12:38;;;https://app.clickup.com/t/86bauddj2
+86bauddj1;Documentar;backlog;sin asignar;Sin prioridad;;2026-07-08 12:38;;;https://app.clickup.com/t/86bauddj1
+86bauddhw;Validar en DEV;backlog;sin asignar;Sin prioridad;;2026-07-08 12:38;;;https://app.clickup.com/t/86bauddhw
+86bauddhv;Corregir en DEV;entregada;Karina Oportus Ortega;Sin prioridad;;2026-07-30 09:53;2026-07-13 10:10;;https://app.clickup.com/t/86bauddhv
+86bauddhr;Vistas DB cubo_decreto_saga;inconsistencia;Karina Oportus Ortega;Baja;;2026-12-03 11:52;;;https://app.clickup.com/t/86bauddhr
+86baudd9h;Validar en PROD;backlog;sin asignar;Sin prioridad;;2026-07-08 12:38;;;https://app.clickup.com/t/86baudd9h
+86baudd9d;Solicitar paso a PROD;backlog;sin asignar;Sin prioridad;;2026-07-08 12:38;;;https://app.clickup.com/t/86baudd9d
+86baudd9b;Documentar;backlog;sin asignar;Sin prioridad;;2026-07-08 12:38;;;https://app.clickup.com/t/86baudd9b
+86baudd96;Validar en DEV;backlog;sin asignar;Sin prioridad;;2026-07-08 12:38;;;https://app.clickup.com/t/86baudd96
+86baudd95;Corregir en DEV;entregada;sin asignar;Sin prioridad;;2026-07-30 09:53;2026-07-20 10:36;;https://app.clickup.com/t/86baudd95
+86baudd8p;Vistas DB cubo_proyectos_nacionales_pa;backlog;Ignacio Marín Rojas;Alta;;2026-12-03 11:44;;bloqueada;https://app.clickup.com/t/86baudd8p
+86baudbwr;Validar en PROD;backlog;sin asignar;Sin prioridad;;2026-07-08 12:36;;;https://app.clickup.com/t/86baudbwr
+86baudbwq;Solicitar paso a PROD;backlog;sin asignar;Sin prioridad;;2026-07-08 12:36;;;https://app.clickup.com/t/86baudbwq
+86baudbwn;Documentar;backlog;sin asignar;Sin prioridad;;2026-07-08 12:36;;;https://app.clickup.com/t/86baudbwn
+86baudbwg;Validar en DEV;backlog;sin asignar;Sin prioridad;;2026-07-08 12:36;;;https://app.clickup.com/t/86baudbwg
+86baudbwf;Corregir en DEV;entregada;sin asignar;Sin prioridad;;2026-07-30 09:53;2026-07-17 19:04;;https://app.clickup.com/t/86baudbwf
+86baudbw0;Vistas DB cubo_proyectos_nacionales_ciencias_2030;backlog;sin asignar;Baja;;2026-12-03 11:40;;bloqueada;https://app.clickup.com/t/86baudbw0
+86baudaep;Validar en PROD;backlog;sin asignar;Sin prioridad;;2026-07-08 12:33;;;https://app.clickup.com/t/86baudaep
+86baudaek;Solicitar paso a PROD;backlog;sin asignar;Sin prioridad;;2026-07-08 12:33;;;https://app.clickup.com/t/86baudaek
+86baudaej;Documentar;backlog;sin asignar;Sin prioridad;;2026-07-08 12:33;;;https://app.clickup.com/t/86baudaej
+86baudaeb;Validar en DEV;backlog;sin asignar;Sin prioridad;;2026-07-08 12:33;;;https://app.clickup.com/t/86baudaeb
+86baudaea;Corregir en DEV;entregada;Karina Oportus Ortega;Sin prioridad;;2026-07-30 09:53;2026-07-10 12:48;;https://app.clickup.com/t/86baudaea
+86baudadz;Vistas DB cubo_contrato_ciencias_2030;inconsistencia;Belén Zelada Alzamora;Baja;;2026-12-03 11:51;;;https://app.clickup.com/t/86baudadz
+86baubzqw;Validar en PROD;backlog;sin asignar;Sin prioridad;;2026-07-08 11:48;;;https://app.clickup.com/t/86baubzqw
+86baubzqt;Solicitar paso a PROD;backlog;sin asignar;Sin prioridad;;2026-07-08 11:48;;;https://app.clickup.com/t/86baubzqt
+86baubzqr;Documentar;backlog;sin asignar;Sin prioridad;;2026-07-08 11:48;;;https://app.clickup.com/t/86baubzqr
+86baubzqk;Corregir en DEV;entregada;sin asignar;Sin prioridad;;2026-07-30 09:53;2026-07-10 12:26;;https://app.clickup.com/t/86baubzqk
+86baubzqj;Validar en DEV;backlog;sin asignar;Sin prioridad;;2026-07-08 11:48;;;https://app.clickup.com/t/86baubzqj
+86baubzq8;Vistas DB cubo_academico_cddoc;inconsistencia;Ignacio Marín Rojas;Baja;;2026-12-03 11:50;;;https://app.clickup.com/t/86baubzq8
+86baubzcm;Validar en PROD;backlog;sin asignar;Sin prioridad;;2026-07-08 11:48;;;https://app.clickup.com/t/86baubzcm
+86baubzck;Solicitar paso a PROD;backlog;sin asignar;Sin prioridad;;2026-07-08 11:48;;;https://app.clickup.com/t/86baubzck
+86baubzch;Documentar;backlog;sin asignar;Sin prioridad;;2026-07-08 11:48;;;https://app.clickup.com/t/86baubzch
+86baubzc9;Corregir en DEV;backlog;sin asignar;Sin prioridad;;2026-07-08 11:48;;;https://app.clickup.com/t/86baubzc9
+86baubzc8;Validar en DEV;backlog;sin asignar;Sin prioridad;;2026-07-08 11:48;;;https://app.clickup.com/t/86baubzc8
+86baubzc4;Vistas DB cubo_funcionario_cddoc;inconsistencia;Ignacio Marín Rojas;Baja;;2026-12-03 11:50;;;https://app.clickup.com/t/86baubzc4
+86baubmrb;Validar en PROD;backlog;sin asignar;Sin prioridad;;2026-07-08 11:31;;;https://app.clickup.com/t/86baubmrb
+86baubmr7;Solicitar paso a PROD;backlog;sin asignar;Sin prioridad;;2026-07-08 11:31;;;https://app.clickup.com/t/86baubmr7
+86baubmr6;Documentar;backlog;sin asignar;Sin prioridad;;2026-07-08 11:31;;;https://app.clickup.com/t/86baubmr6
+86baubmr5;Validar en DEV;backlog;sin asignar;Sin prioridad;;2026-07-10 11:38;;;https://app.clickup.com/t/86baubmr5
+86baubmr4;Corregir en DEV;entregada;Karina Oportus Ortega;Sin prioridad;;2026-07-30 09:53;2026-07-10 11:37;;https://app.clickup.com/t/86baubmr4
+86baubmr0;Vistas DB cubo_decreto_ciencias_2030;inconsistencia;Karina Oportus Ortega;Baja;;2026-12-03 11:51;;;https://app.clickup.com/t/86baubmr0
+86baub98w;Vistas DB cubo_cursos_dictados_pa;paso a prod;sin asignar;Alta;;2026-12-03 12:23;;;https://app.clickup.com/t/86baub98w
+86bauanc0;Validar en PROD;backlog;sin asignar;Sin prioridad;;2026-07-08 10:45;;;https://app.clickup.com/t/86bauanc0
+86bauanbv;Solicitar paso a PROD;backlog;sin asignar;Sin prioridad;;2026-07-08 10:45;;;https://app.clickup.com/t/86bauanbv
+86bauanbu;Documentar;backlog;sin asignar;Sin prioridad;;2026-07-08 10:45;;;https://app.clickup.com/t/86bauanbu
+86bauanbq;Validar en DEV;backlog;sin asignar;Sin prioridad;;2026-07-14 10:28;;;https://app.clickup.com/t/86bauanbq
+86bauanbp;Corregir en DEV;entregada;Karina Oportus Ortega;Sin prioridad;;2026-07-30 09:53;2026-07-10 11:14;;https://app.clickup.com/t/86bauanbp
+86bauanbb;Vistas DB cubo_acuerdos_transferencia_ciencias_2030;qa dev listo;sin asignar;Baja;;2026-12-03 11:49;;;https://app.clickup.com/t/86bauanbb
+86bauadwg;Validar en PROD;backlog;sin asignar;Sin prioridad;;2026-07-08 10:35;;;https://app.clickup.com/t/86bauadwg
+86bauadw7;Solicitar paso a PROD;backlog;sin asignar;Sin prioridad;;2026-07-08 10:35;;;https://app.clickup.com/t/86bauadw7
+86bauadw5;Documentar;backlog;sin asignar;Sin prioridad;;2026-07-08 10:35;;;https://app.clickup.com/t/86bauadw5
+86bauadvu;Validar en DEV;backlog;sin asignar;Sin prioridad;;2026-07-08 10:35;;;https://app.clickup.com/t/86bauadvu
+86bauadvt;Corregir en DEV;backlog;sin asignar;Sin prioridad;;2026-09-02 13:04;;;https://app.clickup.com/t/86bauadvt
+86bauadv5;Vistas DB cubo_pa_estacion_regional_pa;backlog;Ignacio Marín Rojas;Alta;;2026-12-03 11:46;;bloqueada;https://app.clickup.com/t/86bauadv5
+86baua46r;Validar en DEV 2;backlog;sin asignar;Sin prioridad;;2026-07-08 10:22;;;https://app.clickup.com/t/86baua46r
+86baua2pk;Validar en PROD;backlog;sin asignar;Sin prioridad;;2026-07-08 10:20;;;https://app.clickup.com/t/86baua2pk
+86baua2pg;Solicitar paso a PROD;backlog;sin asignar;Sin prioridad;;2026-07-08 10:20;;;https://app.clickup.com/t/86baua2pg
+86baua2pf;Documentar;backlog;sin asignar;Sin prioridad;;2026-07-08 10:20;;;https://app.clickup.com/t/86baua2pf
+86baua2pd;Validar en DEV 1;entregada;sin asignar;Sin prioridad;;2026-07-30 09:53;2026-07-08 17:56;;https://app.clickup.com/t/86baua2pd
+86baua2pc;Corregir en DEV 1;entregada;sin asignar;Sin prioridad;;2026-07-30 09:53;2026-07-08 17:56;;https://app.clickup.com/t/86baua2pc
+86baua2p2;Vistas DB cubo_secretos_comerciales_pa;paso a prod;sin asignar;Alta;;2026-12-03 13:28;;;https://app.clickup.com/t/86baua2p2
+86bau1727;Validar en PROD;backlog;sin asignar;Sin prioridad;;2026-07-07 18:33;;;https://app.clickup.com/t/86bau1727
+86bau16ut;Solicitar paso a PROD;backlog;sin asignar;Sin prioridad;;2026-07-07 18:33;;;https://app.clickup.com/t/86bau16ut
+86bau16pz;Documentar;backlog;sin asignar;Sin prioridad;;2026-07-07 18:33;;;https://app.clickup.com/t/86bau16pz
+86bau16m4;Validar en DEV 2;entregada;sin asignar;Sin prioridad;;2026-07-30 09:53;2026-07-14 12:00;;https://app.clickup.com/t/86bau16m4
+86bau16bt;Corregir en DEV 2;entregada;sin asignar;Sin prioridad;;2026-07-30 09:53;2026-07-08 17:44;;https://app.clickup.com/t/86bau16bt
+86bau164b;Validar en DEV 1;entregada;sin asignar;Sin prioridad;;2026-07-30 09:53;2026-07-07 18:33;;https://app.clickup.com/t/86bau164b
+86bau1131;Validar en PROD;backlog;sin asignar;Sin prioridad;;2026-07-07 18:28;;;https://app.clickup.com/t/86bau1131
+86bau10zk;Solicitar paso a PROD;backlog;sin asignar;Sin prioridad;;2026-07-07 18:28;;;https://app.clickup.com/t/86bau10zk
+86bau10xm;Documentar;backlog;sin asignar;Sin prioridad;;2026-07-07 18:28;;;https://app.clickup.com/t/86bau10xm
+86bau10jg;Validar en DEV 2;entregada;sin asignar;Sin prioridad;;2026-07-30 09:53;2026-07-14 12:13;;https://app.clickup.com/t/86bau10jg
+86bau109m;Corregir en DEV 2;entregada;sin asignar;Sin prioridad;;2026-07-30 09:53;2026-07-08 16:46;;https://app.clickup.com/t/86bau109m
+86bau1041;Validar en DEV 1;entregada;sin asignar;Sin prioridad;;2026-07-30 09:53;2026-07-07 18:27;;https://app.clickup.com/t/86bau1041
+86bau0wxd;Validar en PROD;backlog;sin asignar;Sin prioridad;;2026-07-07 18:21;;;https://app.clickup.com/t/86bau0wxd
+86bau0wuk;Solicitar paso a PROD;backlog;sin asignar;Sin prioridad;;2026-07-07 18:21;;;https://app.clickup.com/t/86bau0wuk
+86bau0wq1;Documentar;backlog;sin asignar;Sin prioridad;;2026-07-07 18:21;;;https://app.clickup.com/t/86bau0wq1
+86bau0wgh;Validar en DEV 2;backlog;sin asignar;Sin prioridad;;2026-07-07 18:21;;;https://app.clickup.com/t/86bau0wgh
+86bau0wcp;Corregir en DEV 2;backlog;sin asignar;Sin prioridad;;2026-07-07 18:21;;;https://app.clickup.com/t/86bau0wcp
+86bau0vjd;Validación en DEV 1;entregada;sin asignar;Sin prioridad;;2026-07-30 09:53;2026-07-07 18:19;;https://app.clickup.com/t/86bau0vjd
+86batymcg;Validar en PROD;backlog;sin asignar;Sin prioridad;;2026-07-07 16:43;;;https://app.clickup.com/t/86batymcg
+86batymcf;Solicitar paso a PROD;backlog;sin asignar;Sin prioridad;;2026-07-07 16:43;;;https://app.clickup.com/t/86batymcf
+86batymcd;Documentar;backlog;sin asignar;Sin prioridad;;2026-07-07 16:43;;;https://app.clickup.com/t/86batymcd
+86batymca;Validar en DEV;backlog;sin asignar;Sin prioridad;;2026-07-07 16:43;;;https://app.clickup.com/t/86batymca
+86batymc9;Corregir en DEV;backlog;sin asignar;Sin prioridad;;2026-09-07 11:42;;;https://app.clickup.com/t/86batymc9
+86batymc4;Vistas DB cubo_estudiantes_agronomia;backlog;sin asignar;Baja;;2026-12-03 11:40;;bloqueada;https://app.clickup.com/t/86batymc4
+86batymam;Validar en PROD;backlog;sin asignar;Sin prioridad;;2026-07-07 16:43;;;https://app.clickup.com/t/86batymam
+86batymah;Solicitar paso a PROD;backlog;sin asignar;Sin prioridad;;2026-07-07 16:43;;;https://app.clickup.com/t/86batymah
+86batymaf;Documentar;backlog;sin asignar;Sin prioridad;;2026-07-07 16:43;;;https://app.clickup.com/t/86batymaf
+86batymaa;Validar en DEV;backlog;sin asignar;Sin prioridad;;2026-07-07 16:43;;;https://app.clickup.com/t/86batymaa
+86batyma8;Corregir en DEV;backlog;sin asignar;Sin prioridad;;2026-07-07 16:43;;;https://app.clickup.com/t/86batyma8
+86batyma4;Vistas DB grados_ciencia_2030;inconsistencia;VICTOR MANUEL ARANEDA SEPULVEDA;Baja;;2026-12-03 11:52;;;https://app.clickup.com/t/86batyma4
+86batykny;Validar en PROD;backlog;sin asignar;Sin prioridad;;2026-07-07 16:42;;;https://app.clickup.com/t/86batykny
+86batyknw;Solicitar paso a PROD;backlog;sin asignar;Sin prioridad;;2026-07-07 16:42;;;https://app.clickup.com/t/86batyknw
+86batyknu;Documentar;backlog;sin asignar;Sin prioridad;;2026-07-07 16:42;;;https://app.clickup.com/t/86batyknu
+86batyknn;Validar en DEV;backlog;sin asignar;Sin prioridad;;2026-07-07 16:42;;;https://app.clickup.com/t/86batyknn
+86batyknm;Corregir en DEV;entregada;sin asignar;Sin prioridad;;2026-07-30 09:53;2026-07-14 17:54;;https://app.clickup.com/t/86batyknm
+86batyknb;Vistas DB cubo_publicaciones_educacion;backlog;sin asignar;Baja;;2026-12-03 11:40;;bloqueada;https://app.clickup.com/t/86batyknb
+86batykj5;Validar en PROD;backlog;sin asignar;Sin prioridad;;2026-07-07 16:42;;;https://app.clickup.com/t/86batykj5
+86batykhz;Solicitar paso a PROD;backlog;sin asignar;Sin prioridad;;2026-07-07 16:42;;;https://app.clickup.com/t/86batykhz
+86batykhy;Documentar;backlog;sin asignar;Sin prioridad;;2026-07-07 16:42;;;https://app.clickup.com/t/86batykhy
+86batykhq;Corregir en DEV;entregada;sin asignar;Sin prioridad;;2026-07-30 09:53;2026-07-20 13:51;;https://app.clickup.com/t/86batykhq
+86batykhp;Validar en DEV;backlog;sin asignar;Sin prioridad;;2026-07-07 16:42;;;https://app.clickup.com/t/86batykhp
+86batykhc;Vistas DB cubo_publicaciones_ciencias_2030;backlog;sin asignar;Baja;;2026-12-03 11:40;;bloqueada;https://app.clickup.com/t/86batykhc
+86batyjjd;Validar en PROD;backlog;sin asignar;Sin prioridad;;2026-07-07 16:40;;;https://app.clickup.com/t/86batyjjd
+86batyjj9;Solicitar paso a PROD;backlog;sin asignar;Sin prioridad;;2026-07-07 16:40;;;https://app.clickup.com/t/86batyjj9
+86batyjj8;Documentar;backlog;sin asignar;Sin prioridad;;2026-07-07 16:40;;;https://app.clickup.com/t/86batyjj8
+86batyjj4;Validar en DEV;entregada;sin asignar;Sin prioridad;;2026-07-30 09:53;2026-07-15 10:31;;https://app.clickup.com/t/86batyjj4
+86batyjj3;Corregir en DEV;entregada;sin asignar;Sin prioridad;;2026-07-30 09:53;2026-07-14 11:24;;https://app.clickup.com/t/86batyjj3
+86batyjhg;Vistas DB cubo_persona_pa;backlog;Belén Zelada Alzamora;Alta;;2026-12-03 11:46;;bloqueada;https://app.clickup.com/t/86batyjhg
+86batyjeu;Validar en PROD;backlog;sin asignar;Sin prioridad;;2026-07-07 16:40;;;https://app.clickup.com/t/86batyjeu
+86batyjer;Solicitar paso a PROD;backlog;sin asignar;Sin prioridad;;2026-07-07 16:40;;;https://app.clickup.com/t/86batyjer
+86batyjen;Documentar;backlog;sin asignar;Sin prioridad;;2026-07-07 16:40;;;https://app.clickup.com/t/86batyjen
+86batyjee;Validar en DEV;backlog;sin asignar;Sin prioridad;;2026-07-07 16:40;;;https://app.clickup.com/t/86batyjee
+86batyjed;Corregir en DEV;entregada;sin asignar;Sin prioridad;;2026-07-30 09:53;2026-07-14 10:48;;https://app.clickup.com/t/86batyjed
+86batyje5;Vistas DB cubo_persona_ciencias_2030;inconsistencia;VICTOR MANUEL ARANEDA SEPULVEDA;Baja;;2026-12-03 11:40;;;https://app.clickup.com/t/86batyje5
+86batyj3e;Validar en PROD;backlog;sin asignar;Sin prioridad;;2026-07-07 16:39;;;https://app.clickup.com/t/86batyj3e
+86batyj3a;Solicitar paso a PROD;backlog;sin asignar;Sin prioridad;;2026-07-07 16:39;;;https://app.clickup.com/t/86batyj3a
+86batyj38;Documentar;backlog;sin asignar;Sin prioridad;;2026-07-07 16:39;;;https://app.clickup.com/t/86batyj38
+86batyj35;Corregir en DEV;backlog;sin asignar;Sin prioridad;;2026-07-07 16:39;;;https://app.clickup.com/t/86batyj35
+86batyj34;Validar en DEV;backlog;sin asignar;Sin prioridad;;2026-07-07 16:39;;;https://app.clickup.com/t/86batyj34
+86batyj2x;Vistas DB cubo_patentes_prioridad_ciencias_2030;qa dev listo;sin asignar;Baja;;2026-12-03 11:47;;;https://app.clickup.com/t/86batyj2x
+86batyhyj;Validar en PROD;backlog;sin asignar;Sin prioridad;;2026-07-07 16:39;;;https://app.clickup.com/t/86batyhyj
+86batyhyf;Solicitar paso a PROD;backlog;sin asignar;Sin prioridad;;2026-07-07 16:39;;;https://app.clickup.com/t/86batyhyf
+86batyhyd;Documentar;backlog;sin asignar;Sin prioridad;;2026-07-07 16:39;;;https://app.clickup.com/t/86batyhyd
+86batyhy5;Validar en DEV;backlog;sin asignar;Sin prioridad;;2026-07-07 16:39;;;https://app.clickup.com/t/86batyhy5
+86batyhy4;Corregir en DEV;backlog;sin asignar;Sin prioridad;;2026-07-07 16:39;;;https://app.clickup.com/t/86batyhy4
+86batyhxr;Vistas DB cubo_patentes_no_prioridad_pa;inconsistencia;Ignacio Marín Rojas;Alta;;2026-12-03 11:45;;;https://app.clickup.com/t/86batyhxr
+86batyhd4;Validar en PROD;backlog;sin asignar;Sin prioridad;;2026-07-07 16:39;;;https://app.clickup.com/t/86batyhd4
+86batyhcx;Solicitar paso a PROD;backlog;sin asignar;Sin prioridad;;2026-07-07 16:39;;;https://app.clickup.com/t/86batyhcx
+86batyhcu;Documentar;backlog;sin asignar;Sin prioridad;;2026-07-07 16:39;;;https://app.clickup.com/t/86batyhcu
+86batyhcj;Validar en DEV;backlog;sin asignar;Sin prioridad;;2026-07-07 16:39;;;https://app.clickup.com/t/86batyhcj
+86batyhch;Corregir en DEV;entregada;sin asignar;Sin prioridad;;2026-07-30 09:53;2026-07-15 12:57;;https://app.clickup.com/t/86batyhch
+86batyhc5;Vistas DB cubo_patentes_no_prioridad_ciencias_2030;qa dev listo;sin asignar;Baja;;2026-12-03 11:47;;;https://app.clickup.com/t/86batyhc5
+86batyh89;Validar en PROD;backlog;sin asignar;Sin prioridad;;2026-07-07 16:39;;;https://app.clickup.com/t/86batyh89
+86batyh83;Solicitar paso a PROD;backlog;sin asignar;Sin prioridad;;2026-07-07 16:39;;;https://app.clickup.com/t/86batyh83
+86batyh82;Documentar;backlog;sin asignar;Sin prioridad;;2026-07-07 16:39;;;https://app.clickup.com/t/86batyh82
+86batyh7x;Validar en DEV;backlog;sin asignar;Sin prioridad;;2026-07-07 16:39;;;https://app.clickup.com/t/86batyh7x
+86batyh7v;Corregir en DEV;backlog;sin asignar;Sin prioridad;;2026-07-07 16:39;;;https://app.clickup.com/t/86batyh7v
+86batyh7m;Vistas DB cubo_grado_academico_uc_pa;inconsistencia;VICTOR MANUEL ARANEDA SEPULVEDA;Alta;;2026-12-03 11:45;;;https://app.clickup.com/t/86batyh7m
+86batygy2;Validar en PROD;backlog;sin asignar;Sin prioridad;;2026-07-07 16:38;;;https://app.clickup.com/t/86batygy2
+86batygxw;Solicitar paso a PROD;backlog;sin asignar;Sin prioridad;;2026-07-07 16:38;;;https://app.clickup.com/t/86batygxw
+86batygxu;Documentar;backlog;sin asignar;Sin prioridad;;2026-07-07 16:38;;;https://app.clickup.com/t/86batygxu
+86batygxj;Corregir en DEV;entregada;sin asignar;Sin prioridad;;2026-07-30 09:53;2026-07-17 17:33;;https://app.clickup.com/t/86batygxj
+86batygxh;Validar en DEV;backlog;sin asignar;Sin prioridad;;2026-07-07 16:38;;;https://app.clickup.com/t/86batygxh
+86batygx5;Vistas DB cubo_grado_academ_ciencias_2030;inconsistencia;VICTOR MANUEL ARANEDA SEPULVEDA;Baja;;2026-12-03 11:52;;;https://app.clickup.com/t/86batygx5
+86batyg5q;Validar en PROD;backlog;sin asignar;Sin prioridad;;2026-07-07 16:38;;;https://app.clickup.com/t/86batyg5q
+86batyg5h;Solicitar paso a PROD;backlog;sin asignar;Sin prioridad;;2026-07-07 16:38;;;https://app.clickup.com/t/86batyg5h
+86batyg5e;Documentar;backlog;sin asignar;Sin prioridad;;2026-07-07 16:38;;;https://app.clickup.com/t/86batyg5e
+86batyg58;Validar en DEV;backlog;sin asignar;Sin prioridad;;2026-07-07 16:38;;;https://app.clickup.com/t/86batyg58
+86batyg57;Corregir en DEV;backlog;sin asignar;Sin prioridad;;2026-07-07 16:38;;;https://app.clickup.com/t/86batyg57
+86batyg4h;Vistas DB cubo_estudiantes_saga;backlog;sin asignar;Baja;;2026-12-03 11:40;;bloqueada;https://app.clickup.com/t/86batyg4h
+86batyfuc;Validar en PROD;backlog;sin asignar;Sin prioridad;;2026-07-07 16:37;;;https://app.clickup.com/t/86batyfuc
+86batyfu3;Solicitar paso a PROD;backlog;sin asignar;Sin prioridad;;2026-07-07 16:37;;;https://app.clickup.com/t/86batyfu3
+86batyfu1;Documentar;backlog;sin asignar;Sin prioridad;;2026-07-07 16:37;;;https://app.clickup.com/t/86batyfu1
+86batyftt;Validar en DEV;backlog;sin asignar;Sin prioridad;;2026-07-07 16:37;;;https://app.clickup.com/t/86batyftt
+86batyftr;Corregir en DEV;backlog;sin asignar;Sin prioridad;;2026-07-07 16:37;;;https://app.clickup.com/t/86batyftr
+86batyfta;Vistas DB cubo_estudiantes_programas_doctorado_ingenieria_saga;backlog;sin asignar;Baja;;2026-12-03 11:40;;bloqueada;https://app.clickup.com/t/86batyfta
+86batyfhe;Validar en PROD;backlog;sin asignar;Sin prioridad;;2026-07-07 16:37;;;https://app.clickup.com/t/86batyfhe
+86batyfhb;Solicitar paso a PROD;backlog;sin asignar;Sin prioridad;;2026-07-07 16:37;;;https://app.clickup.com/t/86batyfhb
+86batyfh9;Documentar;backlog;sin asignar;Sin prioridad;;2026-07-07 16:37;;;https://app.clickup.com/t/86batyfh9
+86batyfh6;Corregir en DEV;entregada;sin asignar;Sin prioridad;;2026-07-30 09:53;2026-07-17 17:01;;https://app.clickup.com/t/86batyfh6
+86batyfh5;Validar en DEV;backlog;sin asignar;Sin prioridad;;2026-07-07 16:37;;;https://app.clickup.com/t/86batyfh5
+86batyfgz;Vistas DB cubo_estacion_regional_ciencias_2030;backlog;sin asignar;Baja;;2026-12-03 11:47;;bloqueada;https://app.clickup.com/t/86batyfgz
+86batyevq;Validar en PROD;backlog;sin asignar;Sin prioridad;;2026-07-07 16:36;;;https://app.clickup.com/t/86batyevq
+86batyevm;Solicitar paso a PROD;backlog;sin asignar;Sin prioridad;;2026-07-07 16:36;;;https://app.clickup.com/t/86batyevm
+86batyevk;Documentar;backlog;sin asignar;Sin prioridad;;2026-07-07 16:36;;;https://app.clickup.com/t/86batyevk
+86batyevh;Validar en DEV;backlog;sin asignar;Sin prioridad;;2026-07-07 16:36;;;https://app.clickup.com/t/86batyevh
+86batyevg;Corregir en DEV;backlog;sin asignar;Sin prioridad;;2026-07-07 16:36;;;https://app.clickup.com/t/86batyevg
+86batyevd;Vistas DB cubo_cursos_saga;backlog;sin asignar;Baja;;2026-12-03 11:40;;bloqueada;https://app.clickup.com/t/86batyevd
+86batyerq;Validar en PROD;backlog;sin asignar;Sin prioridad;;2026-07-07 16:36;;;https://app.clickup.com/t/86batyerq
+86batyerk;Solicitar paso a PROD;backlog;sin asignar;Sin prioridad;;2026-07-07 16:36;;;https://app.clickup.com/t/86batyerk
+86batyerj;Documentar;backlog;sin asignar;Sin prioridad;;2026-07-07 16:36;;;https://app.clickup.com/t/86batyerj
+86batyerf;Corregir en DEV;entregada;sin asignar;Sin prioridad;;2026-07-30 09:53;2026-07-13 10:56;;https://app.clickup.com/t/86batyerf
+86batyere;Validar en DEV;backlog;sin asignar;Sin prioridad;;2026-07-07 16:36;;;https://app.clickup.com/t/86batyere
+86batyer8;Vistas DB cubo_cursos_dictados_historico_uc_ciencias_2030;backlog;sin asignar;Baja;;2026-12-03 11:40;;bloqueada;https://app.clickup.com/t/86batyer8
+86batyenq;Validar en PROD;backlog;sin asignar;Sin prioridad;;2026-07-07 16:36;;;https://app.clickup.com/t/86batyenq
+86batyenh;Solicitar paso a PROD;backlog;sin asignar;Sin prioridad;;2026-07-07 16:36;;;https://app.clickup.com/t/86batyenh
+86batyeng;Documentar;backlog;sin asignar;Sin prioridad;;2026-07-07 16:36;;;https://app.clickup.com/t/86batyeng
+86batyen7;Validar en DEV;backlog;sin asignar;Sin prioridad;;2026-07-07 16:36;;;https://app.clickup.com/t/86batyen7
+86batyen6;Corregir en DEV;entregada;sin asignar;Sin prioridad;;2026-07-30 09:53;2026-07-13 10:41;;https://app.clickup.com/t/86batyen6
+86batyen0;Vistas DB cubo_cursos_cddoc;backlog;sin asignar;Baja;;2026-12-03 11:40;;bloqueada;https://app.clickup.com/t/86batyen0
+86batyegh;Validar en PROD;backlog;sin asignar;Sin prioridad;;2026-07-07 16:36;;;https://app.clickup.com/t/86batyegh
+86batyegb;Solicitar paso a PROD;backlog;sin asignar;Sin prioridad;;2026-07-07 16:36;;;https://app.clickup.com/t/86batyegb
+86batyeg9;Documentar;backlog;sin asignar;Sin prioridad;;2026-07-07 16:36;;;https://app.clickup.com/t/86batyeg9
+86batyeg5;Validar en DEV;backlog;sin asignar;Sin prioridad;;2026-07-14 10:35;;;https://app.clickup.com/t/86batyeg5
+86batyeg4;Corregir en DEV;entregada;sin asignar;Sin prioridad;;2026-07-30 09:53;2026-07-09 17:58;;https://app.clickup.com/t/86batyeg4
+86batyefg;Vistas DB cubo_contrato_saga;inconsistencia;Belén Zelada Alzamora;Baja;;2026-12-03 11:52;;;https://app.clickup.com/t/86batyefg
+86batydtr;Validar en PROD;backlog;sin asignar;Sin prioridad;;2026-07-07 16:35;;;https://app.clickup.com/t/86batydtr
+86batydtp;Solicitar paso a PROD;backlog;sin asignar;Sin prioridad;;2026-07-07 16:35;;;https://app.clickup.com/t/86batydtp
+86batydtn;Documentar;backlog;sin asignar;Sin prioridad;;2026-07-07 16:35;;;https://app.clickup.com/t/86batydtn
+86batydth;Validar en DEV;backlog;sin asignar;Sin prioridad;;2026-07-07 16:35;;;https://app.clickup.com/t/86batydth
+86batydtg;Corregir en DEV;entregada;sin asignar;Sin prioridad;;2026-07-30 09:53;2026-07-21 10:44;;https://app.clickup.com/t/86batydtg
+86batydt7;Validar en PROD;backlog;sin asignar;Sin prioridad;;2026-07-07 16:35;;;https://app.clickup.com/t/86batydt7
+86batydt6;Vistas DB cubo_centro_anid_ciencias_2030;qa dev listo;sin asignar;Baja;;2026-12-03 11:49;;;https://app.clickup.com/t/86batydt6
+86batydt2;Solicitar paso a PROD;backlog;sin asignar;Sin prioridad;;2026-07-07 16:35;;;https://app.clickup.com/t/86batydt2
+86batydt1;Documentar;backlog;sin asignar;Sin prioridad;;2026-07-07 16:35;;;https://app.clickup.com/t/86batydt1
+86batydru;Corregir en DEV;entregada;sin asignar;Sin prioridad;;2026-07-30 09:53;2026-07-20 11:35;;https://app.clickup.com/t/86batydru
+86batydrt;Validar en DEV;backlog;sin asignar;Sin prioridad;;2026-07-07 16:35;;;https://app.clickup.com/t/86batydrt
+86batydrm;Vistas DB alumno_curso_nota_saga;backlog;sin asignar;Baja;;2026-12-03 11:40;;bloqueada;https://app.clickup.com/t/86batydrm
+86batydp0;Validar en PROD;backlog;sin asignar;Sin prioridad;;2026-07-07 16:34;;;https://app.clickup.com/t/86batydp0
+86batydnu;Documentar;backlog;sin asignar;Sin prioridad;;2026-07-07 16:34;;;https://app.clickup.com/t/86batydnu
+86batydnt;Solicitar paso a PROD;backlog;sin asignar;Sin prioridad;;2026-07-07 16:34;;;https://app.clickup.com/t/86batydnt
+86batydnq;Validar en DEV;backlog;sin asignar;Sin prioridad;;2026-07-07 16:34;;;https://app.clickup.com/t/86batydnq
+86batydnp;Corregir en DEV;backlog;sin asignar;Sin prioridad;;2026-09-02 17:17;;;https://app.clickup.com/t/86batydnp
+86batydnm;Vistas DB cubo_academico_sipa;backlog;Ignacio Marín Rojas;Baja;;2026-12-03 11:51;;;https://app.clickup.com/t/86batydnm
+86batydbr;Vistas DB cubo_academico_saga;inconsistencia;sin asignar;Baja;;2026-12-03 11:40;;;https://app.clickup.com/t/86batydbr
+86batydcb;Validar en PROD;backlog;sin asignar;Sin prioridad;;2026-07-07 16:34;;;https://app.clickup.com/t/86batydcb
+86batydc8;Solicitar paso a PROD;backlog;sin asignar;Sin prioridad;;2026-07-07 16:34;;;https://app.clickup.com/t/86batydc8
+86batydc2;Documentar;backlog;sin asignar;Sin prioridad;;2026-07-07 16:34;;;https://app.clickup.com/t/86batydc2
+86batydby;Validar en DEV;backlog;sin asignar;Sin prioridad;;2026-07-07 16:34;;;https://app.clickup.com/t/86batydby
+86batydbu;Corregir en DEV;entregada;sin asignar;Sin prioridad;;2026-07-30 09:53;2026-07-13 13:07;;https://app.clickup.com/t/86batydbu
+86batyczr;Vistas DB cubo_academico_educacion;inconsistencia;sin asignar;Baja;;2026-12-03 11:40;;;https://app.clickup.com/t/86batyczr
+86batyd07;Validar en PROD;backlog;sin asignar;Sin prioridad;;2026-07-07 16:34;;;https://app.clickup.com/t/86batyd07
+86batyd05;Solicitar paso a PROD;backlog;sin asignar;Sin prioridad;;2026-07-07 16:34;;;https://app.clickup.com/t/86batyd05
+86batyd01;Documentar;backlog;sin asignar;Sin prioridad;;2026-07-07 16:34;;;https://app.clickup.com/t/86batyd01
+86batyczv;Validar en DEV;backlog;sin asignar;Sin prioridad;;2026-07-07 16:34;;;https://app.clickup.com/t/86batyczv
+86batyczt;Corregir en DEV;backlog;sin asignar;Sin prioridad;;2026-09-09 14:45;;;https://app.clickup.com/t/86batyczt
+86baty99d;Validar en PROD;backlog;sin asignar;Sin prioridad;;2026-07-07 16:29;;;https://app.clickup.com/t/86baty99d
+86baty994;Solicitar paso a PROD;backlog;sin asignar;Sin prioridad;;2026-07-07 16:29;;;https://app.clickup.com/t/86baty994
+86baty993;Documentar;backlog;sin asignar;Sin prioridad;;2026-07-07 16:29;;;https://app.clickup.com/t/86baty993
+86baty98x;Validar en DEV;backlog;sin asignar;Sin prioridad;;2026-07-07 16:29;;;https://app.clickup.com/t/86baty98x
+86baty98w;Corregir en DEV;entregada;sin asignar;Sin prioridad;;2026-07-30 09:53;2026-07-20 11:19;;https://app.clickup.com/t/86baty98w
+86baty98g;Vistas DB academico_ciencias_2030_sin_grados;inconsistencia;sin asignar;Baja;;2026-12-03 11:40;;;https://app.clickup.com/t/86baty98g
+86bak8ddq;Reporte de académicos;build;sin asignar;Sin prioridad;;2026-09-04 14:37;;;https://app.clickup.com/t/86bak8ddq
+86bak8d9q;Nombramientos histórico;paso a prod;sin asignar;Alta;;2026-10-18 19:47;;;https://app.clickup.com/t/86bak8d9q
+86bak49n0;Académicos vigentes;build;sin asignar;Sin prioridad;;2026-09-04 14:37;;;https://app.clickup.com/t/86bak49n0
+86bajjknf;Pedir paso a PROD a Benja;entregada;VICTOR MANUEL ARANEDA SEPULVEDA;Sin prioridad;2026-06-24;2026-07-30 09:53;2026-06-30 10:54;;https://app.clickup.com/t/86bajjknf
+86bajjjx1;Incluir cursos para ayudantes;entregada;VICTOR MANUEL ARANEDA SEPULVEDA;Sin prioridad;2026-06-24;2026-07-30 09:53;2026-06-30 10:54;;https://app.clickup.com/t/86bajjjx1
+86b9r8j6u;Academicos para Dirección de IA;entregada;VICTOR MANUEL ARANEDA SEPULVEDA;Alta;;2026-09-07 16:34;2026-05-13 16:19;;https://app.clickup.com/t/86b9r8j6u
+86b9dvvdw;Corregir vista en base a validación funcional N°1;entregada;Dario Saavedra Contreras;Sin prioridad;2026-04-17;2026-07-30 09:53;2026-04-21 10:28;;https://app.clickup.com/t/86b9dvvdw
+86b9dvva0;Corregir vista en base a validación funcional N°1;entregada;Dario Saavedra Contreras;Sin prioridad;2026-04-17;2026-07-30 09:53;2026-04-21 10:27;;https://app.clickup.com/t/86b9dvva0
+86b9dvv5c;Corregir vista en base a validación funcional N°1;entregada;Dario Saavedra Contreras;Sin prioridad;2026-04-17;2026-07-30 09:53;2026-04-21 10:27;;https://app.clickup.com/t/86b9dvv5c
+86b9dvv0k;Corregir vista en base a validación funcional N°1;entregada;Dario Saavedra Contreras;Sin prioridad;2026-04-17;2026-07-30 09:53;2026-04-21 10:27;;https://app.clickup.com/t/86b9dvv0k
+86b9dvum8;Vistas DB cubo_spinoffs_pa;paso a prod;sin asignar;Alta;;2026-12-03 13:28;;;https://app.clickup.com/t/86b9dvum8
+86b9dvuez;Vistas DB cubo_derechos_obtentor_pa;paso a prod;sin asignar;Alta;;2026-12-03 11:43;;refinado funcional;https://app.clickup.com/t/86b9dvuez
+86b9dvuch;Vistas DB cubo_derechos_autor_pa;paso a prod;sin asignar;Alta;;2026-12-03 11:43;;refinado funcional;https://app.clickup.com/t/86b9dvuch
+86b9dvu9e;Vistas DB cubo_acuerdos_tranferencia_pa;paso a prod;sin asignar;Alta;;2026-12-03 13:28;;;https://app.clickup.com/t/86b9dvu9e
+86b9dv40t;Cobrar definición a Alexi;entregada;Vicente Quintero;Sin prioridad;2026-04-17;2026-07-30 09:53;2026-04-21 19:09;;https://app.clickup.com/t/86b9dv40t
+86b9dv2hm;Revisar propuestas;entregada;Alexi Pascual;Sin prioridad;2026-04-20;2026-07-30 09:53;2026-06-23 13:34;;https://app.clickup.com/t/86b9dv2hm
+86b9dv2a4;Construir propuestas para Alexi;entregada;Benjamin Ignacio Vergara Inostroza;Sin prioridad;2026-04-13;2026-07-30 09:53;2026-04-14 15:44;;https://app.clickup.com/t/86b9dv2a4
+86b9dv21q;Definir protocolo de trabajo operativo en vistas entre ING y Analítica;entregada;sin asignar;Sin prioridad;;2026-07-30 09:53;2026-06-23 13:34;;https://app.clickup.com/t/86b9dv21q
+86b9a5qu6;Atender correcciones levantadas por el mandante;entregada;VICTOR MANUEL ARANEDA SEPULVEDA;Sin prioridad;2026-04-30;2026-07-30 09:53;2026-06-01 18:19;;https://app.clickup.com/t/86b9a5qu6
+86b94x4kb;Pedir a Ingeniería correr malla de DWI DEV;entregada;Dario Saavedra Contreras;Sin prioridad;2026-04-13;2026-07-30 09:53;2026-04-13 13:22;;https://app.clickup.com/t/86b94x4kb
+86b94x22g;Validación del mandante;entregada;sin asignar;Sin prioridad;2026-04-08;2026-07-30 09:53;2026-04-07 12:00;;https://app.clickup.com/t/86b94x22g
+86b91fty4;Conversar con Luis para saber cómo pedir paso a PROD de modificación POSGRES;entregada;VICTOR MANUEL ARANEDA SEPULVEDA;Sin prioridad;2026-03-24;2026-07-30 09:53;2026-03-26 16:12;;https://app.clickup.com/t/86b91fty4
+86b91fm1j;Pedir reu a ING de Datos para conocer paso a PROD de vistas;entregada;Vicente Quintero;Sin prioridad;2026-03-24;2026-07-30 09:53;2026-03-24 13:12;;https://app.clickup.com/t/86b91fm1j
+86b91fj9g;Estudiar paso a PROD de vistas;entregada;VICTOR MANUEL ARANEDA SEPULVEDA;Sin prioridad;2026-04-28;2026-07-30 09:53;2026-05-18 11:13;;https://app.clickup.com/t/86b91fj9g
+86b8u1am1;Documentar solución;entregada;VICTOR MANUEL ARANEDA SEPULVEDA;Sin prioridad;2026-05-01;2026-07-30 09:53;2026-06-01 18:19;;https://app.clickup.com/t/86b8u1am1
+86b8u1akz;Desarrollar mejora en DEV;entregada;VICTOR MANUEL ARANEDA SEPULVEDA;Sin prioridad;2026-03-20;2026-07-30 09:53;2026-03-25 09:23;;https://app.clickup.com/t/86b8u1akz
+86b8u1aku;Vistas DB cubo_funcionario_sipa;backlog;Ignacio Marín Rojas;Baja;;2026-12-03 11:51;;;https://app.clickup.com/t/86b8u1aku
+86b8tqh95;Comunicar a contraparte;entregada;Vicente Quintero;Sin prioridad;2026-05-26;2026-07-30 09:53;2026-05-26 13:06;;https://app.clickup.com/t/86b8tqh95
+86b8tqh5g;Validar actualización del producto de datos;entregada;Dario Saavedra Contreras;Sin prioridad;2026-04-23;2026-07-30 09:53;2026-05-04 23:54;;https://app.clickup.com/t/86b8tqh5g
+86b8tqgwy;Pedir paso a DWI PROD;entregada;Dario Saavedra Contreras;Sin prioridad;2026-04-15;2026-07-30 09:53;2026-04-13 13:22;;https://app.clickup.com/t/86b8tqgwy
+86b8tqguc;Desarrollar mejora en DWI DEV;entregada;Dario Saavedra Contreras;Sin prioridad;2026-03-24;2026-07-30 09:53;2026-03-25 19:27;;https://app.clickup.com/t/86b8tqguc
+86b8tqg9u;Becas y beneficios - Escuela de Graduados;qa dev;sin asignar;Baja;2026-03-31;2026-09-04 14:37;;;https://app.clickup.com/t/86b8tqg9u
+86b8tqe6q;Conceder accesos a contraparte;backlog;Gonzalo C.;Sin prioridad;2026-05-13;2026-07-14 13:17;;;https://app.clickup.com/t/86b8tqe6q
+86b8tqdvx;Pedir paso a PROD;entregada;VICTOR MANUEL ARANEDA SEPULVEDA;Sin prioridad;2026-05-05;2026-07-30 09:53;2026-06-23 13:34;;https://app.clickup.com/t/86b8tqdvx
+86b8tqdre;Construir vista en DEV;entregada;VICTOR MANUEL ARANEDA SEPULVEDA;Sin prioridad;2026-03-18;2026-07-30 09:53;2026-03-17 16:52;;https://app.clickup.com/t/86b8tqdre
+86b8pkde2;Estudiante vigente - Facultad de Matemáticas;entregada;Benjamin Ignacio Vergara Inostroza;Baja;;2026-11-19 16:02;2026-11-19 16:02;pendiente;https://app.clickup.com/t/86b8pkde2

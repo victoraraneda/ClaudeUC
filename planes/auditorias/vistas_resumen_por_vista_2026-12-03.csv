@@ -1,0 +1,71 @@
+vista;cliente;estado_vista;asignado_vista;prioridad;pasos_planificados;primer_paso;ultimo_paso;bloqueada
+academico_ciencias_2030_sin_grados;ciencias_2030;inconsistencia;sin asignar;Baja;0;;;
+alumno_curso_nota_saga;pa;backlog;sin asignar;Baja;0;;;sí
+cubo_academico_cddoc;pa;inconsistencia;Ignacio;Baja;0;;;
+cubo_academico_educacion;pa;inconsistencia;sin asignar;Baja;0;;;
+cubo_academico_eg;pa;inconsistencia;sin asignar;Baja;0;;;
+cubo_academico_saga;pa;inconsistencia;sin asignar;Baja;0;;;
+cubo_academico_sipa;pa;backlog;Ignacio;Baja;0;;;
+cubo_acuerdos_tranferencia_pa;pa;paso a prod;sin asignar;Alta;3;2026-12-03;2026-12-11;
+cubo_acuerdos_transferencia_ciencias_2030;ciencias_2030;qa dev listo;sin asignar;Baja;3;2026-12-22;2026-12-24;
+cubo_becas_beneficios_eg;pa;backlog;sin asignar;Baja;0;;;sí
+cubo_centro_anid_ciencias_2030;ciencias_2030;qa dev listo;sin asignar;Baja;3;2026-12-22;2026-12-24;
+cubo_centro_anid_pa;pa;inconsistencia;Victor;Alta;5;2026-12-15;2026-12-21;
+cubo_contrato_ciencias_2030;ciencias_2030;inconsistencia;Belén;Baja;0;;;
+cubo_contrato_pa;pa;inconsistencia;Belén;Alta;5;2026-12-17;2026-12-24;
+cubo_contrato_saga;pa;inconsistencia;Belén;Baja;0;;;
+cubo_cursos_cddoc;pa;backlog;sin asignar;Baja;0;;;sí
+cubo_cursos_dictados_historico_uc_ciencias_2030;ciencias_2030;backlog;sin asignar;Baja;0;;;sí
+cubo_cursos_dictados_pa;pa;paso a prod;sin asignar;Alta;1;2026-12-10;2026-12-10;
+cubo_cursos_saga;pa;backlog;sin asignar;Baja;0;;;sí
+cubo_decreto_acceso_academico_pa;pa;inconsistencia;Karina;Alta;5;2026-12-23;2027-01-05;
+cubo_decreto_ciencias_2030;ciencias_2030;inconsistencia;Karina;Baja;0;;;
+cubo_decreto_pa;pa;inconsistencia;Karina;Alta;5;2026-12-15;2026-12-21;
+cubo_decreto_saga;pa;inconsistencia;Karina;Baja;0;;;
+cubo_derechos_autor_ciencias_2030;ciencias_2030;qa dev listo;sin asignar;Baja;3;2026-12-22;2026-12-24;
+cubo_derechos_autor_pa;pa;paso a prod;sin asignar;Alta;2;2026-12-03;2026-12-04;
+cubo_derechos_obtentor_ciencias_2030;ciencias_2030;qa dev;sin asignar;Baja;4;2026-12-21;2026-12-24;
+cubo_derechos_obtentor_pa;pa;paso a prod;sin asignar;Alta;2;2026-12-03;2026-12-04;
+cubo_especialidades_medicas_pa;pa;inconsistencia;Victor;Alta;5;2026-12-14;2026-12-18;
+cubo_estacion_regional_ciencias_2030;ciencias_2030;backlog;sin asignar;Baja;0;;;sí
+cubo_estudiantes;pa;backlog;sin asignar;Baja;0;;;sí
+cubo_estudiantes_agronomia;pa;backlog;sin asignar;Baja;0;;;sí
+cubo_estudiantes_cddoc;pa;backlog;sin asignar;Baja;0;;;sí
+cubo_estudiantes_programas_doctorado_ingenieria_saga;pa;backlog;sin asignar;Baja;0;;;sí
+cubo_estudiantes_saga;pa;backlog;sin asignar;Baja;0;;;sí
+cubo_funcionario_cddoc;pa;inconsistencia;Ignacio;Baja;0;;;
+cubo_funcionario_sipa;pa;backlog;Ignacio;Baja;0;;;
+cubo_grado_academ_ciencias_2030;ciencias_2030;inconsistencia;Victor;Baja;0;;;
+cubo_grado_academico_no_uc_ciencias_2030;ciencias_2030;inconsistencia;Victor;Baja;0;;;
+cubo_grado_academico_uc_pa;pa;inconsistencia;Victor;Alta;5;2026-12-17;2026-12-23;
+cubo_hitos_eg;pa;backlog;sin asignar;Baja;0;;;sí
+cubo_lista_programas_agronomia;pa;backlog;sin asignar;Baja;0;;;sí
+cubo_pa_estacion_regional_pa;pa;backlog;Ignacio;Alta;5;2026-12-29;2027-01-07;sí
+cubo_patentes_no_prioridad_ciencias_2030;ciencias_2030;qa dev listo;sin asignar;Baja;3;2026-12-22;2026-12-24;
+cubo_patentes_no_prioridad_pa;pa;inconsistencia;Ignacio;Alta;5;2026-12-18;2026-12-28;
+cubo_patentes_prioridad_ciencias_2030;ciencias_2030;qa dev listo;sin asignar;Baja;3;2026-12-22;2026-12-24;
+cubo_patentes_prioridad_pa;pa;inconsistencia;Ignacio;Alta;5;2026-12-17;2026-12-23;
+cubo_persona_ciencias_2030;ciencias_2030;inconsistencia;Victor;Baja;0;;;
+cubo_persona_pa;pa;backlog;Belén;Alta;5;2026-12-23;2026-12-31;sí
+cubo_persona_saga;pa;backlog;sin asignar;Baja;0;;;sí
+cubo_proyecto_creacion_artistica_pa;pa;backlog;Karina;Alta;5;2026-12-29;2027-01-06;sí
+cubo_proyectos_divulgacion_ciencias_2030;ciencias_2030;backlog;sin asignar;Baja;0;;;sí
+cubo_proyectos_divulgacion_pa;pa;backlog;Belén;Alta;5;2026-12-21;2026-12-30;sí
+cubo_proyectos_internacionales_ciencias_2030;ciencias_2030;backlog;sin asignar;Baja;0;;;sí
+cubo_proyectos_internacionales_pa;pa;backlog;Ignacio;Alta;5;2026-12-09;2026-12-18;sí
+cubo_proyectos_internos_ciencias_2030;ciencias_2030;backlog;sin asignar;Baja;0;;;sí
+cubo_proyectos_internos_pa;pa;backlog;Ignacio;Alta;5;2026-12-10;2026-12-18;sí
+cubo_proyectos_investigacion_educacion;pa;backlog;sin asignar;Baja;0;;;sí
+cubo_proyectos_nacionales_ciencias_2030;ciencias_2030;backlog;sin asignar;Baja;0;;;sí
+cubo_proyectos_nacionales_pa;pa;backlog;Ignacio;Alta;5;2026-12-04;2026-12-18;sí
+cubo_publicaciones_ciencias_2030;ciencias_2030;backlog;sin asignar;Baja;0;;;sí
+cubo_publicaciones_educacion;pa;backlog;sin asignar;Baja;0;;;sí
+cubo_publicaciones_pa;pa;backlog;sin asignar;Alta;0;;;sí
+cubo_secretos_comerciales_ciencias_2030;ciencias_2030;qa dev;sin asignar;Baja;4;2026-12-21;2026-12-24;
+cubo_secretos_comerciales_pa;pa;paso a prod;sin asignar;Alta;3;2026-12-03;2026-12-11;
+cubo_semestres_suspendidos_saga;pa;backlog;sin asignar;Baja;0;;;sí
+cubo_spinoffs_ciencias_2030;ciencias_2030;qa dev listo;sin asignar;Baja;3;2026-12-22;2026-12-24;
+cubo_spinoffs_pa;pa;paso a prod;sin asignar;Alta;3;2026-12-03;2026-12-11;
+cubo_unidad_contractual_cddoc;pa;backlog;sin asignar;Baja;0;;;sí
+cubo_unidad_facultad_cddoc;pa;backlog;sin asignar;Baja;0;;;sí
+grados_ciencia_2030;ciencias_2030;inconsistencia;Victor;Baja;0;;;

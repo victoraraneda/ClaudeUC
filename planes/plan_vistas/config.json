@@ -1,0 +1,225 @@
+{
+ "inicio_plan": "2026-12-09",
+ "ventana": [
+  "2026-12-03",
+  "2027-01-29"
+ ],
+ "feriados": {
+  "2026-12-08": "feriado (8-dic)",
+  "2026-12-25": "feriado (25-dic)",
+  "2027-01-01": "feriado (1-ene)"
+ },
+ "hitos": [
+  {
+   "etiqueta": "Inicio del plan de trabajo (miércoles 9-dic)",
+   "fecha": "2026-12-09"
+  },
+  {
+   "etiqueta": "Reunión de recalibración con el Coordinador (11-dic)",
+   "fecha": "2026-12-11"
+  },
+  {
+   "etiqueta": "Cierre de pasos críticos antes de Navidad (23-dic)",
+   "fecha": "2026-12-23"
+  },
+  {
+   "etiqueta": "Meta de entrega del Coordinador (29-ene)",
+   "fecha": "2027-01-29"
+  }
+ ],
+ "barras": {
+  "Victor Araneda": [
+   {
+    "etiqueta": "Mensaje único a Ingeniería: plazo, lotes y calendario de fin de año",
+    "categoria": "Gestión",
+    "inicio": "2026-12-09",
+    "fin": "2026-12-10"
+   },
+   {
+    "etiqueta": "Matriz vista → producto → causa del bloqueo (versión 1 el 10-dic)",
+    "categoria": "Gestión",
+    "inicio": "2026-12-09",
+    "fin": "2026-12-16"
+   },
+   {
+    "etiqueta": "Checklist único de QA para vistas",
+    "categoria": "Gestión",
+    "inicio": "2026-12-09",
+    "fin": "2026-12-14"
+   },
+   {
+    "etiqueta": "Revisión técnica (nivel B): Documentación de Proyectos",
+    "categoria": "Gestión",
+    "inicio": "2026-12-09",
+    "fin": "2026-12-10"
+   },
+   {
+    "etiqueta": "Propuesta de fechas para las 41 vistas y preparación de la reunión",
+    "categoria": "Gestión",
+    "inicio": "2026-12-09",
+    "fin": "2026-12-10"
+   },
+   {
+    "etiqueta": "QA PROD de respaldo (hasta 4 vistas que no solicitó)",
+    "categoria": "QA",
+    "inicio": "2026-12-21",
+    "fin": "2026-12-23"
+   },
+   {
+    "etiqueta": "Revisión técnica (nivel B) de lo que dejen los analistas",
+    "categoria": "Gestión",
+    "inicio": "2026-12-14",
+    "fin": "2027-01-29"
+   },
+   {
+    "etiqueta": "Gestionar lotes de depósito de las oleadas de las 41 vistas",
+    "categoria": "Oleadas de las 41 vistas",
+    "inicio": "2027-01-04",
+    "fin": "2027-01-29"
+   }
+  ],
+  "Patricio Alarcón": [
+   {
+    "etiqueta": "Reporte diario de la cola de QA PROD a Victor",
+    "categoria": "Gestión",
+    "inicio": "2026-12-09",
+    "fin": "2027-01-29"
+   },
+   {
+    "etiqueta": "QA PROD de las oleadas de las 41 vistas (el Senior cubre hasta el 40 %)",
+    "categoria": "Oleadas de las 41 vistas",
+    "inicio": "2027-01-04",
+    "fin": "2027-01-29"
+   }
+  ],
+  "Ignacio Marín": [
+   {
+    "etiqueta": "Escribir la causa de cada vista bloqueada que tiene asignada",
+    "categoria": "Gestión",
+    "inicio": "2026-12-09",
+    "fin": "2026-12-09"
+   },
+   {
+    "etiqueta": "Estimar esfuerzo por vista de su grupo y disponibilidad semanal",
+    "categoria": "Gestión",
+    "inicio": "2026-12-09",
+    "fin": "2026-12-10"
+   },
+   {
+    "etiqueta": "Empezar con las vistas del grupo que ya tengan causa resuelta",
+    "categoria": "Propuesta",
+    "inicio": "2026-12-28",
+    "fin": "2026-12-31"
+   },
+   {
+    "etiqueta": "Oleadas: CDDOC (6), Educación (3), Agronomía (2), publicaciones_pa y estudiantes",
+    "categoria": "Oleadas de las 41 vistas",
+    "inicio": "2027-01-04",
+    "fin": "2027-01-29"
+   }
+  ],
+  "Karina Oportus": [
+   {
+    "etiqueta": "Escribir la causa de cada vista bloqueada que tiene asignada",
+    "categoria": "Gestión",
+    "inicio": "2026-12-09",
+    "fin": "2026-12-09"
+   },
+   {
+    "etiqueta": "Estimar esfuerzo por vista de su grupo y disponibilidad semanal",
+    "categoria": "Gestión",
+    "inicio": "2026-12-09",
+    "fin": "2026-12-10"
+   },
+   {
+    "etiqueta": "Cerrar pendientes de Proyectos: institucion_financiadora y orden de columnas",
+    "categoria": "Producto",
+    "inicio": "2026-12-09",
+    "fin": "2026-12-10"
+   },
+   {
+    "etiqueta": "Adelantar el QA DEV cruzado de las vistas ciencias_2030 en «qa dev listo»",
+    "categoria": "QA",
+    "inicio": "2026-12-14",
+    "fin": "2026-12-18"
+   },
+   {
+    "etiqueta": "Empezar con las vistas del grupo que ya tengan causa resuelta",
+    "categoria": "Propuesta",
+    "inicio": "2026-12-28",
+    "fin": "2026-12-31"
+   },
+   {
+    "etiqueta": "Oleadas: vistas ciencias_2030 sin plan (14)",
+    "categoria": "Oleadas de las 41 vistas",
+    "inicio": "2027-01-04",
+    "fin": "2027-01-29"
+   }
+  ],
+  "Belén Zelada": [
+   {
+    "etiqueta": "Escribir la causa de cada vista bloqueada que tiene asignada",
+    "categoria": "Gestión",
+    "inicio": "2026-12-09",
+    "fin": "2026-12-09"
+   },
+   {
+    "etiqueta": "Estimar esfuerzo por vista de su grupo y disponibilidad semanal",
+    "categoria": "Gestión",
+    "inicio": "2026-12-09",
+    "fin": "2026-12-10"
+   },
+   {
+    "etiqueta": "Empezar con las vistas del grupo que ya tengan causa resuelta",
+    "categoria": "Propuesta",
+    "inicio": "2026-12-28",
+    "fin": "2026-12-31"
+   },
+   {
+    "etiqueta": "Oleadas: SAGA (9), EG (3) y SIPA (2)",
+    "categoria": "Oleadas de las 41 vistas",
+    "inicio": "2027-01-04",
+    "fin": "2027-01-29"
+   }
+  ]
+ },
+ "marcas": {
+  "Victor Araneda": [
+   {
+    "etiqueta": "Pedido consolidado a Ingeniería (lunes)",
+    "categoria": "Gestión",
+    "fechas": [
+     "2026-12-14",
+     "2026-12-21",
+     "2026-12-28",
+     "2027-01-04",
+     "2027-01-11",
+     "2027-01-18",
+     "2027-01-25"
+    ]
+   },
+   {
+    "etiqueta": "Informe semanal de avance al Coordinador (lunes)",
+    "categoria": "Gestión",
+    "fechas": [
+     "2026-12-14",
+     "2026-12-21",
+     "2026-12-28",
+     "2027-01-04",
+     "2027-01-11",
+     "2027-01-18",
+     "2027-01-25"
+    ]
+   }
+  ],
+  "Patricio Alarcón": [
+   {
+    "etiqueta": "Aplicar el checklist único de QA (versión 1)",
+    "categoria": "Gestión",
+    "fechas": [
+     "2026-12-14"
+    ]
+   }
+  ]
+ }
+}
