@@ -1,0 +1,601 @@
+﻿esquema;tabla;categoria;sistema_fuente;dominio;tipo_objeto;creada;modificada;columnas;columnas_string;requiere_clase_de_columna
+_docs;mapa_nodos_catalogo;Documentación / metadatos;Documentación interna (catálogo y perfiles);Metadatos;MANAGED;2026-07-28;2026-12-07;7;7;No
+_docs;perfil_columnas_exploracion;Documentación / metadatos;Documentación interna (catálogo y perfiles);Metadatos;MANAGED;2026-07-31;2026-12-07;10;7;No
+_docs;perfil_columnas_exploracion_bz;Documentación / metadatos;Documentación interna (catálogo y perfiles);Metadatos;MANAGED;2026-08-03;2026-12-03;10;7;No
+_docs;perfil_columnas_silver;Documentación / metadatos;Documentación interna (catálogo y perfiles);Metadatos;MANAGED;2026-07-29;2026-12-03;10;8;No
+admision;etnia;Tabla de datos;Admisión;Estudiantes;MANAGED;2024-06-24;2026-12-09;9;1;Sí
+admision;hist_carrera;Tabla de datos;Admisión;Estudiantes;MANAGED;2024-12-20;2026-12-09;67;15;Sí
+admision;idiom;Tabla de datos;Admisión;Estudiantes;MANAGED;2024-06-24;2026-12-09;8;1;Sí
+admision;nivel_idiom;Tabla de datos;Admisión;Estudiantes;MANAGED;2024-06-24;2026-12-09;8;1;Sí
+admision;pers_admis;Tabla de datos;Admisión;Estudiantes;MANAGED;2024-06-24;2026-12-09;22;14;Sí
+admision;pers_admis_otros_anteced;Tabla de datos;Admisión;Estudiantes;MANAGED;2024-06-24;2026-12-09;31;19;Sí
+admision;pers_direccion_admis;Tabla de datos;Admisión;Estudiantes;MANAGED;2024-06-24;2026-12-09;19;11;Sí
+admision;postul;Tabla de datos;Admisión;Estudiantes;MANAGED;2024-06-24;2026-12-09;130;82;Sí
+admision;postul_idiom;Tabla de datos;Admisión;Estudiantes;MANAGED;2024-06-24;2026-12-09;9;2;Sí
+admision;stg_etnia;Staging (stg_);Admisión;Estudiantes;MANAGED;2024-06-24;2026-08-22;7;1;Por decidir
+admision;stg_hist_carrera;Staging (stg_);Admisión;Estudiantes;MANAGED;2024-12-20;2026-08-23;65;15;Por decidir
+admision;stg_idiom;Staging (stg_);Admisión;Estudiantes;MANAGED;2024-06-24;2026-08-22;6;1;Por decidir
+admision;stg_nivel_idiom;Staging (stg_);Admisión;Estudiantes;MANAGED;2024-06-24;2026-08-22;6;1;Por decidir
+admision;stg_pers_admis;Staging (stg_);Admisión;Estudiantes;MANAGED;2024-06-24;2026-09-19;20;14;Por decidir
+admision;stg_pers_admis_otros_anteced;Staging (stg_);Admisión;Estudiantes;MANAGED;2024-06-24;2026-08-30;29;19;Por decidir
+admision;stg_pers_direccion_admis;Staging (stg_);Admisión;Estudiantes;MANAGED;2024-06-24;2026-08-30;17;11;Por decidir
+admision;stg_postul;Staging (stg_);Admisión;Estudiantes;MANAGED;2024-06-24;2026-11-30;128;82;Por decidir
+admision;stg_postul_idiom;Staging (stg_);Admisión;Estudiantes;MANAGED;2024-06-24;2026-08-30;7;2;Por decidir
+airtable;auxiliar_email;Auxiliar;Airtable (auxiliares);Investigación;MANAGED;2026-08-28;2026-11-11;7;2;Sí
+airtable;dinv__subnac__gestion_roles;Tabla de datos;Airtable (auxiliares);Investigación;MANAGED;2025-07-10;2026-07-27;2;0;No
+airtable;dtd__licencias_organizaciones;Tabla de datos;Airtable (auxiliares);Investigación;MANAGED;2025-07-03;2026-07-27;2;0;No
+airtable;proyectos;Tabla de datos;Airtable (auxiliares);Investigación;MANAGED;2025-07-08;2026-07-27;2;0;No
+airtable;stg_auxiliar_email;Staging (stg_);Airtable (auxiliares);Investigación;MANAGED;2025-07-23;2026-11-11;4;2;Por decidir
+airtable_vri;__materialization_mat_644e2123_5877_44a5_ad55_8997083a5921_dac_concursos_areas_ocde_1;Tabla de datos;Airtable VRI;Investigación y vinculación;MANAGED;2026-05-11;2026-11-11;12;4;Sí
+airtable_vri;__materialization_mat_644e2123_5877_44a5_ad55_8997083a5921_dac_concursos_aux_1;Tabla de datos;Airtable VRI;Investigación y vinculación;MANAGED;2026-05-11;2026-11-11;12;4;Sí
+airtable_vri;__materialization_mat_644e2123_5877_44a5_ad55_8997083a5921_dac_concursos_concursos_1;Tabla de datos;Airtable VRI;Investigación y vinculación;MANAGED;2026-05-11;2026-11-11;12;3;Sí
+airtable_vri;__materialization_mat_644e2123_5877_44a5_ad55_8997083a5921_dac_concursos_instrumentos_1;Tabla de datos;Airtable VRI;Investigación y vinculación;MANAGED;2026-05-11;2026-11-11;13;5;Sí
+airtable_vri;__materialization_mat_644e2123_5877_44a5_ad55_8997083a5921_dac_concursos_personas_1;Tabla de datos;Airtable VRI;Investigación y vinculación;MANAGED;2026-05-11;2026-11-11;13;5;Sí
+airtable_vri;__materialization_mat_644e2123_5877_44a5_ad55_8997083a5921_dac_concursos_postulaciones_1;Tabla de datos;Airtable VRI;Investigación y vinculación;MANAGED;2026-05-11;2026-11-11;13;4;Sí
+airtable_vri;__materialization_mat_644e2123_5877_44a5_ad55_8997083a5921_dac_concursos_proyectos_1;Tabla de datos;Airtable VRI;Investigación y vinculación;MANAGED;2026-05-11;2026-11-11;29;19;Sí
+airtable_vri;__materialization_mat_644e2123_5877_44a5_ad55_8997083a5921_dac_concursos_roles_por_proyecto_1;Tabla de datos;Airtable VRI;Investigación y vinculación;MANAGED;2026-05-11;2026-11-11;21;12;Sí
+airtable_vri;__materialization_mat_644e2123_5877_44a5_ad55_8997083a5921_dinv_subinter_aux_1;Tabla de datos;Airtable VRI;Investigación y vinculación;MANAGED;2026-05-11;2026-11-11;12;4;Sí
+airtable_vri;__materialization_mat_644e2123_5877_44a5_ad55_8997083a5921_dinv_subinter_categorias_1;Tabla de datos;Airtable VRI;Investigación y vinculación;MANAGED;2026-05-11;2026-11-11;11;3;Sí
+airtable_vri;__materialization_mat_644e2123_5877_44a5_ad55_8997083a5921_dinv_subinter_consolidado_1;Tabla de datos;Airtable VRI;Investigación y vinculación;MANAGED;2026-05-11;2026-11-11;43;21;Sí
+airtable_vri;__materialization_mat_644e2123_5877_44a5_ad55_8997083a5921_dinv_subinter_instrumentos_1;Tabla de datos;Airtable VRI;Investigación y vinculación;MANAGED;2026-05-11;2026-11-11;11;3;Sí
+airtable_vri;__materialization_mat_644e2123_5877_44a5_ad55_8997083a5921_dinv_subinter_organizaciones_1;Tabla de datos;Airtable VRI;Investigación y vinculación;MANAGED;2026-05-11;2026-11-11;13;5;Sí
+airtable_vri;__materialization_mat_644e2123_5877_44a5_ad55_8997083a5921_dinv_subinter_personas_1;Tabla de datos;Airtable VRI;Investigación y vinculación;MANAGED;2026-05-11;2026-11-11;12;4;Sí
+airtable_vri;__materialization_mat_644e2123_5877_44a5_ad55_8997083a5921_dinv_subinter_roles_1;Tabla de datos;Airtable VRI;Investigación y vinculación;MANAGED;2026-05-11;2026-11-11;13;5;Sí
+airtable_vri;__materialization_mat_644e2123_5877_44a5_ad55_8997083a5921_dinv_subnac_gestion_organizaciones_1;Tabla de datos;Airtable VRI;Investigación y vinculación;MANAGED;2026-05-11;2026-11-11;45;33;Sí
+airtable_vri;__materialization_mat_644e2123_5877_44a5_ad55_8997083a5921_dinv_subnac_gestion_postulaciones_proyectos_1;Tabla de datos;Airtable VRI;Investigación y vinculación;MANAGED;2026-05-11;2026-11-11;40;21;Sí
+airtable_vri;__materialization_mat_644e2123_5877_44a5_ad55_8997083a5921_dinv_subnac_gestion_roles_1;Tabla de datos;Airtable VRI;Investigación y vinculación;MANAGED;2026-05-11;2026-11-11;82;65;Sí
+airtable_vri;__materialization_mat_644e2123_5877_44a5_ad55_8997083a5921_dtd_licencias_licencias_1;Tabla de datos;Airtable VRI;Investigación y vinculación;MANAGED;2026-05-11;2026-11-11;26;10;Sí
+airtable_vri;__materialization_mat_644e2123_5877_44a5_ad55_8997083a5921_dtd_licencias_organizaciones_1;Tabla de datos;Airtable VRI;Investigación y vinculación;MANAGED;2026-05-11;2026-11-11;13;5;Sí
+airtable_vri;__materialization_mat_644e2123_5877_44a5_ad55_8997083a5921_dtd_licencias_personas_1;Tabla de datos;Airtable VRI;Investigación y vinculación;MANAGED;2026-05-11;2026-11-11;11;3;Sí
+airtable_vri;__materialization_mat_644e2123_5877_44a5_ad55_8997083a5921_dtd_patentes_patentes_1;Tabla de datos;Airtable VRI;Investigación y vinculación;MANAGED;2026-05-11;2026-11-11;26;15;Sí
+airtable_vri;__materialization_mat_644e2123_5877_44a5_ad55_8997083a5921_dtd_patentes_personas_1;Tabla de datos;Airtable VRI;Investigación y vinculación;MANAGED;2026-05-11;2026-11-11;11;3;Sí
+airtable_vri;__materialization_mat_644e2123_5877_44a5_ad55_8997083a5921_dtd_patentes_registros_ddaa_1;Tabla de datos;Airtable VRI;Investigación y vinculación;MANAGED;2026-05-11;2026-11-11;19;10;Sí
+airtable_vri;__materialization_mat_644e2123_5877_44a5_ad55_8997083a5921_dtd_patentes_secretos_comerciales_1;Tabla de datos;Airtable VRI;Investigación y vinculación;MANAGED;2026-05-11;2026-11-11;13;4;Sí
+airtable_vri;__materialization_mat_644e2123_5877_44a5_ad55_8997083a5921_dtd_patentes_variedades_vegetales_uc_1;Tabla de datos;Airtable VRI;Investigación y vinculación;MANAGED;2026-05-11;2026-11-11;20;10;Sí
+airtable_vri;__materialization_mat_644e2123_5877_44a5_ad55_8997083a5921_dtd_proyectos_adjudicados_1;Tabla de datos;Airtable VRI;Investigación y vinculación;MANAGED;2026-05-11;2026-11-11;35;16;Sí
+airtable_vri;__materialization_mat_644e2123_5877_44a5_ad55_8997083a5921_dtd_proyectos_investigadores_por_proyecto_1;Tabla de datos;Airtable VRI;Investigación y vinculación;MANAGED;2026-05-11;2026-11-11;15;5;Sí
+airtable_vri;__materialization_mat_644e2123_5877_44a5_ad55_8997083a5921_dtd_proyectos_organizaciones_1;Tabla de datos;Airtable VRI;Investigación y vinculación;MANAGED;2026-05-11;2026-11-11;11;3;Sí
+airtable_vri;__materialization_mat_644e2123_5877_44a5_ad55_8997083a5921_dtd_proyectos_personas_1;Tabla de datos;Airtable VRI;Investigación y vinculación;MANAGED;2026-05-11;2026-11-11;14;6;Sí
+airtable_vri;__materialization_mat_644e2123_5877_44a5_ad55_8997083a5921_dtd_proyectos_postulaciones_1;Tabla de datos;Airtable VRI;Investigación y vinculación;MANAGED;2026-05-11;2026-11-11;15;7;Sí
+airtable_vri;__materialization_mat_644e2123_5877_44a5_ad55_8997083a5921_dtd_spinoff_organizaciones_1;Tabla de datos;Airtable VRI;Investigación y vinculación;MANAGED;2026-05-11;2026-11-11;11;3;Sí
+airtable_vri;__materialization_mat_644e2123_5877_44a5_ad55_8997083a5921_dtd_spinoff_personas_1;Tabla de datos;Airtable VRI;Investigación y vinculación;MANAGED;2026-05-11;2026-11-11;11;3;Sí
+airtable_vri;__materialization_mat_644e2123_5877_44a5_ad55_8997083a5921_dtd_spinoff_spinoffs_uc_1;Tabla de datos;Airtable VRI;Investigación y vinculación;MANAGED;2026-05-11;2026-11-11;16;7;Sí
+airtable_vri;__materialization_mat_644e2123_5877_44a5_ad55_8997083a5921_rcer_centros_y_estaciones_regionales_uc_1;Tabla de datos;Airtable VRI;Investigación y vinculación;MANAGED;2026-05-11;2026-11-11;11;3;Sí
+airtable_vri;__materialization_mat_644e2123_5877_44a5_ad55_8997083a5921_rcer_roles_rcer_1;Tabla de datos;Airtable VRI;Investigación y vinculación;MANAGED;2026-05-11;2026-11-11;16;6;Sí
+airtable_vri;dac_concursos_areas_ocde;Streaming table (ingesta);Airtable VRI;Investigación y vinculación;STREAMING_TABLE;2026-05-11;2026-08-07;7;4;Sí
+airtable_vri;dac_concursos_aux;Streaming table (ingesta);Airtable VRI;Investigación y vinculación;STREAMING_TABLE;2026-05-11;2026-08-07;7;4;Sí
+airtable_vri;dac_concursos_concursos;Streaming table (ingesta);Airtable VRI;Investigación y vinculación;STREAMING_TABLE;2026-05-11;2026-08-07;7;3;Sí
+airtable_vri;dac_concursos_instrumentos;Streaming table (ingesta);Airtable VRI;Investigación y vinculación;STREAMING_TABLE;2026-05-11;2026-08-07;8;5;Sí
+airtable_vri;dac_concursos_personas;Streaming table (ingesta);Airtable VRI;Investigación y vinculación;STREAMING_TABLE;2026-05-11;2026-08-07;8;5;Sí
+airtable_vri;dac_concursos_postulaciones;Streaming table (ingesta);Airtable VRI;Investigación y vinculación;STREAMING_TABLE;2026-05-11;2026-08-07;8;4;Sí
+airtable_vri;dac_concursos_proyectos;Streaming table (ingesta);Airtable VRI;Investigación y vinculación;STREAMING_TABLE;2026-05-11;2026-08-07;24;19;Sí
+airtable_vri;dac_concursos_roles_por_proyecto;Streaming table (ingesta);Airtable VRI;Investigación y vinculación;STREAMING_TABLE;2026-05-11;2026-08-07;16;12;Sí
+airtable_vri;dinv_subinter_aux;Streaming table (ingesta);Airtable VRI;Investigación y vinculación;STREAMING_TABLE;2026-05-11;2026-08-07;7;4;Sí
+airtable_vri;dinv_subinter_categorias;Streaming table (ingesta);Airtable VRI;Investigación y vinculación;STREAMING_TABLE;2026-05-11;2026-08-07;6;3;Sí
+airtable_vri;dinv_subinter_consolidado;Streaming table (ingesta);Airtable VRI;Investigación y vinculación;STREAMING_TABLE;2026-05-11;2026-08-07;38;21;Sí
+airtable_vri;dinv_subinter_instrumentos;Streaming table (ingesta);Airtable VRI;Investigación y vinculación;STREAMING_TABLE;2026-05-11;2026-08-07;6;3;Sí
+airtable_vri;dinv_subinter_organizaciones;Streaming table (ingesta);Airtable VRI;Investigación y vinculación;STREAMING_TABLE;2026-05-11;2026-08-07;8;5;Sí
+airtable_vri;dinv_subinter_personas;Streaming table (ingesta);Airtable VRI;Investigación y vinculación;STREAMING_TABLE;2026-05-11;2026-08-07;7;4;Sí
+airtable_vri;dinv_subinter_roles;Streaming table (ingesta);Airtable VRI;Investigación y vinculación;STREAMING_TABLE;2026-05-11;2026-08-07;8;5;Sí
+airtable_vri;dinv_subnac_gestion_organizaciones;Streaming table (ingesta);Airtable VRI;Investigación y vinculación;STREAMING_TABLE;2026-05-11;2026-08-07;40;33;Sí
+airtable_vri;dinv_subnac_gestion_postulaciones_proyectos;Streaming table (ingesta);Airtable VRI;Investigación y vinculación;STREAMING_TABLE;2026-05-11;2026-08-07;35;21;Sí
+airtable_vri;dinv_subnac_gestion_roles;Streaming table (ingesta);Airtable VRI;Investigación y vinculación;STREAMING_TABLE;2026-05-11;2026-08-07;77;65;Sí
+airtable_vri;dtd_licencias_licencias;Streaming table (ingesta);Airtable VRI;Investigación y vinculación;STREAMING_TABLE;2026-05-11;2026-08-07;21;10;Sí
+airtable_vri;dtd_licencias_organizaciones;Streaming table (ingesta);Airtable VRI;Investigación y vinculación;STREAMING_TABLE;2026-05-11;2026-08-07;8;5;Sí
+airtable_vri;dtd_licencias_personas;Streaming table (ingesta);Airtable VRI;Investigación y vinculación;STREAMING_TABLE;2026-05-11;2026-08-07;6;3;Sí
+airtable_vri;dtd_patentes_patentes;Streaming table (ingesta);Airtable VRI;Investigación y vinculación;STREAMING_TABLE;2026-05-11;2026-08-07;21;15;Sí
+airtable_vri;dtd_patentes_personas;Streaming table (ingesta);Airtable VRI;Investigación y vinculación;STREAMING_TABLE;2026-05-11;2026-08-07;6;3;Sí
+airtable_vri;dtd_patentes_registros_ddaa;Streaming table (ingesta);Airtable VRI;Investigación y vinculación;STREAMING_TABLE;2026-05-11;2026-08-07;14;10;Sí
+airtable_vri;dtd_patentes_secretos_comerciales;Streaming table (ingesta);Airtable VRI;Investigación y vinculación;STREAMING_TABLE;2026-05-11;2026-08-07;8;4;Sí
+airtable_vri;dtd_patentes_variedades_vegetales_uc;Streaming table (ingesta);Airtable VRI;Investigación y vinculación;STREAMING_TABLE;2026-05-11;2026-08-07;15;10;Sí
+airtable_vri;dtd_proyectos_adjudicados;Streaming table (ingesta);Airtable VRI;Investigación y vinculación;STREAMING_TABLE;2026-05-11;2026-08-07;30;16;Sí
+airtable_vri;dtd_proyectos_investigadores_por_proyecto;Streaming table (ingesta);Airtable VRI;Investigación y vinculación;STREAMING_TABLE;2026-05-11;2026-08-07;10;5;Sí
+airtable_vri;dtd_proyectos_organizaciones;Streaming table (ingesta);Airtable VRI;Investigación y vinculación;STREAMING_TABLE;2026-05-11;2026-08-07;6;3;Sí
+airtable_vri;dtd_proyectos_personas;Streaming table (ingesta);Airtable VRI;Investigación y vinculación;STREAMING_TABLE;2026-05-11;2026-08-07;9;6;Sí
+airtable_vri;dtd_proyectos_postulaciones;Streaming table (ingesta);Airtable VRI;Investigación y vinculación;STREAMING_TABLE;2026-05-11;2026-08-07;10;7;Sí
+airtable_vri;dtd_spinoff_organizaciones;Streaming table (ingesta);Airtable VRI;Investigación y vinculación;STREAMING_TABLE;2026-05-11;2026-08-07;6;3;Sí
+airtable_vri;dtd_spinoff_personas;Streaming table (ingesta);Airtable VRI;Investigación y vinculación;STREAMING_TABLE;2026-05-11;2026-08-07;6;3;Sí
+airtable_vri;dtd_spinoff_spinoffs_uc;Streaming table (ingesta);Airtable VRI;Investigación y vinculación;STREAMING_TABLE;2026-05-11;2026-08-07;11;7;Sí
+airtable_vri;event_log_644e2123_5877_44a5_ad55_8997083a5921;Tabla de datos;Airtable VRI;Investigación y vinculación;MANAGED;2026-04-14;2026-08-07;10;6;Sí
+airtable_vri;rcer_centros_y_estaciones_regionales_uc;Streaming table (ingesta);Airtable VRI;Investigación y vinculación;STREAMING_TABLE;2026-05-11;2026-08-07;6;3;Sí
+airtable_vri;rcer_roles_rcer;Streaming table (ingesta);Airtable VRI;Investigación y vinculación;STREAMING_TABLE;2026-05-11;2026-08-07;11;6;Sí
+airtable_vri;roles_rcer_manual_test;Prueba / temporal;Airtable VRI;Investigación y vinculación;MANAGED;2025-12-01;2026-11-11;8;5;No
+baninst1;govsdav;Tabla de datos;Banner (institucional);Estudiantes;MANAGED;2024-06-26;2026-12-09;36;33;Sí
+baninst1;stg_govsdav;Staging (stg_);Banner (institucional);Estudiantes;MANAGED;2024-06-26;2026-12-07;34;33;Por decidir
+banner_adap;inscrip_alter;Tabla de datos;Banner (ADAP);Estudiantes;MANAGED;2026-10-22;2026-12-09;21;5;Sí
+banner_uc;curric_continuidad_traspaso;Tabla de datos;Banner UC;Estudiantes;MANAGED;2024-07-19;2026-12-09;6;0;No
+banner_uc;r_sorlfos_alumno;Tabla de datos;Banner UC;Estudiantes;MANAGED;2024-06-24;2026-12-09;29;3;Sí
+banner_uc;r_sorlfos_alumno_test;Prueba / temporal;Banner UC;Estudiantes;MANAGED;2026-07-03;2026-11-11;26;24;No
+banner_uc;stg_curric_continuidad_traspaso;Staging (stg_);Banner UC;Estudiantes;MANAGED;2024-07-19;2026-08-30;4;0;No
+banner_uc;stg_r_sorlfos_alumno;Staging (stg_);Banner UC;Estudiantes;MANAGED;2024-06-24;2026-12-03;26;3;Por decidir
+buk;accounting;Tabla de datos;BUK;RRHH / funcionarios;MANAGED;2025-05-08;2026-12-03;16;6;Sí
+buk;areas_by_id;Tabla de datos;BUK;RRHH / funcionarios;MANAGED;2025-05-08;2026-12-08;17;11;Sí
+buk;companies;Tabla de datos;BUK;RRHH / funcionarios;MANAGED;2025-05-08;2026-12-08;14;10;Sí
+buk;costcenter;Tabla de datos;BUK;RRHH / funcionarios;MANAGED;2025-05-08;2026-12-08;8;2;Sí
+buk;current_job;Tabla de datos;BUK;RRHH / funcionarios;MANAGED;2025-05-08;2026-12-08;77;52;Sí
+buk;employees;Tabla de datos;BUK;RRHH / funcionarios;MANAGED;2024-08-07;2026-12-08;83;61;Sí
+buk;employees_family_responsabilities;Tabla de datos;BUK;RRHH / funcionarios;MANAGED;2025-05-19;2026-12-08;30;19;Sí
+buk;employees_job;Tabla de datos;BUK;RRHH / funcionarios;MANAGED;2025-05-08;2026-12-08;65;46;Sí
+buk;employees_jobs_by_id;Tabla de datos;BUK;RRHH / funcionarios;MANAGED;2024-06-26;2026-12-09;42;25;Sí
+buk;employees_pension_savings_by_id;Tabla de datos;BUK;RRHH / funcionarios;MANAGED;2025-05-08;2026-11-26;15;8;Sí
+buk;employees_plans_by_id;Tabla de datos;BUK;RRHH / funcionarios;MANAGED;2025-05-08;2026-12-07;25;10;Sí
+buk;items;Tabla de datos;BUK;RRHH / funcionarios;MANAGED;2025-05-08;2026-12-07;39;17;Sí
+buk;jobs_hires;Tabla de datos;BUK;RRHH / funcionarios;MANAGED;2025-05-08;2026-12-08;44;30;Sí
+buk;jobs_movements;Tabla de datos;BUK;RRHH / funcionarios;MANAGED;2025-05-08;2026-12-08;44;29;Sí
+buk;jobs_terminations;Tabla de datos;BUK;RRHH / funcionarios;MANAGED;2025-05-08;2026-12-08;44;29;Sí
+buk;ledgeraccount;Tabla de datos;BUK;RRHH / funcionarios;MANAGED;2025-05-08;2026-12-07;40;26;Sí
+buk;licence;Tabla de datos;BUK;RRHH / funcionarios;MANAGED;2025-05-08;2026-12-08;30;16;Sí
+buk;licence_types;Tabla de datos;BUK;RRHH / funcionarios;MANAGED;2025-05-08;2026-12-07;16;5;Sí
+buk;locations;Tabla de datos;BUK;RRHH / funcionarios;MANAGED;2025-05-08;2026-12-08;7;3;Sí
+buk;organization_areas;Tabla de datos;BUK;RRHH / funcionarios;MANAGED;2025-05-08;2026-12-03;17;10;Sí
+buk;organization_child_areas;Tabla de datos;BUK;RRHH / funcionarios;MANAGED;2025-05-08;2026-12-07;10;3;Sí
+buk;process;Tabla de datos;BUK;RRHH / funcionarios;MANAGED;2024-06-26;2026-11-30;14;6;Sí
+buk;process_periods;Tabla de datos;BUK;RRHH / funcionarios;MANAGED;2025-08-01;2026-12-08;11;3;Sí
+buk;roles;Tabla de datos;BUK;RRHH / funcionarios;MANAGED;2025-05-08;2026-12-07;16;7;Sí
+buk;stg_accounting;Staging (stg_);BUK;RRHH / funcionarios;MANAGED;2025-05-08;2026-08-31;12;6;Por decidir
+buk;stg_areas_by_id;Staging (stg_);BUK;RRHH / funcionarios;MANAGED;2025-05-08;2026-11-11;16;11;Por decidir
+buk;stg_companies;Staging (stg_);BUK;RRHH / funcionarios;MANAGED;2025-05-08;2026-11-11;13;10;Por decidir
+buk;stg_costcenter;Staging (stg_);BUK;RRHH / funcionarios;MANAGED;2025-05-08;2026-11-11;4;2;Por decidir
+buk;stg_current_job;Staging (stg_);BUK;RRHH / funcionarios;MANAGED;2025-05-08;2026-11-11;73;52;Por decidir
+buk;stg_decrees_dn_current;Staging (stg_);BUK;RRHH / funcionarios;MANAGED;2025-05-14;2026-11-11;38;37;Por decidir
+buk;stg_decrees_requests;Staging (stg_);BUK;RRHH / funcionarios;MANAGED;2024-07-10;2026-11-11;37;36;Por decidir
+buk;stg_employees;Staging (stg_);BUK;RRHH / funcionarios;MANAGED;2024-08-07;2026-12-07;79;61;Por decidir
+buk;stg_employees_family_responsabilities;Staging (stg_);BUK;RRHH / funcionarios;MANAGED;2025-05-19;2026-11-11;26;19;Por decidir
+buk;stg_employees_job;Staging (stg_);BUK;RRHH / funcionarios;MANAGED;2025-05-08;2026-11-11;61;46;Por decidir
+buk;stg_employees_jobs_by_id;Staging (stg_);BUK;RRHH / funcionarios;MANAGED;2025-05-08;2026-12-03;38;25;Por decidir
+buk;stg_employees_pension_savings_by_id;Staging (stg_);BUK;RRHH / funcionarios;MANAGED;2025-05-08;2026-11-11;11;8;Por decidir
+buk;stg_employees_plans_by_id;Staging (stg_);BUK;RRHH / funcionarios;MANAGED;2025-05-08;2026-11-11;21;10;Por decidir
+buk;stg_items;Staging (stg_);BUK;RRHH / funcionarios;MANAGED;2025-05-08;2026-11-11;35;17;Por decidir
+buk;stg_jobs_hires;Staging (stg_);BUK;RRHH / funcionarios;MANAGED;2025-05-08;2026-12-07;40;30;Por decidir
+buk;stg_jobs_movements;Staging (stg_);BUK;RRHH / funcionarios;MANAGED;2025-05-08;2026-11-11;40;29;Por decidir
+buk;stg_jobs_terminations;Staging (stg_);BUK;RRHH / funcionarios;MANAGED;2025-05-08;2026-11-11;40;29;Por decidir
+buk;stg_ledgeraccount;Staging (stg_);BUK;RRHH / funcionarios;MANAGED;2025-05-08;2026-12-03;36;26;Por decidir
+buk;stg_licence;Staging (stg_);BUK;RRHH / funcionarios;MANAGED;2025-05-08;2026-11-11;26;16;Por decidir
+buk;stg_licence_types;Staging (stg_);BUK;RRHH / funcionarios;MANAGED;2025-05-08;2026-11-11;12;5;Por decidir
+buk;stg_locations;Staging (stg_);BUK;RRHH / funcionarios;MANAGED;2025-05-08;2026-11-12;6;3;Por decidir
+buk;stg_organization_areas;Staging (stg_);BUK;RRHH / funcionarios;MANAGED;2025-05-08;2026-11-11;13;10;Por decidir
+buk;stg_organization_child_areas;Staging (stg_);BUK;RRHH / funcionarios;MANAGED;2025-05-08;2026-11-11;6;3;Por decidir
+buk;stg_process;Staging (stg_);BUK;RRHH / funcionarios;MANAGED;2024-06-26;2026-08-31;10;6;Por decidir
+buk;stg_process_periods;Staging (stg_);BUK;RRHH / funcionarios;MANAGED;2025-07-15;2026-11-12;7;3;Por decidir
+buk;stg_roles;Staging (stg_);BUK;RRHH / funcionarios;MANAGED;2025-05-08;2026-11-11;12;7;Por decidir
+buk;stg_substitutions;Staging (stg_);BUK;RRHH / funcionarios;MANAGED;2024-06-26;2026-11-12;6;2;Por decidir
+buk;stg_unions;Staging (stg_);BUK;RRHH / funcionarios;MANAGED;2025-05-08;2026-11-12;4;1;Por decidir
+buk;stg_vacation_definitions;Staging (stg_);BUK;RRHH / funcionarios;MANAGED;2025-05-08;2026-11-12;6;4;Por decidir
+buk;substitutions;Tabla de datos;BUK;RRHH / funcionarios;MANAGED;2024-06-26;2026-12-07;10;2;Sí
+buk;unions;Tabla de datos;BUK;RRHH / funcionarios;MANAGED;2025-05-08;2026-12-07;8;1;Sí
+buk;vacation_definitions;Tabla de datos;BUK;RRHH / funcionarios;MANAGED;2025-05-08;2026-12-03;10;4;Sí
+cddoc_plataforma;actividad_participante;Tabla de datos;CDDOC plataforma;Docencia;MANAGED;2026-09-04;2026-12-08;6;2;Sí
+cddoc_plataforma;actividades;Tabla de datos;CDDOC plataforma;Docencia;MANAGED;2026-09-04;2026-12-08;14;5;Sí
+cddoc_plataforma;asesorias_docentes;Tabla de datos;CDDOC plataforma;Docencia;MANAGED;2026-09-04;2026-12-08;16;6;Sí
+cddoc_plataforma;asesorias_ua;Tabla de datos;CDDOC plataforma;Docencia;MANAGED;2026-09-04;2026-12-08;16;10;Sí
+cddoc_plataforma;ayudante_talleronline;Tabla de datos;CDDOC plataforma;Docencia;MANAGED;2026-09-04;2026-12-08;6;2;Sí
+cddoc_plataforma;categorias_pred;Tabla de datos;CDDOC plataforma;Docencia;MANAGED;2026-09-04;2026-12-08;6;3;Sí
+cddoc_plataforma;convalidaciones_modulos;Tabla de datos;CDDOC plataforma;Docencia;MANAGED;2026-09-04;2026-12-08;10;4;Sí
+cddoc_plataforma;convalidaciones_talleronline;Tabla de datos;CDDOC plataforma;Docencia;MANAGED;2026-09-04;2026-12-08;9;3;Sí
+cddoc_plataforma;curso_as_docente;Tabla de datos;CDDOC plataforma;Docencia;MANAGED;2026-09-04;2026-12-08;5;1;Sí
+cddoc_plataforma;curso_as_socio;Tabla de datos;CDDOC plataforma;Docencia;MANAGED;2026-09-04;2026-12-08;6;2;Sí
+cddoc_plataforma;cursos_as;Tabla de datos;CDDOC plataforma;Docencia;MANAGED;2026-09-04;2026-12-08;16;7;Sí
+cddoc_plataforma;evaluador_versionpred;Tabla de datos;CDDOC plataforma;Docencia;MANAGED;2026-09-04;2026-12-08;5;1;Sí
+cddoc_plataforma;event_log_b83b8a58_9218_4af8_a5a0_a39818be2364;Tabla de datos;CDDOC plataforma;Docencia;MANAGED;2026-05-20;2026-10-02;10;6;Sí
+cddoc_plataforma;lab_actividad_participante;Tabla de datos;CDDOC plataforma;Docencia;MANAGED;2026-07-27;2026-11-11;6;5;Sí
+cddoc_plataforma;materiales_asesoria;Tabla de datos;CDDOC plataforma;Docencia;MANAGED;2026-09-04;2026-12-08;10;5;Sí
+cddoc_plataforma;modulos_ddu;Tabla de datos;CDDOC plataforma;Docencia;MANAGED;2026-09-04;2026-12-08;7;4;Sí
+cddoc_plataforma;participante_postulacionddu;Tabla de datos;CDDOC plataforma;Docencia;MANAGED;2026-09-04;2026-12-08;19;7;Sí
+cddoc_plataforma;participantes;Tabla de datos;CDDOC plataforma;Docencia;MANAGED;2026-09-04;2026-12-08;26;12;Sí
+cddoc_plataforma;postulaciones_ddu;Tabla de datos;CDDOC plataforma;Docencia;MANAGED;2026-09-04;2026-12-08;8;3;Sí
+cddoc_plataforma;postulante_pred;Tabla de datos;CDDOC plataforma;Docencia;MANAGED;2026-09-04;2026-12-08;7;2;Sí
+cddoc_plataforma;prestacion_proyecto;Tabla de datos;CDDOC plataforma;Docencia;MANAGED;2026-09-04;2026-12-08;5;1;Sí
+cddoc_plataforma;prestaciones;Tabla de datos;CDDOC plataforma;Docencia;MANAGED;2026-09-04;2026-12-08;13;6;Sí
+cddoc_plataforma;procesos_as;Tabla de datos;CDDOC plataforma;Docencia;MANAGED;2026-09-04;2026-12-08;9;2;Sí
+cddoc_plataforma;proyectos;Tabla de datos;CDDOC plataforma;Docencia;MANAGED;2026-09-04;2026-12-08;11;5;Sí
+cddoc_plataforma;sem_categorias;Tabla de datos;CDDOC plataforma;Docencia;MANAGED;2026-09-04;2026-12-08;6;3;Sí
+cddoc_plataforma;sem_participante_version;Tabla de datos;CDDOC plataforma;Docencia;MANAGED;2026-09-04;2026-12-08;5;1;Sí
+cddoc_plataforma;sem_ponente_version;Tabla de datos;CDDOC plataforma;Docencia;MANAGED;2026-09-04;2026-12-08;9;4;Sí
+cddoc_plataforma;sem_versiones;Tabla de datos;CDDOC plataforma;Docencia;MANAGED;2026-09-04;2026-12-08;10;4;Sí
+cddoc_plataforma;sesiones_asesorias;Tabla de datos;CDDOC plataforma;Docencia;MANAGED;2026-09-04;2026-12-08;11;4;Sí
+cddoc_plataforma;talleres;Tabla de datos;CDDOC plataforma;Docencia;MANAGED;2026-09-04;2026-12-08;9;4;Sí
+cddoc_plataforma;talleres_online;Tabla de datos;CDDOC plataforma;Docencia;MANAGED;2026-09-04;2026-12-08;10;5;Sí
+cddoc_plataforma;tallerto_tutor;Tabla de datos;CDDOC plataforma;Docencia;MANAGED;2026-09-04;2026-12-08;5;1;Sí
+cddoc_plataforma;tareas_ddu;Tabla de datos;CDDOC plataforma;Docencia;MANAGED;2026-09-04;2026-12-08;11;3;Sí
+cddoc_plataforma;test_bvi_categorias_pred;Prueba / temporal;CDDOC plataforma;Docencia;MANAGED;2026-07-24;2026-11-12;5;3;No
+cddoc_plataforma;versiones_modulo;Tabla de datos;CDDOC plataforma;Docencia;MANAGED;2026-09-04;2026-12-08;13;4;Sí
+cddoc_plataforma;versiones_pred;Tabla de datos;CDDOC plataforma;Docencia;MANAGED;2026-09-04;2026-12-08;7;2;Sí
+cddoc_plataforma;versionpred_ua;Tabla de datos;CDDOC plataforma;Docencia;MANAGED;2026-09-04;2026-12-08;5;1;Sí
+consultas_mstr_finan;lk_mes;Tabla de datos;MicroStrategy finanzas;Finanzas;MANAGED;2024-07-03;2026-12-09;17;14;Sí
+consultas_mstr_finan;lk_semestre;Tabla de datos;MicroStrategy finanzas;Finanzas;MANAGED;2024-07-03;2026-12-09;12;9;Sí
+consultas_mstr_finan;lk_trimestre;Tabla de datos;MicroStrategy finanzas;Finanzas;MANAGED;2024-07-03;2026-12-09;12;9;Sí
+consultas_mstr_finan;stg_lk_mes;Staging (stg_);MicroStrategy finanzas;Finanzas;MANAGED;2024-07-03;2026-08-22;15;14;Por decidir
+consultas_mstr_finan;stg_lk_semestre;Staging (stg_);MicroStrategy finanzas;Finanzas;MANAGED;2024-07-03;2026-08-22;10;9;Por decidir
+consultas_mstr_finan;stg_lk_trimestre;Staging (stg_);MicroStrategy finanzas;Finanzas;MANAGED;2024-07-03;2026-08-23;10;9;Por decidir
+contrato;tra_fondo_pensiones;Tabla de datos;Contratos;Gestión;MANAGED;2025-06-26;2026-09-19;2;2;Sí
+contrato;tra_plan_salud;Tabla de datos;Contratos;Gestión;MANAGED;2025-06-26;2026-11-16;2;2;Sí
+corporativo;ciudad;Tabla de datos;Corporativo;Transversal;MANAGED;2024-06-24;2026-12-09;10;3;Sí
+corporativo;excep_academico;Tabla de datos;Corporativo;Transversal;MANAGED;2024-06-24;2026-12-09;8;2;Sí
+corporativo;provincia;Tabla de datos;Corporativo;Transversal;MANAGED;2024-06-24;2026-12-09;6;1;Sí
+corporativo;stg_ciudad;Staging (stg_);Corporativo;Transversal;MANAGED;2024-06-24;2026-08-22;8;3;Por decidir
+corporativo;stg_excep_academico;Staging (stg_);Corporativo;Transversal;MANAGED;2024-06-24;2026-09-19;6;2;Por decidir
+corporativo;stg_provincia;Staging (stg_);Corporativo;Transversal;MANAGED;2024-06-24;2026-08-28;4;1;Por decidir
+dac__concursos;areas_ocde;Tabla de datos;DAC concursos (Airtable);Investigación;MANAGED;2026-09-01;2026-12-09;12;9;Sí
+dac__concursos;aux;Auxiliar;DAC concursos (Airtable);Investigación;MANAGED;2026-09-01;2026-12-09;8;5;Sí
+dac__concursos;concursos;Tabla de datos;DAC concursos (Airtable);Investigación;MANAGED;2026-09-01;2026-12-09;88;65;Sí
+dac__concursos;instrumentos;Tabla de datos;DAC concursos (Airtable);Investigación;MANAGED;2026-09-01;2026-12-09;40;30;Sí
+dac__concursos;personas;Tabla de datos;DAC concursos (Airtable);Investigación;MANAGED;2026-09-01;2026-12-09;75;55;Sí
+dac__concursos;postulaciones;Tabla de datos;DAC concursos (Airtable);Investigación;MANAGED;2026-09-01;2026-12-09;319;245;Sí
+dac__concursos;proyectos;Tabla de datos;DAC concursos (Airtable);Investigación;MANAGED;2026-09-01;2026-12-09;223;189;Sí
+dac__concursos;roles_por_proyecto;Tabla de datos;DAC concursos (Airtable);Investigación;MANAGED;2026-09-01;2026-12-09;15;11;Sí
+dac__concursos;stg_areas_ocde;Staging (stg_);DAC concursos (Airtable);Investigación;MANAGED;2025-07-03;2026-09-19;4;3;Por decidir
+dac__concursos;stg_aux;Staging (stg_);DAC concursos (Airtable);Investigación;MANAGED;2025-11-13;2026-09-20;4;3;Por decidir
+dac__concursos;stg_concursos;Staging (stg_);DAC concursos (Airtable);Investigación;MANAGED;2025-07-03;2026-11-16;4;2;Por decidir
+dac__concursos;stg_instrumentos;Staging (stg_);DAC concursos (Airtable);Investigación;MANAGED;2025-07-03;2026-11-16;5;4;Por decidir
+dac__concursos;stg_personas;Staging (stg_);DAC concursos (Airtable);Investigación;MANAGED;2025-11-12;2026-09-19;5;4;Por decidir
+dac__concursos;stg_postulaciones;Staging (stg_);DAC concursos (Airtable);Investigación;MANAGED;2025-11-12;2026-11-16;5;3;Por decidir
+dac__concursos;stg_proyectos;Staging (stg_);DAC concursos (Airtable);Investigación;MANAGED;2025-11-21;2026-11-16;20;15;Por decidir
+dac__concursos;stg_roles_por_proyecto;Staging (stg_);DAC concursos (Airtable);Investigación;MANAGED;2025-11-12;2026-09-20;6;2;Por decidir
+dase;asignacion_benef;Tabla de datos;DASE;Estudiantes;MANAGED;2026-10-22;2026-12-09;35;3;Sí
+dase;estado_proceso;Tabla de datos;DASE;Estudiantes;MANAGED;2026-10-22;2026-12-09;5;1;Sí
+dase;evaluacion_ficha;Tabla de datos;DASE;Estudiantes;MANAGED;2026-10-22;2026-12-09;35;2;Sí
+dase;ficha_socioecon;Tabla de datos;DASE;Estudiantes;MANAGED;2026-10-22;2026-12-09;72;19;Sí
+decretos;decrees_dn_current;Tabla de datos;Decretos;Gestión académica;MANAGED;2026-10-27;2026-12-07;39;37;Sí
+decretos;decrees_requests;Tabla de datos;Decretos;Gestión académica;MANAGED;2026-10-27;2026-12-09;39;37;Sí
+decretos;stg_decrees_dn_current;Staging (stg_);Decretos;Gestión académica;MANAGED;2026-07-22;2026-12-03;38;37;Por decidir
+decretos;stg_decrees_requests;Staging (stg_);Decretos;Gestión académica;MANAGED;2026-07-22;2026-12-07;38;37;Por decidir
+dinv__subinter__gesti_n_de_proyectos_internacionales;aux;Auxiliar;DINV subvenciones internacionales;Investigación;MANAGED;2026-09-01;2026-12-09;29;17;Sí
+dinv__subinter__gesti_n_de_proyectos_internacionales;categorias;Tabla de datos;DINV subvenciones internacionales;Investigación;MANAGED;2026-09-01;2026-12-09;16;13;Sí
+dinv__subinter__gesti_n_de_proyectos_internacionales;consolidado;Tabla de datos;DINV subvenciones internacionales;Investigación;MANAGED;2026-09-01;2026-12-09;251;172;Sí
+dinv__subinter__gesti_n_de_proyectos_internacionales;instrumentos;Tabla de datos;DINV subvenciones internacionales;Investigación;MANAGED;2026-09-01;2026-12-09;18;14;Sí
+dinv__subinter__gesti_n_de_proyectos_internacionales;organizaciones;Tabla de datos;DINV subvenciones internacionales;Investigación;MANAGED;2026-09-01;2026-12-09;81;65;Sí
+dinv__subinter__gesti_n_de_proyectos_internacionales;personas;Tabla de datos;DINV subvenciones internacionales;Investigación;MANAGED;2026-09-01;2026-12-09;85;70;Sí
+dinv__subinter__gesti_n_de_proyectos_internacionales;roles;Tabla de datos;DINV subvenciones internacionales;Investigación;MANAGED;2026-09-01;2026-12-09;74;59;Sí
+dinv__subinter__gesti_n_de_proyectos_internacionales;stg_aux;Staging (stg_);DINV subvenciones internacionales;Investigación;MANAGED;2025-11-12;2026-10-21;4;3;Por decidir
+dinv__subinter__gesti_n_de_proyectos_internacionales;stg_categorias;Staging (stg_);DINV subvenciones internacionales;Investigación;MANAGED;2025-11-13;2026-08-31;3;2;Por decidir
+dinv__subinter__gesti_n_de_proyectos_internacionales;stg_consolidado;Staging (stg_);DINV subvenciones internacionales;Investigación;MANAGED;2025-11-13;2026-11-16;35;19;Por decidir
+dinv__subinter__gesti_n_de_proyectos_internacionales;stg_instrumentos;Staging (stg_);DINV subvenciones internacionales;Investigación;MANAGED;2025-07-03;2026-10-26;3;2;Por decidir
+dinv__subinter__gesti_n_de_proyectos_internacionales;stg_organizaciones;Staging (stg_);DINV subvenciones internacionales;Investigación;MANAGED;2025-11-12;2026-10-20;5;4;Por decidir
+dinv__subinter__gesti_n_de_proyectos_internacionales;stg_personas;Staging (stg_);DINV subvenciones internacionales;Investigación;MANAGED;2025-07-03;2026-08-31;4;3;Por decidir
+dinv__subinter__gesti_n_de_proyectos_internacionales;stg_roles;Staging (stg_);DINV subvenciones internacionales;Investigación;MANAGED;2025-11-12;2026-09-19;5;4;Por decidir
+dinv__subinter__gesti_n_de_proyectos_internacionales;tipo_de_cambio;Tabla de datos;DINV subvenciones internacionales;Investigación;MANAGED;2026-09-23;2026-12-09;15;10;Sí
+dinv__subnac__gestion;instrumento;Tabla de datos;DINV subvenciones nacionales;Investigación;MANAGED;2026-11-02;2026-12-09;18;14;Sí
+dinv__subnac__gestion;organizaciones;Tabla de datos;DINV subvenciones nacionales;Investigación;MANAGED;2026-09-01;2026-12-09;39;32;Sí
+dinv__subnac__gestion;postulaciones_proyectos;Tabla de datos;DINV subvenciones nacionales;Investigación;MANAGED;2026-09-01;2026-12-09;223;138;Sí
+dinv__subnac__gestion;roles;Tabla de datos;DINV subvenciones nacionales;Investigación;MANAGED;2026-09-01;2026-12-09;83;70;Sí
+dinv__subnac__gestion;stg_organizaciones;Staging (stg_);DINV subvenciones nacionales;Investigación;MANAGED;2025-07-03;2026-09-19;3;2;Por decidir
+dinv__subnac__gestion;stg_postulaciones_proyectos;Staging (stg_);DINV subvenciones nacionales;Investigación;MANAGED;2025-11-13;2026-11-16;32;16;Por decidir
+dinv__subnac__gestion;stg_roles;Staging (stg_);DINV subvenciones nacionales;Investigación;MANAGED;2025-11-12;2026-11-30;9;4;Por decidir
+dtd__licencias;licencias;Tabla de datos;DTD licencias;Transferencia tecnológica;MANAGED;2026-09-01;2026-12-09;112;83;Sí
+dtd__licencias;organizaciones;Tabla de datos;DTD licencias;Transferencia tecnológica;MANAGED;2026-09-01;2026-12-09;37;29;Sí
+dtd__licencias;personas;Tabla de datos;DTD licencias;Transferencia tecnológica;MANAGED;2026-09-01;2026-12-09;38;33;Sí
+dtd__licencias;stg_licencias;Staging (stg_);DTD licencias;Transferencia tecnológica;MANAGED;2025-09-08;2026-11-16;19;7;Por decidir
+dtd__licencias;stg_organizaciones;Staging (stg_);DTD licencias;Transferencia tecnológica;MANAGED;2025-07-03;2026-09-20;5;4;Por decidir
+dtd__licencias;stg_personas;Staging (stg_);DTD licencias;Transferencia tecnológica;MANAGED;2025-08-19;2026-09-18;3;2;Por decidir
+dtd__patentes;patentes;Tabla de datos;DTD patentes;Transferencia tecnológica;MANAGED;2026-09-01;2026-12-09;182;144;Sí
+dtd__patentes;personas;Tabla de datos;DTD patentes;Transferencia tecnológica;MANAGED;2026-09-01;2026-12-08;86;74;Sí
+dtd__patentes;registros_ddaa;Tabla de datos;DTD patentes;Transferencia tecnológica;MANAGED;2026-09-01;2026-12-09;74;67;Sí
+dtd__patentes;secretos_comerciales;Tabla de datos;DTD patentes;Transferencia tecnológica;MANAGED;2026-09-01;2026-12-09;32;27;Sí
+dtd__patentes;stg_patentes;Staging (stg_);DTD patentes;Transferencia tecnológica;MANAGED;2025-07-23;2026-09-19;18;11;Por decidir
+dtd__patentes;stg_personas;Staging (stg_);DTD patentes;Transferencia tecnológica;MANAGED;2025-07-03;2026-09-18;3;2;Por decidir
+dtd__patentes;stg_registros_ddaa;Staging (stg_);DTD patentes;Transferencia tecnológica;MANAGED;2025-10-27;2026-08-31;11;8;Por decidir
+dtd__patentes;stg_secretos_comerciales;Staging (stg_);DTD patentes;Transferencia tecnológica;MANAGED;2025-10-29;2026-09-19;5;2;Por decidir
+dtd__patentes;stg_variedades_vegetales_uc;Staging (stg_);DTD patentes;Transferencia tecnológica;MANAGED;2026-08-24;2026-09-20;12;8;Por decidir
+dtd__patentes;variedades_vegetales_uc;Tabla de datos;DTD patentes;Transferencia tecnológica;MANAGED;2026-09-01;2026-12-01;69;55;Sí
+dtd__proyectos;adjudicados;Tabla de datos;DTD proyectos;Transferencia tecnológica;MANAGED;2026-09-01;2026-12-09;246;155;Sí
+dtd__proyectos;instrumento;Tabla de datos;DTD proyectos;Transferencia tecnológica;MANAGED;2026-11-02;2026-12-09;14;6;Sí
+dtd__proyectos;investigadores_por_proyecto;Tabla de datos;DTD proyectos;Transferencia tecnológica;MANAGED;2026-09-01;2026-12-09;44;35;Sí
+dtd__proyectos;organizaciones;Tabla de datos;DTD proyectos;Transferencia tecnológica;MANAGED;2026-09-01;2026-12-09;80;71;Sí
+dtd__proyectos;personas;Tabla de datos;DTD proyectos;Transferencia tecnológica;MANAGED;2026-09-01;2026-12-09;72;66;Sí
+dtd__proyectos;postulaciones;Tabla de datos;DTD proyectos;Transferencia tecnológica;MANAGED;2026-09-01;2026-12-09;142;108;Sí
+dtd__proyectos;stg_adjudicados;Staging (stg_);DTD proyectos;Transferencia tecnológica;MANAGED;2025-11-12;2026-11-16;28;20;Por decidir
+dtd__proyectos;stg_investigadores_por_proyecto;Staging (stg_);DTD proyectos;Transferencia tecnológica;MANAGED;2025-07-03;2026-09-18;7;4;Por decidir
+dtd__proyectos;stg_organizaciones;Staging (stg_);DTD proyectos;Transferencia tecnológica;MANAGED;2025-07-10;2026-09-20;3;2;Por decidir
+dtd__proyectos;stg_personas;Staging (stg_);DTD proyectos;Transferencia tecnológica;MANAGED;2025-11-12;2026-09-18;6;4;Por decidir
+dtd__proyectos;stg_postulaciones;Staging (stg_);DTD proyectos;Transferencia tecnológica;MANAGED;2025-11-12;2026-11-16;7;5;Por decidir
+dtd__spinoff;organizaciones;Tabla de datos;DTD spin-off;Transferencia tecnológica;MANAGED;2026-09-01;2026-12-09;51;47;Sí
+dtd__spinoff;personas;Tabla de datos;DTD spin-off;Transferencia tecnológica;MANAGED;2026-09-01;2026-12-09;36;32;Sí
+dtd__spinoff;spinoffs_uc;Tabla de datos;DTD spin-off;Transferencia tecnológica;MANAGED;2026-09-01;2026-12-09;60;50;Sí
+dtd__spinoff;stg_organizaciones;Staging (stg_);DTD spin-off;Transferencia tecnológica;MANAGED;2025-07-03;2026-09-20;3;2;Por decidir
+dtd__spinoff;stg_personas;Staging (stg_);DTD spin-off;Transferencia tecnológica;MANAGED;2025-10-06;2026-09-19;3;2;Por decidir
+dtd__spinoff;stg_spinoffs_uc;Staging (stg_);DTD spin-off;Transferencia tecnológica;MANAGED;2025-10-08;2026-09-19;8;4;Por decidir
+estudiantes;vw_tmp_b;Prueba / temporal;Estudiantes (modelado Banner/Saturn);Estudiantes;MANAGED;2024-07-24;2026-09-11;29;16;No
+estudiantes;vw_tmp_b2;Prueba / temporal;Estudiantes (modelado Banner/Saturn);Estudiantes;MANAGED;2024-07-24;2026-11-03;29;16;No
+estudiantes;vw_tmp_carrera;Prueba / temporal;Estudiantes (modelado Banner/Saturn);Estudiantes;MANAGED;2024-07-18;2026-11-03;3;2;No
+estudiantes;vw_tmp_codcar;Prueba / temporal;Estudiantes (modelado Banner/Saturn);Estudiantes;MANAGED;2024-07-19;2026-11-03;4;4;No
+estudiantes;vw_tmp_cout;Prueba / temporal;Estudiantes (modelado Banner/Saturn);Estudiantes;MANAGED;2024-07-24;2026-11-03;45;25;No
+estudiantes;vw_tmp_cta;Prueba / temporal;Estudiantes (modelado Banner/Saturn);Estudiantes;MANAGED;2024-07-24;2026-11-03;4;1;No
+estudiantes;vw_tmp_curric_continuidad_traspaso_vig;Prueba / temporal;Estudiantes (modelado Banner/Saturn);Estudiantes;MANAGED;2024-07-23;2026-07-28;6;0;No
+estudiantes;vw_tmp_govsdav_vig;Prueba / temporal;Estudiantes (modelado Banner/Saturn);Estudiantes;MANAGED;2024-07-23;2026-07-28;36;33;No
+estudiantes;vw_tmp_gtvsdax_vig;Prueba / temporal;Estudiantes (modelado Banner/Saturn);Estudiantes;MANAGED;2024-07-23;2026-07-28;12;7;No
+estudiantes;vw_tmp_info_curriculum;Prueba / temporal;Estudiantes (modelado Banner/Saturn);Estudiantes;MANAGED;2024-07-23;2026-11-03;43;24;No
+estudiantes;vw_tmp_p;Prueba / temporal;Estudiantes (modelado Banner/Saturn);Estudiantes;MANAGED;2024-07-24;2026-12-07;5;0;No
+estudiantes;vw_tmp_periodo_siguiente;Prueba / temporal;Estudiantes (modelado Banner/Saturn);Estudiantes;MANAGED;2025-04-03;2026-09-01;1;1;No
+estudiantes;vw_tmp_periodo_vigente;Prueba / temporal;Estudiantes (modelado Banner/Saturn);Estudiantes;MANAGED;2025-04-03;2026-11-04;1;1;No
+estudiantes;vw_tmp_persona;Prueba / temporal;Estudiantes (modelado Banner/Saturn);Estudiantes;MANAGED;2024-07-23;2026-11-03;11;9;No
+estudiantes;vw_tmp_r_sorlfos_alumno_vig;Prueba / temporal;Estudiantes (modelado Banner/Saturn);Estudiantes;MANAGED;2024-07-23;2026-07-28;28;3;No
+estudiantes;vw_tmp_s;Prueba / temporal;Estudiantes (modelado Banner/Saturn);Estudiantes;MANAGED;2024-07-19;2026-09-30;2;2;No
+estudiantes;vw_tmp_sfrstcr_vig;Prueba / temporal;Estudiantes (modelado Banner/Saturn);Estudiantes;MANAGED;2024-07-23;2026-07-28;61;40;No
+estudiantes;vw_tmp_sgbstdn;Prueba / temporal;Estudiantes (modelado Banner/Saturn);Estudiantes;MANAGED;2024-07-23;2026-11-16;113;98;No
+estudiantes;vw_tmp_sgbstdn_vig;Prueba / temporal;Estudiantes (modelado Banner/Saturn);Estudiantes;MANAGED;2024-07-23;2026-07-28;113;98;No
+estudiantes;vw_tmp_shrdgmr_vig;Prueba / temporal;Estudiantes (modelado Banner/Saturn);Estudiantes;MANAGED;2024-07-23;2026-12-03;81;60;No
+estudiantes;vw_tmp_sorlcur_vig;Prueba / temporal;Estudiantes (modelado Banner/Saturn);Estudiantes;MANAGED;2024-07-23;2026-07-28;43;24;No
+estudiantes;vw_tmp_sorlfos_vig;Prueba / temporal;Estudiantes (modelado Banner/Saturn);Estudiantes;MANAGED;2024-07-23;2026-07-28;28;15;No
+estudiantes;vw_tmp_spbpers_vig;Prueba / temporal;Estudiantes (modelado Banner/Saturn);Estudiantes;MANAGED;2024-07-23;2026-07-28;50;45;No
+estudiantes;vw_tmp_spriden_vig;Prueba / temporal;Estudiantes (modelado Banner/Saturn);Estudiantes;MANAGED;2024-07-23;2026-12-03;24;18;No
+estudiantes;vw_tmp_stvcoll_vig;Prueba / temporal;Estudiantes (modelado Banner/Saturn);Estudiantes;MANAGED;2024-07-23;2026-07-28;19;13;No
+estudiantes;vw_tmp_stvcsts_vig;Prueba / temporal;Estudiantes (modelado Banner/Saturn);Estudiantes;MANAGED;2024-07-23;2026-07-28;12;6;No
+estudiantes;vw_tmp_stvdegs_vig;Prueba / temporal;Estudiantes (modelado Banner/Saturn);Estudiantes;MANAGED;2024-07-23;2026-07-28;16;9;No
+estudiantes;vw_tmp_stvlevl_vig;Prueba / temporal;Estudiantes (modelado Banner/Saturn);Estudiantes;MANAGED;2024-07-23;2026-07-28;11;7;No
+estudiantes;vw_tmp_stvrate_vig;Prueba / temporal;Estudiantes (modelado Banner/Saturn);Estudiantes;MANAGED;2024-07-24;2026-07-28;11;5;No
+estudiantes;vw_tmp_tabla_completa;Prueba / temporal;Estudiantes (modelado Banner/Saturn);Estudiantes;MANAGED;2024-07-23;2026-11-03;8;3;No
+estudiantes;vw_tmp_tabla_completa_cc;Prueba / temporal;Estudiantes (modelado Banner/Saturn);Estudiantes;MANAGED;2024-07-23;2026-11-03;8;3;No
+estudiantes;vw_tmp_titulo_grado;Prueba / temporal;Estudiantes (modelado Banner/Saturn);Estudiantes;MANAGED;2024-07-18;2026-11-03;4;3;No
+estudiantes;vw_tmp_vigentes;Prueba / temporal;Estudiantes (modelado Banner/Saturn);Estudiantes;MANAGED;2024-07-24;2026-07-28;26;5;No
+export_process;log_ejecuciones;Control técnico;Procesos de exportación;Técnico;MANAGED;2025-10-03;2026-07-27;11;4;No
+export_process;orquestador;Control técnico;Procesos de exportación;Técnico;MANAGED;2025-10-03;2026-07-28;8;6;No
+general;gobintl;Tabla de datos;General;Transversal;MANAGED;2024-06-24;2026-12-09;27;20;Sí
+general;goremal;Tabla de datos;General;Transversal;MANAGED;2024-06-24;2026-12-09;13;8;Sí
+general;gorsdav;Tabla de datos;General;Transversal;MANAGED;2024-06-26;2026-12-09;11;8;Sí
+general;gtvdicd;Tabla de datos;General;Transversal;MANAGED;2024-06-24;2026-12-09;10;5;Sí
+general;gtvinsm;Tabla de datos;General;Transversal;MANAGED;2024-06-24;2026-12-09;8;4;Sí
+general;gtvsdax;Tabla de datos;General;Transversal;MANAGED;2024-06-24;2026-12-09;16;11;Sí
+general;stg_gobintl;Staging (stg_);General;Transversal;MANAGED;2024-06-24;2026-11-11;25;20;Por decidir
+general;stg_goremal;Staging (stg_);General;Transversal;MANAGED;2024-06-24;2026-12-07;11;8;Por decidir
+general;stg_gorsdav;Staging (stg_);General;Transversal;MANAGED;2024-06-26;2026-12-03;9;8;Por decidir
+general;stg_gtvdicd;Staging (stg_);General;Transversal;MANAGED;2024-06-24;2026-11-12;4;1;Por decidir
+general;stg_gtvinsm;Staging (stg_);General;Transversal;MANAGED;2024-06-24;2026-11-12;6;4;Por decidir
+general;stg_gtvsdax;Staging (stg_);General;Transversal;MANAGED;2024-06-24;2026-11-11;10;7;Por decidir
+histacademico;categoria_grado_academico;Tabla de datos;Histórico académico;Estudiantes;MANAGED;2024-06-26;2026-12-09;5;1;Sí
+histacademico;estudio_academico;Tabla de datos;Histórico académico;Estudiantes;MANAGED;2024-06-24;2026-12-09;17;7;Sí
+histacademico;grado_academico;Tabla de datos;Histórico académico;Estudiantes;MANAGED;2024-06-24;2026-12-09;13;5;Sí
+histacademico;idiom;Tabla de datos;Histórico académico;Estudiantes;MANAGED;2024-06-24;2026-12-09;5;1;Sí
+histacademico;idiom_academico;Tabla de datos;Histórico académico;Estudiantes;MANAGED;2024-06-24;2026-12-09;8;1;Sí
+histacademico;institucion_investig;Tabla de datos;Histórico académico;Estudiantes;MANAGED;2024-06-24;2026-12-09;6;1;Sí
+histacademico;nivel_idiom;Tabla de datos;Histórico académico;Estudiantes;MANAGED;2024-06-24;2026-12-09;5;1;Sí
+histacademico;otro_dato_ha;Tabla de datos;Histórico académico;Estudiantes;MANAGED;2024-06-24;2026-12-09;10;7;Sí
+histacademico;premio_academico;Tabla de datos;Histórico académico;Estudiantes;MANAGED;2024-06-24;2026-12-09;13;3;Sí
+histacademico;stg_categoria_grado_academico;Staging (stg_);Histórico académico;Estudiantes;MANAGED;2024-06-26;2026-08-29;3;1;Por decidir
+histacademico;stg_estudio_academico;Staging (stg_);Histórico académico;Estudiantes;MANAGED;2024-06-24;2026-09-20;15;7;Por decidir
+histacademico;stg_grado_academico;Staging (stg_);Histórico académico;Estudiantes;MANAGED;2024-06-24;2026-09-19;11;5;Por decidir
+histacademico;stg_idiom;Staging (stg_);Histórico académico;Estudiantes;MANAGED;2024-06-24;2026-08-23;3;1;Por decidir
+histacademico;stg_idiom_academico;Staging (stg_);Histórico académico;Estudiantes;MANAGED;2024-06-24;2026-08-22;6;1;Por decidir
+histacademico;stg_institucion_investig;Staging (stg_);Histórico académico;Estudiantes;MANAGED;2024-06-24;2026-08-30;4;1;Por decidir
+histacademico;stg_nivel_idiom;Staging (stg_);Histórico académico;Estudiantes;MANAGED;2024-06-24;2026-08-22;3;1;Por decidir
+histacademico;stg_otro_dato_ha;Staging (stg_);Histórico académico;Estudiantes;MANAGED;2024-06-24;2026-09-19;8;7;Por decidir
+histacademico;stg_premio_academico;Staging (stg_);Histórico académico;Estudiantes;MANAGED;2024-06-24;2026-09-20;11;3;Por decidir
+histacademico;stg_tipo_grado_academico;Staging (stg_);Histórico académico;Estudiantes;MANAGED;2024-06-24;2026-08-29;5;1;Por decidir
+histacademico;tipo_grado_academico;Tabla de datos;Histórico académico;Estudiantes;MANAGED;2024-06-24;2026-12-09;7;1;Sí
+iam;email_ldap;Tabla de datos;IAM;Seguridad / identidad;MANAGED;2025-10-07;2026-11-26;13;5;Sí
+iam;stg_email_ldap;Staging (stg_);IAM;Seguridad / identidad;MANAGED;2025-10-07;2026-12-07;9;5;Por decidir
+lista_transversal;paises_cod;Tabla de datos;Listas transversales;Transversal;MANAGED;2025-06-26;2026-09-01;2;2;Sí
+lista_transversal;tra_ciudad;Tabla de datos;Listas transversales;Transversal;MANAGED;2025-06-26;2026-11-19;2;2;Sí
+lista_transversal;tra_comuna;Tabla de datos;Listas transversales;Transversal;MANAGED;2025-06-26;2026-11-19;2;2;Sí
+lista_transversal;tra_estado_civil;Tabla de datos;Listas transversales;Transversal;MANAGED;2025-06-26;2026-11-30;2;2;Sí
+lista_transversal;tra_nacionalidad;Tabla de datos;Listas transversales;Transversal;MANAGED;2025-06-30;2026-11-19;2;2;Sí
+lista_transversal;tra_paises;Tabla de datos;Listas transversales;Transversal;MANAGED;2025-06-26;2026-11-19;2;2;Sí
+lista_transversal;tra_region;Tabla de datos;Listas transversales;Transversal;MANAGED;2025-06-26;2026-12-07;2;2;Sí
+odsmgr;ficha_academ_reportes;Tabla de datos;ODS manager;Técnico;MANAGED;2026-10-22;2026-12-09;29;14;Sí
+portafolio;activity_fields;Tabla de datos;Portafolio Académico;Académicos;MANAGED;2026-09-04;2026-11-26;25;6;Sí
+portafolio;activity_fields_namespaces;Tabla de datos;Portafolio Académico;Académicos;MANAGED;2026-09-04;2026-11-27;8;0;No
+portafolio;activity_groups;Tabla de datos;Portafolio Académico;Académicos;MANAGED;2026-09-04;2026-11-26;15;5;Sí
+portafolio;activity_instance_field_values;Tabla de datos;Portafolio Académico;Académicos;MANAGED;2026-09-04;2026-12-07;7;1;Sí
+portafolio;activity_instances;Tabla de datos;Portafolio Académico;Académicos;MANAGED;2026-09-04;2026-11-26;15;4;Sí
+portafolio;activity_kinds;Tabla de datos;Portafolio Académico;Académicos;MANAGED;2026-09-04;2026-12-01;12;3;Sí
+portafolio;activity_templates;Tabla de datos;Portafolio Académico;Académicos;MANAGED;2026-09-04;2026-11-26;21;4;Sí
+portafolio;choice_rels;Tabla de datos;Portafolio Académico;Académicos;MANAGED;2026-09-04;2026-12-07;9;0;No
+portafolio;choices;Tabla de datos;Portafolio Académico;Académicos;MANAGED;2026-09-04;2026-12-01;14;3;Sí
+portafolio;fields;Tabla de datos;Portafolio Académico;Académicos;MANAGED;2026-09-04;2026-11-27;9;3;Sí
+portafolio;namespaces;Tabla de datos;Portafolio Académico;Académicos;MANAGED;2026-09-04;2026-11-28;8;1;Sí
+portafolio;stg_activity_fields;Staging (stg_);Portafolio Académico;Académicos;MANAGED;2025-01-28;2026-11-11;21;6;Por decidir
+portafolio;stg_activity_fields_namespaces;Staging (stg_);Portafolio Académico;Académicos;MANAGED;2026-07-09;2026-09-20;6;0;No
+portafolio;stg_activity_groups;Staging (stg_);Portafolio Académico;Académicos;MANAGED;2026-07-09;2026-11-11;13;5;Por decidir
+portafolio;stg_activity_instance_field_values;Staging (stg_);Portafolio Académico;Académicos;MANAGED;2025-01-28;2026-12-07;5;1;Por decidir
+portafolio;stg_activity_instances;Staging (stg_);Portafolio Académico;Académicos;MANAGED;2026-03-24;2026-11-11;13;4;Por decidir
+portafolio;stg_activity_kinds;Staging (stg_);Portafolio Académico;Académicos;MANAGED;2026-07-09;2026-11-11;10;3;Por decidir
+portafolio;stg_activity_templates;Staging (stg_);Portafolio Académico;Académicos;MANAGED;2025-01-28;2026-11-11;17;4;Por decidir
+portafolio;stg_choice_rels;Staging (stg_);Portafolio Académico;Académicos;MANAGED;2026-07-09;2026-09-19;7;0;No
+portafolio;stg_choices;Staging (stg_);Portafolio Académico;Académicos;MANAGED;2025-01-09;2026-11-11;11;3;Por decidir
+portafolio;stg_fields;Staging (stg_);Portafolio Académico;Académicos;MANAGED;2025-01-28;2026-11-11;5;3;Por decidir
+portafolio;stg_namespaces;Staging (stg_);Portafolio Académico;Académicos;MANAGED;2026-07-09;2026-11-11;6;1;Por decidir
+portafolio;stg_user_activity_rels;Staging (stg_);Portafolio Académico;Académicos;MANAGED;2025-01-28;2026-11-11;6;0;No
+portafolio;stg_users;Staging (stg_);Portafolio Académico;Académicos;MANAGED;2025-01-28;2026-11-11;5;2;Por decidir
+portafolio;user_activity_rels;Tabla de datos;Portafolio Académico;Académicos;MANAGED;2026-09-04;2026-12-01;10;0;No
+portafolio;users;Tabla de datos;Portafolio Académico;Académicos;MANAGED;2026-09-04;2026-11-26;9;2;Sí
+rai;institucion;Tabla de datos;RAI;Por confirmar;MANAGED;2024-06-26;2026-07-29;12;4;Sí
+rai;rai_institucion;Tabla de datos;RAI;Por confirmar;MANAGED;2024-06-24;2026-12-09;12;4;Sí
+rai;stg_institucion;Staging (stg_);RAI;Por confirmar;MANAGED;2024-06-24;2026-08-29;10;4;Por decidir
+rcer;centros_y_estaciones_regionales_uc;Tabla de datos;RCER;Por confirmar;MANAGED;2026-09-01;2026-12-09;52;43;Sí
+rcer;roles_rcer;Tabla de datos;RCER;Por confirmar;MANAGED;2026-09-01;2026-12-09;26;15;Sí
+rcer;stg_centros_y_estaciones_regionales_uc;Staging (stg_);RCER;Por confirmar;MANAGED;2025-07-23;2026-12-03;3;2;Por decidir
+rcer;stg_roles_rcer;Staging (stg_);RCER;Por confirmar;MANAGED;2025-07-03;2026-12-02;7;4;Por decidir
+regacad;colegio;Tabla de datos;Registro académico;Estudiantes;MANAGED;2024-06-24;2026-12-09;31;20;Sí
+regacad;ficha_alumno;Tabla de datos;Registro académico;Estudiantes;MANAGED;2024-11-21;2026-12-09;41;11;Sí
+regacad;pers_rol;Tabla de datos;Registro académico;Estudiantes;MANAGED;2024-06-24;2026-12-09;14;3;Sí
+regacad;stg_colegio;Staging (stg_);Registro académico;Estudiantes;MANAGED;2024-06-24;2026-09-19;29;20;Por decidir
+regacad;stg_ficha_alumno;Staging (stg_);Registro académico;Estudiantes;MANAGED;2024-11-21;2026-09-16;39;11;Por decidir
+regacad;stg_pers_rol;Staging (stg_);Registro académico;Estudiantes;MANAGED;2024-06-24;2026-11-30;12;3;Por decidir
+rplc_gob_datos;ps_action_tbl;Tabla de datos;Réplica gobierno de datos;Por confirmar;MANAGED;2025-06-06;2026-12-09;12;7;Sí
+rplc_gob_datos;ps_actn_reason_tbl;Tabla de datos;Réplica gobierno de datos;Por confirmar;MANAGED;2025-06-06;2026-12-09;13;8;Sí
+rplc_gob_datos;ps_address_typ_lng;Tabla de datos;Réplica gobierno de datos;Por confirmar;MANAGED;2025-06-06;2026-12-09;7;4;Sí
+rplc_gob_datos;ps_addresses;Tabla de datos;Réplica gobierno de datos;Por confirmar;MANAGED;2024-07-04;2026-12-09;31;28;Sí
+rplc_gob_datos;ps_adp_officer_cd;Tabla de datos;Réplica gobierno de datos;Por confirmar;MANAGED;2025-06-06;2026-12-09;6;3;Sí
+rplc_gob_datos;ps_country_tbl;Tabla de datos;Réplica gobierno de datos;Por confirmar;MANAGED;2024-07-04;2026-12-09;11;8;Sí
+rplc_gob_datos;ps_cus_acue_nc_tbl;Tabla de datos;Réplica gobierno de datos;Por confirmar;MANAGED;2025-06-06;2026-12-09;11;5;Sí
+rplc_gob_datos;ps_cus_inf_gob_tbl;Tabla de datos;Réplica gobierno de datos;Por confirmar;MANAGED;2025-06-06;2026-12-07;25;14;Sí
+rplc_gob_datos;ps_cus_ncompar_tbl;Tabla de datos;Réplica gobierno de datos;Por confirmar;MANAGED;2025-06-06;2026-12-09;7;4;Sí
+rplc_gob_datos;ps_cus_sol_apr_tbl;Tabla de datos;Réplica gobierno de datos;Por confirmar;MANAGED;2024-07-04;2026-12-09;26;23;Sí
+rplc_gob_datos;ps_cus_tip_nom_tbl;Tabla de datos;Réplica gobierno de datos;Por confirmar;MANAGED;2024-07-04;2026-12-09;10;7;Sí
+rplc_gob_datos;ps_cus_uni_aca_tbl;Tabla de datos;Réplica gobierno de datos;Por confirmar;MANAGED;2024-07-04;2026-12-09;8;5;Sí
+rplc_gob_datos;ps_cus_unid_nc_tbl;Tabla de datos;Réplica gobierno de datos;Por confirmar;MANAGED;2025-06-06;2026-12-09;9;4;Sí
+rplc_gob_datos;ps_dept_tbl;Tabla de datos;Réplica gobierno de datos;Por confirmar;MANAGED;2024-07-04;2026-12-09;56;53;Sí
+rplc_gob_datos;ps_eg_rank_tbl;Tabla de datos;Réplica gobierno de datos;Por confirmar;MANAGED;2024-07-04;2026-12-09;16;13;Sí
+rplc_gob_datos;ps_empl_class_tbl;Tabla de datos;Réplica gobierno de datos;Por confirmar;MANAGED;2025-06-06;2026-12-09;10;6;Sí
+rplc_gob_datos;ps_estab_tbl;Tabla de datos;Réplica gobierno de datos;Por confirmar;MANAGED;2024-07-04;2026-12-09;41;38;Sí
+rplc_gob_datos;ps_high_educlvl_vw;Tabla de datos;Réplica gobierno de datos;Por confirmar;MANAGED;2024-07-04;2026-12-09;9;6;Sí
+rplc_gob_datos;ps_hr_labor_agrmnt;Tabla de datos;Réplica gobierno de datos;Por confirmar;MANAGED;2024-07-04;2026-12-09;22;19;Sí
+rplc_gob_datos;ps_job;Tabla de datos;Réplica gobierno de datos;Por confirmar;MANAGED;2024-07-04;2026-12-09;158;155;Sí
+rplc_gob_datos;ps_job_jr;Tabla de datos;Réplica gobierno de datos;Por confirmar;MANAGED;2024-07-04;2026-12-09;109;106;Sí
+rplc_gob_datos;ps_jobcode_lang;Tabla de datos;Réplica gobierno de datos;Por confirmar;MANAGED;2025-06-06;2026-12-09;13;9;Sí
+rplc_gob_datos;ps_jobcode_tbl;Tabla de datos;Réplica gobierno de datos;Por confirmar;MANAGED;2024-07-04;2026-12-09;136;133;Sí
+rplc_gob_datos;ps_lcl_afp;Tabla de datos;Réplica gobierno de datos;Por confirmar;MANAGED;2024-07-04;2026-12-09;19;16;Sí
+rplc_gob_datos;ps_lcl_isapre;Tabla de datos;Réplica gobierno de datos;Por confirmar;MANAGED;2024-07-04;2026-12-09;14;11;Sí
+rplc_gob_datos;ps_lcl_job;Tabla de datos;Réplica gobierno de datos;Por confirmar;MANAGED;2024-07-04;2026-12-09;32;29;Sí
+rplc_gob_datos;ps_location_tbl;Tabla de datos;Réplica gobierno de datos;Por confirmar;MANAGED;2025-06-06;2026-12-09;67;63;Sí
+rplc_gob_datos;ps_per_org_asgn;Tabla de datos;Réplica gobierno de datos;Por confirmar;MANAGED;2025-06-06;2026-12-09;24;13;Sí
+rplc_gob_datos;ps_pers_data_effdt;Tabla de datos;Réplica gobierno de datos;Por confirmar;MANAGED;2024-07-04;2026-12-09;14;11;Sí
+rplc_gob_datos;ps_pers_nid;Tabla de datos;Réplica gobierno de datos;Por confirmar;MANAGED;2024-07-04;2026-12-09;12;9;Sí
+rplc_gob_datos;ps_personal_data;Tabla de datos;Réplica gobierno de datos;Por confirmar;MANAGED;2024-07-04;2026-12-09;139;136;Sí
+rplc_gob_datos;ps_sal_grade_tbl;Tabla de datos;Réplica gobierno de datos;Por confirmar;MANAGED;2025-06-06;2026-12-09;40;20;Sí
+rplc_gob_datos;ps_sal_plan_tbl;Tabla de datos;Réplica gobierno de datos;Por confirmar;MANAGED;2025-06-06;2026-12-09;32;26;Sí
+rplc_gob_datos;ps_state_tbl;Tabla de datos;Réplica gobierno de datos;Por confirmar;MANAGED;2025-06-06;2026-12-09;8;5;Sí
+rplc_gob_datos;ps_union_tbl;Tabla de datos;Réplica gobierno de datos;Por confirmar;MANAGED;2024-07-04;2026-12-09;51;48;Sí
+rplc_gob_datos;psxlatitemlang;Tabla de datos;Réplica gobierno de datos;Por confirmar;MANAGED;2024-07-04;2026-12-09;9;6;Sí
+rplc_gob_datos;stg_ps_action_tbl;Staging (stg_);Réplica gobierno de datos;Por confirmar;MANAGED;2025-06-06;2026-09-20;10;7;Por decidir
+rplc_gob_datos;stg_ps_actn_reason_tbl;Staging (stg_);Réplica gobierno de datos;Por confirmar;MANAGED;2025-06-06;2026-09-19;11;8;Por decidir
+rplc_gob_datos;stg_ps_address_typ_lng;Staging (stg_);Réplica gobierno de datos;Por confirmar;MANAGED;2025-06-06;2026-09-20;5;4;Por decidir
+rplc_gob_datos;stg_ps_addresses;Staging (stg_);Réplica gobierno de datos;Por confirmar;MANAGED;2024-07-04;2026-09-20;29;28;Por decidir
+rplc_gob_datos;stg_ps_adp_officer_cd;Staging (stg_);Réplica gobierno de datos;Por confirmar;MANAGED;2025-06-06;2026-09-20;4;3;Por decidir
+rplc_gob_datos;stg_ps_country_tbl;Staging (stg_);Réplica gobierno de datos;Por confirmar;MANAGED;2024-07-04;2026-09-19;9;8;Por decidir
+rplc_gob_datos;stg_ps_cus_acue_nc_tbl;Staging (stg_);Réplica gobierno de datos;Por confirmar;MANAGED;2025-06-06;2026-09-20;9;5;Por decidir
+rplc_gob_datos;stg_ps_cus_inf_gob_tbl;Staging (stg_);Réplica gobierno de datos;Por confirmar;MANAGED;2025-06-06;2026-07-29;23;14;Por decidir
+rplc_gob_datos;stg_ps_cus_ncompar_tbl;Staging (stg_);Réplica gobierno de datos;Por confirmar;MANAGED;2025-06-06;2026-09-19;5;4;Por decidir
+rplc_gob_datos;stg_ps_cus_sol_apr_tbl;Staging (stg_);Réplica gobierno de datos;Por confirmar;MANAGED;2024-07-04;2026-09-20;24;23;Por decidir
+rplc_gob_datos;stg_ps_cus_tip_nom_tbl;Staging (stg_);Réplica gobierno de datos;Por confirmar;MANAGED;2024-07-04;2026-09-18;8;7;Por decidir
+rplc_gob_datos;stg_ps_cus_uni_aca_tbl;Staging (stg_);Réplica gobierno de datos;Por confirmar;MANAGED;2024-07-04;2026-09-20;6;5;Por decidir
+rplc_gob_datos;stg_ps_cus_unid_nc_tbl;Staging (stg_);Réplica gobierno de datos;Por confirmar;MANAGED;2025-06-06;2026-09-01;7;4;Por decidir
+rplc_gob_datos;stg_ps_dept_tbl;Staging (stg_);Réplica gobierno de datos;Por confirmar;MANAGED;2024-07-04;2026-09-19;54;53;Por decidir
+rplc_gob_datos;stg_ps_eg_rank_tbl;Staging (stg_);Réplica gobierno de datos;Por confirmar;MANAGED;2024-07-04;2026-08-30;14;13;Por decidir
+rplc_gob_datos;stg_ps_empl_class_tbl;Staging (stg_);Réplica gobierno de datos;Por confirmar;MANAGED;2025-06-06;2026-09-20;8;6;Por decidir
+rplc_gob_datos;stg_ps_estab_tbl;Staging (stg_);Réplica gobierno de datos;Por confirmar;MANAGED;2024-07-04;2026-09-20;39;38;Por decidir
+rplc_gob_datos;stg_ps_high_educlvl_vw;Staging (stg_);Réplica gobierno de datos;Por confirmar;MANAGED;2024-07-04;2026-09-12;7;6;Por decidir
+rplc_gob_datos;stg_ps_hr_labor_agrmnt;Staging (stg_);Réplica gobierno de datos;Por confirmar;MANAGED;2024-07-04;2026-09-18;20;19;Por decidir
+rplc_gob_datos;stg_ps_job;Staging (stg_);Réplica gobierno de datos;Por confirmar;MANAGED;2024-07-04;2026-08-30;156;155;Por decidir
+rplc_gob_datos;stg_ps_job_jr;Staging (stg_);Réplica gobierno de datos;Por confirmar;MANAGED;2024-07-04;2026-09-20;107;106;Por decidir
+rplc_gob_datos;stg_ps_jobcode_lang;Staging (stg_);Réplica gobierno de datos;Por confirmar;MANAGED;2025-06-06;2026-09-01;11;9;Por decidir
+rplc_gob_datos;stg_ps_jobcode_tbl;Staging (stg_);Réplica gobierno de datos;Por confirmar;MANAGED;2024-07-04;2026-09-18;134;133;Por decidir
+rplc_gob_datos;stg_ps_lcl_afp;Staging (stg_);Réplica gobierno de datos;Por confirmar;MANAGED;2024-07-04;2026-09-19;17;16;Por decidir
+rplc_gob_datos;stg_ps_lcl_isapre;Staging (stg_);Réplica gobierno de datos;Por confirmar;MANAGED;2024-07-04;2026-08-30;12;11;Por decidir
+rplc_gob_datos;stg_ps_lcl_job;Staging (stg_);Réplica gobierno de datos;Por confirmar;MANAGED;2024-07-04;2026-09-19;30;29;Por decidir
+rplc_gob_datos;stg_ps_location_tbl;Staging (stg_);Réplica gobierno de datos;Por confirmar;MANAGED;2025-06-06;2026-09-30;65;63;Por decidir
+rplc_gob_datos;stg_ps_per_org_asgn;Staging (stg_);Réplica gobierno de datos;Por confirmar;MANAGED;2025-06-06;2026-09-22;22;13;Por decidir
+rplc_gob_datos;stg_ps_pers_data_effdt;Staging (stg_);Réplica gobierno de datos;Por confirmar;MANAGED;2024-07-04;2026-08-30;12;11;Por decidir
+rplc_gob_datos;stg_ps_pers_nid;Staging (stg_);Réplica gobierno de datos;Por confirmar;MANAGED;2024-07-04;2026-09-18;10;9;Por decidir
+rplc_gob_datos;stg_ps_personal_data;Staging (stg_);Réplica gobierno de datos;Por confirmar;MANAGED;2024-07-04;2026-08-30;137;136;Por decidir
+rplc_gob_datos;stg_ps_sal_grade_tbl;Staging (stg_);Réplica gobierno de datos;Por confirmar;MANAGED;2025-06-06;2026-09-20;38;20;Por decidir
+rplc_gob_datos;stg_ps_sal_plan_tbl;Staging (stg_);Réplica gobierno de datos;Por confirmar;MANAGED;2025-06-06;2026-09-30;30;26;Por decidir
+rplc_gob_datos;stg_ps_state_tbl;Staging (stg_);Réplica gobierno de datos;Por confirmar;MANAGED;2025-06-06;2026-09-19;6;5;Por decidir
+rplc_gob_datos;stg_ps_union_tbl;Staging (stg_);Réplica gobierno de datos;Por confirmar;MANAGED;2024-07-04;2026-09-19;49;48;Por decidir
+rplc_gob_datos;stg_psxlatitemlang;Staging (stg_);Réplica gobierno de datos;Por confirmar;MANAGED;2024-07-04;2026-09-20;7;6;Por decidir
+rplc_hrprod;ps_cus_inf_gob_tbl;Tabla de datos;Réplica HR prod;RRHH / funcionarios;MANAGED;2025-06-06;2026-12-09;25;14;Sí
+rplc_hrprod;stg_ps_cus_inf_gob_tbl;Staging (stg_);Réplica HR prod;RRHH / funcionarios;MANAGED;2025-06-06;2026-09-20;23;14;Por decidir
+saturn;scbcrse;Tabla de datos;Saturn (Banner);Estudiantes;MANAGED;2024-06-24;2026-12-09;45;35;Sí
+saturn;scrsyln;Tabla de datos;Saturn (Banner);Estudiantes;MANAGED;2024-06-24;2026-12-09;11;6;Sí
+saturn;sfrstcr;Tabla de datos;Saturn (Banner);Estudiantes;MANAGED;2025-09-09;2026-12-09;61;41;Sí
+saturn;sgbstdn;Tabla de datos;Saturn (Banner);Estudiantes;MANAGED;2024-06-24;2026-12-09;113;98;Sí
+saturn;sgbuser;Tabla de datos;Saturn (Banner);Estudiantes;MANAGED;2024-06-26;2026-12-09;24;21;Sí
+saturn;shrdgmr;Tabla de datos;Saturn (Banner);Estudiantes;MANAGED;2024-06-24;2026-12-09;81;60;Sí
+saturn;shrtckg;Tabla de datos;Saturn (Banner);Estudiantes;MANAGED;2025-04-15;2026-12-09;22;11;Sí
+saturn;shrtckl;Tabla de datos;Saturn (Banner);Estudiantes;MANAGED;2024-11-22;2026-12-09;14;5;Sí
+saturn;shrtckn;Tabla de datos;Saturn (Banner);Estudiantes;MANAGED;2025-09-09;2026-12-09;31;13;Sí
+saturn;shrtrce;Tabla de datos;Saturn (Banner);Estudiantes;MANAGED;2024-06-24;2026-12-09;20;8;Sí
+saturn;shrtrcr;Tabla de datos;Saturn (Banner);Estudiantes;MANAGED;2024-10-08;2026-12-09;21;10;Sí
+saturn;shrtrit;Tabla de datos;Saturn (Banner);Estudiantes;MANAGED;2024-06-24;2026-12-09;16;8;Sí
+saturn;sibinst;Tabla de datos;Saturn (Banner);Estudiantes;MANAGED;2024-06-24;2026-12-09;25;15;Sí
+saturn;sirasgn;Tabla de datos;Saturn (Banner);Estudiantes;MANAGED;2024-09-26;2026-12-09;29;26;Sí
+saturn;smbpogn;Tabla de datos;Saturn (Banner);Estudiantes;MANAGED;2024-06-26;2026-12-09;73;70;Sí
+saturn;smrprle;Tabla de datos;Saturn (Banner);Estudiantes;MANAGED;2024-06-24;2026-12-09;16;8;Sí
+saturn;sorlcur;Tabla de datos;Saturn (Banner);Estudiantes;MANAGED;2024-06-24;2026-12-09;43;24;Sí
+saturn;sorlfos;Tabla de datos;Saturn (Banner);Estudiantes;MANAGED;2024-06-24;2026-12-09;28;15;Sí
+saturn;spbpers;Tabla de datos;Saturn (Banner);Estudiantes;MANAGED;2024-06-24;2026-12-09;50;45;Sí
+saturn;spraddr;Tabla de datos;Saturn (Banner);Estudiantes;MANAGED;2024-06-24;2026-12-09;33;22;Sí
+saturn;spriden;Tabla de datos;Saturn (Banner);Estudiantes;MANAGED;2025-04-15;2026-12-09;24;18;Sí
+saturn;sprtele;Tabla de datos;Saturn (Banner);Estudiantes;MANAGED;2024-06-24;2026-12-09;20;11;Sí
+saturn;ssbsect;Tabla de datos;Saturn (Banner);Estudiantes;MANAGED;2024-06-24;2026-12-09;67;38;Sí
+saturn;ssrsccd;Tabla de datos;Saturn (Banner);Estudiantes;MANAGED;2024-11-22;2026-12-09;14;7;Sí
+saturn;ssrxlst;Tabla de datos;Saturn (Banner);Estudiantes;MANAGED;2024-06-24;2026-12-09;7;1;Sí
+saturn;stvadmt;Tabla de datos;Saturn (Banner);Estudiantes;MANAGED;2024-06-24;2026-12-09;6;2;Sí
+saturn;stvatyp;Tabla de datos;Saturn (Banner);Estudiantes;MANAGED;2024-09-26;2026-12-09;14;11;Sí
+saturn;stvcamp;Tabla de datos;Saturn (Banner);Estudiantes;MANAGED;2024-11-20;2026-12-09;14;7;Sí
+saturn;stvcapl;Tabla de datos;Saturn (Banner);Estudiantes;MANAGED;2024-06-24;2026-12-09;11;4;Sí
+saturn;stvcipc;Tabla de datos;Saturn (Banner);Estudiantes;MANAGED;2024-06-26;2026-12-09;17;14;Sí
+saturn;stvcitz;Tabla de datos;Saturn (Banner);Estudiantes;MANAGED;2024-06-24;2026-12-09;14;8;Sí
+saturn;stvcnty;Tabla de datos;Saturn (Banner);Estudiantes;MANAGED;2024-06-24;2026-12-09;6;1;Sí
+saturn;stvcoll;Tabla de datos;Saturn (Banner);Estudiantes;MANAGED;2024-06-24;2026-12-09;19;13;Sí
+saturn;stvcsts;Tabla de datos;Saturn (Banner);Estudiantes;MANAGED;2024-06-24;2026-12-09;12;6;Sí
+saturn;stvdegc;Tabla de datos;Saturn (Banner);Estudiantes;MANAGED;2024-06-24;2026-12-09;20;12;Sí
+saturn;stvdegs;Tabla de datos;Saturn (Banner);Estudiantes;MANAGED;2024-06-24;2026-12-09;16;9;Sí
+saturn;stvdlev;Tabla de datos;Saturn (Banner);Estudiantes;MANAGED;2024-06-26;2026-12-09;12;9;Sí
+saturn;stvdres;Tabla de datos;Saturn (Banner);Estudiantes;MANAGED;2024-06-24;2026-12-09;6;1;Sí
+saturn;stvfcst;Tabla de datos;Saturn (Banner);Estudiantes;MANAGED;2024-06-26;2026-12-09;12;9;Sí
+saturn;stvgmod;Tabla de datos;Saturn (Banner);Estudiantes;MANAGED;2024-06-26;2026-12-09;13;10;Sí
+saturn;stvlevl;Tabla de datos;Saturn (Banner);Estudiantes;MANAGED;2024-06-24;2026-12-09;11;7;Sí
+saturn;stvmajr;Tabla de datos;Saturn (Banner);Estudiantes;MANAGED;2024-06-24;2026-12-09;16;11;Sí
+saturn;stvmrtl;Tabla de datos;Saturn (Banner);Estudiantes;MANAGED;2024-06-24;2026-12-09;8;4;Sí
+saturn;stvnatn;Tabla de datos;Saturn (Banner);Estudiantes;MANAGED;2024-06-24;2026-12-09;17;11;Sí
+saturn;stvrate;Tabla de datos;Saturn (Banner);Estudiantes;MANAGED;2024-06-24;2026-12-09;11;5;Sí
+saturn;stvrsts;Tabla de datos;Saturn (Banner);Estudiantes;MANAGED;2024-11-21;2026-12-09;29;23;Sí
+saturn;stvsbgi;Tabla de datos;Saturn (Banner);Estudiantes;MANAGED;2024-06-24;2026-12-09;13;9;Sí
+saturn;stvsccd;Tabla de datos;Saturn (Banner);Estudiantes;MANAGED;2024-11-22;2026-12-09;11;5;Sí
+saturn;stvschd;Tabla de datos;Saturn (Banner);Estudiantes;MANAGED;2024-06-24;2026-12-09;11;7;Sí
+saturn;stvstat;Tabla de datos;Saturn (Banner);Estudiantes;MANAGED;2024-06-24;2026-12-09;9;4;Sí
+saturn;stvsuda;Tabla de datos;Saturn (Banner);Estudiantes;MANAGED;2024-06-26;2026-12-09;11;8;Sí
+saturn;stvsudb;Tabla de datos;Saturn (Banner);Estudiantes;MANAGED;2024-06-26;2026-12-09;11;8;Sí
+saturn;stvsude;Tabla de datos;Saturn (Banner);Estudiantes;MANAGED;2024-06-26;2026-12-09;11;8;Sí
+saturn;stvtele;Tabla de datos;Saturn (Banner);Estudiantes;MANAGED;2024-09-26;2026-12-09;11;8;Sí
+saturn;stvterm;Tabla de datos;Saturn (Banner);Estudiantes;MANAGED;2024-06-24;2026-12-09;18;6;Sí
+sipa;export_sipa;Tabla de datos;SIPA;Académicos;MANAGED;2026-09-21;2026-11-30;210;208;Sí
+uc_banner;alumno;Tabla de datos;Banner (UC);Estudiantes;MANAGED;2024-06-24;2026-12-09;60;32;Sí
+uc_banner;campus;Tabla de datos;Banner (UC);Estudiantes;MANAGED;2024-06-24;2026-12-09;14;9;Sí
+uc_banner;carrera;Tabla de datos;Banner (UC);Estudiantes;MANAGED;2024-06-24;2026-12-09;18;8;Sí
+uc_banner;comuna;Tabla de datos;Banner (UC);Estudiantes;MANAGED;2024-06-24;2026-12-09;11;5;Sí
+uc_banner;curriculum;Tabla de datos;Banner (UC);Estudiantes;MANAGED;2024-06-24;2026-12-09;19;10;Sí
+uc_banner;institucion_salud;Tabla de datos;Banner (UC);Estudiantes;MANAGED;2024-06-24;2026-12-09;6;1;Sí
+uc_banner;pais;Tabla de datos;Banner (UC);Estudiantes;MANAGED;2024-06-24;2026-12-09;11;6;Sí
+uc_banner;param;Tabla de datos;Banner (UC);Estudiantes;MANAGED;2024-06-24;2026-12-09;11;6;Sí
+uc_banner;pers;Tabla de datos;Banner (UC);Estudiantes;MANAGED;2024-06-24;2026-12-09;26;15;Sí
+uc_banner;pers_direccion;Tabla de datos;Banner (UC);Estudiantes;MANAGED;2024-06-24;2026-12-09;23;18;Sí
+uc_banner;region;Tabla de datos;Banner (UC);Estudiantes;MANAGED;2024-06-24;2026-12-09;7;2;Sí
+uc_banner;stg_alumno;Staging (stg_);Banner (UC);Estudiantes;MANAGED;2024-06-24;2026-11-11;58;32;Por decidir
+uc_banner;stg_campus;Staging (stg_);Banner (UC);Estudiantes;MANAGED;2024-06-24;2026-11-11;12;9;Por decidir
+uc_banner;stg_carrera;Staging (stg_);Banner (UC);Estudiantes;MANAGED;2024-06-24;2026-11-11;16;8;Por decidir
+uc_banner;stg_comuna;Staging (stg_);Banner (UC);Estudiantes;MANAGED;2024-06-24;2026-11-11;9;5;Por decidir
+uc_banner;stg_curriculum;Staging (stg_);Banner (UC);Estudiantes;MANAGED;2024-06-24;2026-11-11;17;10;Por decidir
+uc_banner;stg_institucion_salud;Staging (stg_);Banner (UC);Estudiantes;MANAGED;2024-06-24;2026-11-12;4;1;Por decidir
+uc_banner;stg_pais;Staging (stg_);Banner (UC);Estudiantes;MANAGED;2024-06-24;2026-11-11;9;6;Por decidir
+uc_banner;stg_param;Staging (stg_);Banner (UC);Estudiantes;MANAGED;2024-06-24;2026-11-11;9;6;Por decidir
+uc_banner;stg_pers;Staging (stg_);Banner (UC);Estudiantes;MANAGED;2024-06-24;2026-11-11;24;15;Por decidir
+uc_banner;stg_pers_direccion;Staging (stg_);Banner (UC);Estudiantes;MANAGED;2024-06-24;2026-11-11;21;18;Por decidir
+uc_banner;stg_region;Staging (stg_);Banner (UC);Estudiantes;MANAGED;2024-06-24;2026-11-12;5;2;Por decidir
+uc_banner;stg_unidad_academ;Staging (stg_);Banner (UC);Estudiantes;MANAGED;2024-06-24;2026-11-11;16;9;Por decidir
+uc_banner;unidad_academ;Tabla de datos;Banner (UC);Estudiantes;MANAGED;2024-06-24;2026-12-09;18;9;Sí
+vicente_f_test;decrees_dn_current;Prueba / temporal;Pruebas personales;Prueba;MANAGED;2026-07-20;2026-11-30;43;38;No
+vicente_f_test;decrees_requests;Prueba / temporal;Pruebas personales;Prueba;MANAGED;2026-10-13;2026-11-07;40;37;No
+vinculacion_territorial;agencia_estado_vrip;Tabla de datos;Vinculación territorial;Vinculación;MANAGED;2026-11-20;2026-11-20;8;7;Sí
+vinculacion_territorial;airtable_base3;Tabla de datos;Vinculación territorial;Vinculación;MANAGED;2026-10-05;2026-11-17;19;11;Sí
+vinculacion_territorial;archivos_catalogo;Tabla de datos;Vinculación territorial;Vinculación;MANAGED;2026-09-30;2026-11-27;20;16;Sí
+vinculacion_territorial;archivos_verificacion_volumen;Vista;Vinculación territorial;Vinculación;VIEW;2026-10-01;2026-10-01;8;5;No
+vinculacion_territorial;entrega_vinculacion_2026_10_01;Tabla de datos;Vinculación territorial;Vinculación;MANAGED;2026-10-01;2026-10-01;46;37;Sí
+vinculacion_territorial;entrega_vinculacion_2026_10_05;Tabla de datos;Vinculación territorial;Vinculación;MANAGED;2026-10-05;2026-10-24;46;37;Sí
+vinculacion_territorial;entrega_vinculacion_2026_10_06;Tabla de datos;Vinculación territorial;Vinculación;MANAGED;2026-10-05;2026-10-24;46;37;Sí
+vinculacion_territorial;entrega_vinculacion_2026_11_20;Tabla de datos;Vinculación territorial;Vinculación;MANAGED;2026-11-20;2026-12-07;48;39;Sí
+vinculacion_territorial;menciones;Tabla de datos;Vinculación territorial;Vinculación;MANAGED;2026-09-30;2026-11-20;32;23;Sí
+vinculacion_territorial;menciones_detectadas;Tabla de datos;Vinculación territorial;Vinculación;MANAGED;2026-09-30;2026-11-20;21;15;Sí
+vinculacion_territorial;metadatos_airtable_vrip;Tabla de datos;Vinculación territorial;Vinculación;MANAGED;2026-10-01;2026-11-20;11;10;Sí
+vinculacion_territorial;postulacion_secciones;Tabla de datos;Vinculación territorial;Vinculación;MANAGED;2026-09-30;2026-11-20;19;12;Sí
+vinculacion_territorial;procesamiento;Tabla de datos;Vinculación territorial;Vinculación;MANAGED;2026-09-30;2026-11-20;19;9;Sí
+vinculacion_territorial;proyectos_con_archivos;Vista;Vinculación territorial;Vinculación;VIEW;2026-10-01;2026-10-01;20;7;No
+vinculacion_territorial;proyectos_vrip;Tabla de datos;Vinculación territorial;Vinculación;MANAGED;2026-09-29;2026-11-20;21;11;Sí
+vinculacion_territorial;rcer_proyectos;Tabla de datos;Vinculación territorial;Vinculación;MANAGED;2026-11-10;2026-11-10;7;4;Sí
+vinculacion_territorial;regiones;Tabla de datos;Vinculación territorial;Vinculación;MANAGED;2026-09-29;2026-11-06;4;4;Sí
+vinculacion_territorial;territorios;Tabla de datos;Vinculación territorial;Vinculación;MANAGED;2026-09-29;2026-10-01;6;6;Sí
+vinculacion_territorial;textos;Tabla de datos;Vinculación territorial;Vinculación;MANAGED;2026-09-30;2026-11-20;12;7;Sí
+vinculacion_territorial;textos_limpios;Tabla de datos;Vinculación territorial;Vinculación;MANAGED;2026-09-30;2026-11-22;15;7;Sí
+vinculacion_territorial;tmp_ocr_doc;Prueba / temporal;Vinculación territorial;Vinculación;MANAGED;2026-11-20;2026-12-07;12;5;No
+vinculacion_territorial;universo_vrip_ids;Tabla de datos;Vinculación territorial;Vinculación;MANAGED;2026-09-29;2026-11-20;4;4;Sí
+vinculacion_territorial;vinculacion_comuna;Vista;Vinculación territorial;Vinculación;VIEW;2026-10-01;2026-10-01;15;10;No
+vinculacion_territorial;vinculacion_consolidada;Vista;Vinculación territorial;Vinculación;VIEW;2026-10-01;2026-10-01;46;37;No
+vinculacion_territorial;vinculacion_proyecto;Vista;Vinculación territorial;Vinculación;VIEW;2026-10-01;2026-10-01;46;16;No
+vinculacion_territorial;vinculacion_territorio;Vista;Vinculación territorial;Vinculación;VIEW;2026-10-01;2026-10-01;19;11;No
+watermark;course;Control técnico;Watermark (control de carga);Técnico;MANAGED;2026-11-02;2026-11-25;11;4;No
+watermark;course_user;Control técnico;Watermark (control de carga);Técnico;MANAGED;2026-11-23;2026-12-07;14;5;No
+watermark;node;Control técnico;Watermark (control de carga);Técnico;MANAGED;2026-11-02;2026-12-01;10;2;No
+watermark;project;Control técnico;Watermark (control de carga);Técnico;MANAGED;2026-11-02;2026-11-28;13;1;No
+watermark;raw_data;Control técnico;Watermark (control de carga);Técnico;MANAGED;2026-11-02;2026-12-02;26;9;No
+watermark;survey_question;Control técnico;Watermark (control de carga);Técnico;MANAGED;2026-11-02;2026-12-05;32;5;No
+watermark;term;Control técnico;Watermark (control de carga);Técnico;MANAGED;2026-11-02;2026-11-02;6;1;No

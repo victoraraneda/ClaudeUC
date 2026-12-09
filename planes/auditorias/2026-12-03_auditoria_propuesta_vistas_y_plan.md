@@ -6,7 +6,7 @@ Fuentes: el correo del Coordinador, las 552 tareas de la lista *Vistas* y las 17
 
 ## Sentencia
 
-**Aprobar con cambios.** El enfoque es bueno: ordenar por dependencias, una cadena de pasos por vista, dueño y fecha por paso, roles separados y un hito de ajuste. Pero **tal como está no alcanza para cumplir el 29 de enero**, por cuatro razones: solo 29 de las 70 vistas tienen plan; los márgenes de 1 día dependen de Ingeniería; la semana del 21 al 24 de diciembre concentra la carga; y varias fechas dependen de productos de datos que aún no están en producción. Se resuelve con las 10 mejoras de la sección 3, la mayoría antes de la reunión del 11 de diciembre.
+**Aprobar con cambios.** El enfoque es bueno: ordenar por dependencias, una cadena de pasos por vista, dueño y fecha por paso, roles separados y un hito de ajuste. Pero **tal como está no alcanza para cumplir el 29 de enero**, por cuatro razones: solo 29 de las 70 vistas tienen plan; los márgenes de 1 día dependen de Ingeniería; la semana del 21 al 23 de diciembre concentra la carga (el 23 solo hasta el mediodía y el 24 y 25 son libres); y varias fechas dependen de productos de datos que aún no están en producción. Se resuelve con las 10 mejoras de la sección 3, la mayoría antes de la reunión del 11 de diciembre.
 
 ## 1. Qué va bien enfocado
 
@@ -23,7 +23,7 @@ Fuentes: el correo del Coordinador, las 552 tareas de la lista *Vistas* y las 17
 |---|---|---|---|---|
 | A-1 | Crítico | **Solo 29 de las 70 vistas tienen plan (41 %).** | 41 vistas no tienen pasos, fechas ni responsable; ningún paso pasa del 7-ene y la meta es el 29-ene. De las 41, 25 están bloqueadas, 14 en `inconsistencia` y solo 2 (SIPA) libres. El correo dice que las fechas «ya están cargadas». | Los 5. Medido por mí: 29 con plan, 41 sin plan (26 de otros clientes, 14 ciencias_2030, 1 de Portafolio) |
 | A-2 | Crítico | **Márgenes de 1 día hábil donde interviene Ingeniería.** | Paso a PROD → QA PROD: 1 día en 17 de 27. QA PROD → depósito: 1 día en 26 de 28. El correo supone 1 o 2 días de Ingeniería para depositar y el paso a producción exige deploy manual. Un atraso de un día se propaga a todo lo que sigue. | Calendario, dependencias, QA, roles. Medido por mí |
-| A-3 | Alto | **Pico de carga justo antes de Navidad.** | Semana del 14-dic: 31 pasos; del 21-dic: 44 (frente a 8 a 10 por semana antes). 22, 23 y 24-dic tienen 11, 13 y 11 pasos; 9 depósitos caen el 24-dic. Victor concentra 22 pasos esa semana y Patricio 10. | Calendario, roles. Medido por mí |
+| A-3 | Alto | **Pico de carga justo antes de Navidad.** | Semana del 14-dic: 31 pasos; del 21-dic: 44 (frente a 8 a 10 por semana antes). 22, 23 y 24-dic tienen 11, 13 y 11 pasos; 9 depósitos caen el 24 (hoy día libre)-dic. Victor concentra 22 pasos esa semana y Patricio 10. | Calendario, roles. Medido por mí |
 | A-4 | Alto | **Hay vistas con fecha sobre productos que todavía no están listos.** | Construir ocurre sobre `gold_dev` y puede adelantarse al producto, pero el **paso a PROD y el QA PROD de la vista no pueden ir antes de que el producto esté en producción**. Hoy: Proyectos (build, QA formal sin hacer, no está en `gold_prod`) con 5 vistas; Estaciones (gobd gate, no está en prod) con 1; Creación artística (sin VDP) con 1; Personas con smoke test sin veredicto; Decretos con la incidencia abierta. Las 7 vistas planificadas que están `bloqueada` son justamente estas. | Dependencias, calendario, gestión. Calibrado por mí (los auditores lo pusieron crítico) |
 | A-5 | Alto | **32 vistas `bloqueada` y 22 en `inconsistencia`, sin causa en ClickUp.** | El correo pide avisar el bloqueo con su causa, pero hoy ninguna tiene causa escrita. 8 vistas de Portafolio en `inconsistencia` ya tienen fechas: se agenda trabajo que no puede avanzar. | Los 5. Medido por mí |
 | A-6 | Alto | **No hay criterio de QA para vistas.** | Ni el correo ni ClickUp dicen qué se revisa en QA DEV y en QA PROD ni con qué tolerancia se aprueba (por ejemplo, el conteo contra el Data Warehouse de origen). En Proyectos faltan 462, 609 y 581 registros frente a DWI y nadie tiene esa tarea. | Calidad, roles. Calibrado por mí (los auditores lo pusieron crítico: existen normas de QA para productos, falta la de vistas) |
@@ -41,7 +41,7 @@ Fuentes: el correo del Coordinador, las 552 tareas de la lista *Vistas* y las 17
 | M-1 | Coordinador | Antes del 11-dic | Fechar las 41 vistas restantes o decir explícitamente que la meta del 29-ene es para las 29 con plan y fijar la fecha de las demás. Poner dueño a las 43 vistas sin responsable. |
 | M-2 | Coordinador con Ingeniería (gestiona Victor) | 9 y 10-dic | Acordar por escrito el tiempo real de Ingeniería para pasos a PROD y depósitos, el máximo por día, ventanas fijas en lotes y su calendario entre el 21-dic y el 2-ene. Ampliar a 2 días hábiles los márgenes QA PROD → depósito y paso a PROD → QA PROD, o declarar que 1 día es el compromiso. |
 | M-3 | Coordinador y Senior | Antes del 11-dic | Armar la matriz vista → producto → estado del producto → causa del bloqueo, y escribir la causa en las 32 vistas bloqueadas y las 22 en `inconsistencia`. No fechar el paso a PROD de una vista hasta que su producto esté en producción; Construir y QA DEV pueden avanzar en dev. |
-| M-4 | Coordinador y Analista QA | Antes del 14-dic | Aplanar la semana del 21 al 24-dic: adelantar al 14-18 lo que ya está listo (por ejemplo el QA DEV de las vistas `ciencias_2030` en `qa dev listo`), pasar los 9 depósitos del 24-dic al 23-dic y dejar el 24 solo como contingencia. |
+| M-4 | Coordinador y Analista QA | Antes del 14-dic | Aplanar la semana del 21 al 23-dic (el 24 y 25 son libres): adelantar al 14-18 lo que ya está listo (por ejemplo el QA DEV de las vistas `ciencias_2030` en `qa dev listo`), pasar los 9 depósitos del 24-dic (día libre) al 22-dic y dejar el 23-dic, que se trabaja hasta el mediodía, solo como contingencia. |
 | M-5 | Analista Senior | 9-dic | Redactar un checklist único de QA para vistas (esquema contra el contrato, llave sin nulos ni repetidos, conteo contra el Data Warehouse con tolerancia, nulos, filtros y formato del archivo del depósito). Lo usan los analistas en QA DEV y Patricio en QA PROD. Fijar máximo 2 ciclos de corrección y escalar al Coordinador al tercero. |
 | M-6 | Coordinador y Senior | Antes del 11-dic | Definir «entregada» en una línea (QA PROD aprobado, documentación hecha y depósito verificado), agregar «Documentar» al flujo nuevo y cerrar o marcar como obsoletas las subtareas plantilla antiguas. |
 | M-7 | Coordinador | Antes del 11-dic | Usar Urgente para los productos que desbloquean vistas, Alta para Portafolio con producto listo, Normal para otros clientes y Baja para lo demás, o aclarar que la vista se ordena por secuencia de entrega y no por prioridad. |
@@ -57,7 +57,7 @@ Fuentes: el correo del Coordinador, las 552 tareas de la lista *Vistas* y las 17
 | Gravedad de «Construir antes que el producto» | Dos auditores lo dejaron crítico. | Lo bajo a alto: construir y probar en dev no es un error; lo que no puede ocurrir es el paso a PROD y el QA PROD de la vista antes de que el producto esté en producción. |
 | Victor como punto único de falla | Un auditor lo puso crítico. | Lo dejo en alto: parte de la carga es nominal (las 29 tareas de depósito son de coordinación) y el correo ya dice que Ingeniería ejecuta. |
 | Personas «no está en producción» | Aparece así en alguna lectura. | Es falso: `funcionario.personas` ya está en `gold_prod` (26.241 filas); lo pendiente es el veredicto del smoke test. |
-| Margen del 11-dic | Un auditor habló de 8 días hábiles para recalibrar. | Son 5 si el 8-dic es feriado (4, 7, 9, 10 y 11); con el inicio del plan el 9-dic quedan solo 3 días (9, 10 y 11) de trabajo del plan antes de la reunión: hay que preparar la reunión con lo ya medido. |
+| Margen del 11-dic | Un auditor habló de 8 días hábiles para recalibrar. | Con el 7-dic sin trabajo y el 8-dic feriado, desde el inicio del plan el 9-dic quedan solo 3 días (9, 10 y 11) de trabajo del plan antes de la reunión: hay que preparar la reunión con lo ya medido. |
 
 **Lo que no se puede concluir con los datos (verificar):**
 - Si Ingeniería aceptó el plazo de 1 a 2 días y cuántos pasos y depósitos puede hacer por día; su calendario del 21-dic al 2-ene.
@@ -98,7 +98,9 @@ Solo **2 de las 41** están libres (SIPA, en `backlog`); **25 están bloqueadas 
 
 ### 5.2 Calendario de trabajo por semana y por persona
 
-#### Semana 0 · Antes del inicio, 3 al 8 dic (solo lo ya comprometido en ClickUp; 8-dic feriado)
+**Calendario laboral considerado (definido por Victor el 9-dic):** el lunes 7-dic no se trabajó y el martes 8-dic es feriado; la semana de Navidad se trabaja el 21 y 22-dic completos y el 23-dic hasta el mediodía (el 24 y 25 son libres); el 28, 29 y 30-dic completos y el 31-dic hasta el mediodía; el 1-ene es feriado. **Jornada:** lunes a jueves de 9:00 a 17:20 (8,3 h) y viernes de 9:00 a 14:30 (5,5 h); los medios días cuentan 3 h (9:00 a 12:00). Entre el 9-dic y el 29-ene quedan **33 días completos y 2 medios días (34 días de capacidad, unas 264 horas por persona)**; por semana: 9 al 11-dic 22 h, 14 al 18-dic 39 h, **21 al 23-dic 20 h**, 28 al 31-dic 28 h y 39 h cada una de las 4 semanas de enero (hasta el 29). La semana de Navidad tiene la mitad de capacidad que una normal. Las tareas de ClickUp con fecha el 24-dic caen hoy en un día libre y las del 23 en medio día: **hay que moverlas, con el OK del Coordinador** (él pidió avisar antes de mover una fecha); no se movió nada.
+
+#### Semana 0 · Antes del inicio, 3 al 8 dic (solo lo ya comprometido en ClickUp; 7-dic sin trabajo y 8-dic feriado)
 | Quién | Qué hace | Entregable |
 |---|---|---|
 | Ignacio Marín (Analista) | Pedir a Ingeniería el paso a PROD de secretos_comerciales_pa, spinoffs_pa y acuerdos_transferencia_pa (vencen hoy), en un solo pedido. | Solicitud enviada; confirmar fecha de paso con Ingeniería. |
@@ -132,14 +134,14 @@ Solo **2 de las 41** están libres (SIPA, en `backlog`); **25 están bloqueadas 
 | Ignacio Marín (Analista) | Paso a PROD de proyectos_nacionales, internacionales e internos (14, 15 y 16-dic), solo si el producto Proyectos ya está en producción; si no, avisar y proponer la nueva fecha. | Solicitud enviada o aviso con causa. |
 | Patricio Alarcón (Analista QA) | QA PROD de decreto_pa (18-dic) y de las vistas de proyectos que entren; avisar con 1 día de anticipación si un paso se atrasa. | QA con el checklist. |
 
-#### Semana 4 · 21 al 24 dic (pico)
+#### Semana 4 · 21 al 23 dic (el 23 hasta mediodía; 24 y 25 libres)
 | Quién | Qué hace | Entregable |
 |---|---|---|
-| Ingeniería de datos | Lote de pasos a PROD el 21 y 22-dic y lote de depósitos el 23-dic (no el 24); calendario confirmado por escrito. | Ventanas acordadas por la semana del 14. |
+| Ingeniería de datos | Lote de pasos a PROD el 21-dic y lote de depósitos el 22-dic; el 23-dic (solo hasta el mediodía) queda de contingencia y el 24 y 25 no hay trabajo; calendario confirmado por escrito. | Ventanas acordadas por la semana del 14. |
 | Victor Araneda (Analista Senior) | Hacer él el QA PROD de hasta 4 vistas que no solicitó (se avisa el 16-dic cuáles) para aliviar a Patricio, que tiene 10 esa semana. Seguir gestionando los depósitos con Ingeniería. | 4 QA PROD; depósitos en el lote del 23-dic. |
-| Los tres analistas | Terminar los pasos críticos antes del 23-dic; el 24 queda solo para contingencia. Avisar un día antes cualquier atraso. | Pasos cerrados el 23-dic. |
+| Los tres analistas | Terminar los pasos críticos el 22-dic; el 23-dic (hasta el mediodía) es solo contingencia y el 24 y 25 no se trabaja. Avisar un día antes cualquier atraso. | Pasos cerrados el 22-dic. |
 
-#### Semana 5 · 28 al 31 dic
+#### Semana 5 · 28 al 31 dic (el 31 hasta mediodía; 1-ene feriado)
 | Quién | Qué hace | Entregable |
 |---|---|---|
 | Los tres analistas | Cerrar pendientes de las 29 vistas con plan (decreto_acceso_academico_pa, persona_pa, proyectos_divulgacion_pa, estación regional y creación artística) y empezar la fase de las 41 vistas por las que ya tengan causa de bloqueo resuelta. | Vistas del plan actual entregadas. |
@@ -170,14 +172,14 @@ Solo **2 de las 41** están libres (SIPA, en `backlog`); **25 están bloqueadas 
 | Con el inicio el 9-dic solo hay 3 días de trabajo (9, 10 y 11) antes de la reunión del Coordinador | Priorizar la matriz de bloqueos (versión 1 el 10-dic), el mensaje a Ingeniería y la propuesta de fechas; lo que no alcance se presenta como pendiente el 11-dic. |
 | Ingeniería no puede cumplir 1 a 2 días | Confirmar por escrito el 9 y 10-dic; si es más, mover fechas con el OK del Coordinador el 11-dic. |
 | Los productos (Proyectos, Estaciones, Creación artística) no llegan a producción a tiempo | Cerrar primero lo que bloquea sus vistas; no fechar el paso a PROD de la vista hasta tener la fecha del producto. |
-| La semana del 21 al 24-dic se atrasa | Anticipar al 14-18, lotes de depósito el 23-dic y el Senior de respaldo en QA PROD. |
+| La semana del 21 al 23-dic se atrasa (el 23 solo hasta el mediodía y el 24 y 25 son libres) | Anticipar al 14-18, lotes de depósito el 22-dic y el Senior de respaldo en QA PROD. |
 | Las 25 vistas bloqueadas siguen sin causa | Matriz de bloqueos (versión 1 el 10-dic); lo que siga bloqueado el 11-dic queda fuera de la meta del 29-ene y se avisa. |
 | Una persona enferma o ausente (Victor, Patricio) | Respaldo nombrado: Belén o Karina en QA PROD de vistas ajenas; Ingeniería con la lista consolidada de depósitos. |
 | Retrabajo por cambios en los productos | Anotar el riesgo en cada vista y repetir el QA DEV si el producto cambia. |
 
 ### 5.5 Gantt por persona
 
-Las páginas siguientes de este documento traen el Gantt de cada persona (Victor, Ignacio, Karina, Belén y Patricio), del 3 de diciembre al 29 de enero (inicio del plan: miércoles 9 de diciembre; lo anterior va en gris), solo con días hábiles. Cada Gantt combina las tareas con fecha que hoy existen en ClickUp (marcas de un día, con el número de tareas cuando hay más de una) y el trabajo propuesto en este plan (barras). Hitos: inicio el 9-dic, reunión del 11-dic, cierre de pasos críticos el 23-dic y meta del 29-ene. El Excel `2026-12-03_gantt_por_persona.xlsx` trae lo mismo, una hoja por persona, más la lista de tareas con fecha y su enlace.
+Las páginas siguientes de este documento traen el Gantt del equipo y el de cada persona (Victor, Ignacio, Karina, Belén y Patricio), del 9 de diciembre al 29 de enero (inicio del plan: miércoles 9 de diciembre; lo anterior va en gris), solo con días hábiles. Cada persona tiene su color y cada tarea de ClickUp su propia fila (paso y vista), con las horas de jornada disponibles por día; verde o color claro con ✓ = cerrada y rojo con ! = vencida, según el estado de ClickUp al 9-dic. Las barras son el trabajo propuesto en este plan. Hitos: inicio el 9-dic, reunión del 11-dic, cierre de pasos críticos el 22-dic y meta del 29-ene. Estado de ClickUp al 9-dic: de las 143 tareas con fecha del plan hay 21 cerradas; 16 de las 20 que ya debían estar hechas (80 %); 4 abiertas y vencidas (Victor 3, Belén 1); Ignacio, Karina y Patricio al día. El Excel `2026-12-03_gantt_por_persona.xlsx` trae lo mismo, una hoja por persona, más la lista de tareas con fecha y su enlace.
 
 ## 6. Qué decide cada uno
 

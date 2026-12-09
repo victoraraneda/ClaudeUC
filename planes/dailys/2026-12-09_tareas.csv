@@ -1,0 +1,162 @@
+﻿persona;id;nombre;lista;estado;prioridad;vencimiento;actualizada;etiquetas;url
+Victor Araneda;1k59w4vgyvu;Incluir email UC en ref_personas;Tablas de referencia;backlog;Urgente;2026-12-09;2026-12-04 21:26;;https://app.clickup.com/t/1k59w4vgyvu
+Victor Araneda;1k59w4vghch;Depositar en SFTP — cubo_derechos_obtentor_ciencias_2030;Vistas;backlog;Baja;2026-12-24;2026-12-03 11:15;;https://app.clickup.com/t/1k59w4vghch
+Victor Araneda;1k59w4vghcf;Paso a PROD — cubo_derechos_obtentor_ciencias_2030;Vistas;backlog;Baja;2026-12-22;2026-12-03 11:15;;https://app.clickup.com/t/1k59w4vghcf
+Victor Araneda;1k59w4vghce;Depositar en SFTP — cubo_secretos_comerciales_ciencias_2030;Vistas;backlog;Baja;2026-12-24;2026-12-03 11:15;;https://app.clickup.com/t/1k59w4vghce
+Victor Araneda;1k59w4vghcc;Paso a PROD — cubo_secretos_comerciales_ciencias_2030;Vistas;backlog;Baja;2026-12-22;2026-12-03 11:15;;https://app.clickup.com/t/1k59w4vghcc
+Victor Araneda;1k59w4vghcb;Depositar en SFTP — cubo_centro_anid_ciencias_2030;Vistas;backlog;Baja;2026-12-24;2026-12-03 11:15;;https://app.clickup.com/t/1k59w4vghcb
+Victor Araneda;1k59w4vghc9;Paso a PROD — cubo_centro_anid_ciencias_2030;Vistas;backlog;Baja;2026-12-22;2026-12-03 11:15;;https://app.clickup.com/t/1k59w4vghc9
+Victor Araneda;1k59w4vghc8;Depositar en SFTP — cubo_acuerdos_transferencia_ciencias_2030;Vistas;backlog;Baja;2026-12-24;2026-12-03 11:15;;https://app.clickup.com/t/1k59w4vghc8
+Victor Araneda;1k59w4vghc6;Paso a PROD — cubo_acuerdos_transferencia_ciencias_2030;Vistas;backlog;Baja;2026-12-22;2026-12-03 11:15;;https://app.clickup.com/t/1k59w4vghc6
+Victor Araneda;1k59w4vghc5;Depositar en SFTP — cubo_spinoffs_ciencias_2030;Vistas;backlog;Baja;2026-12-24;2026-12-03 11:15;;https://app.clickup.com/t/1k59w4vghc5
+Victor Araneda;1k59w4vghc3;Paso a PROD — cubo_spinoffs_ciencias_2030;Vistas;backlog;Baja;2026-12-22;2026-12-03 11:15;;https://app.clickup.com/t/1k59w4vghc3
+Victor Araneda;1k59w4vghc1;Depositar en SFTP — cubo_derechos_autor_ciencias_2030;Vistas;backlog;Baja;2026-12-24;2026-12-03 11:14;;https://app.clickup.com/t/1k59w4vghc1
+Victor Araneda;1k59w4vghbz;Paso a PROD — cubo_derechos_autor_ciencias_2030;Vistas;backlog;Baja;2026-12-22;2026-12-03 11:14;;https://app.clickup.com/t/1k59w4vghbz
+Victor Araneda;1k59w4vghby;Depositar en SFTP — cubo_patentes_no_prioridad_ciencias_2030;Vistas;backlog;Baja;2026-12-24;2026-12-03 11:14;;https://app.clickup.com/t/1k59w4vghby
+Victor Araneda;1k59w4vghbw;Paso a PROD — cubo_patentes_no_prioridad_ciencias_2030;Vistas;backlog;Baja;2026-12-22;2026-12-03 11:14;;https://app.clickup.com/t/1k59w4vghbw
+Victor Araneda;1k59w4vghbv;Depositar en SFTP — cubo_patentes_prioridad_ciencias_2030;Vistas;backlog;Baja;2026-12-24;2026-12-03 11:14;;https://app.clickup.com/t/1k59w4vghbv
+Victor Araneda;1k59w4vghbt;Paso a PROD — cubo_patentes_prioridad_ciencias_2030;Vistas;backlog;Baja;2026-12-22;2026-12-03 11:14;;https://app.clickup.com/t/1k59w4vghbt
+Victor Araneda;1k59w4vghbp;Depositar en SFTP — cubo_pa_estacion_regional_pa;Vistas;backlog;Alta;2027-01-07;2026-12-03 11:14;;https://app.clickup.com/t/1k59w4vghbp
+Victor Araneda;1k59w4vghbh;Depositar en SFTP — cubo_proyecto_creacion_artistica_pa;Vistas;backlog;Alta;2027-01-06;2026-12-03 11:14;;https://app.clickup.com/t/1k59w4vghbh
+Victor Araneda;1k59w4vghbc;Depositar en SFTP — cubo_persona_pa;Vistas;backlog;Alta;2026-12-31;2026-12-03 11:14;;https://app.clickup.com/t/1k59w4vghbc
+Victor Araneda;1k59w4vghb6;Depositar en SFTP — cubo_proyectos_divulgacion_pa;Vistas;backlog;Alta;2026-12-30;2026-12-03 11:12;;https://app.clickup.com/t/1k59w4vghb6
+Victor Araneda;1k59w4vghb1;Depositar en SFTP — cubo_contrato_pa;Vistas;backlog;Alta;2026-12-24;2026-12-03 11:12;;https://app.clickup.com/t/1k59w4vghb1
+Victor Araneda;1k59w4vghav;Depositar en SFTP — cubo_patentes_no_prioridad_pa;Vistas;backlog;Alta;2026-12-28;2026-12-03 11:12;;https://app.clickup.com/t/1k59w4vghav
+Victor Araneda;1k59w4vghab;Depositar en SFTP — cubo_patentes_prioridad_pa;Vistas;backlog;Alta;2026-12-23;2026-12-03 11:12;;https://app.clickup.com/t/1k59w4vghab
+Victor Araneda;1k59w4vgha6;Depositar en SFTP — cubo_decreto_acceso_academico_pa;Vistas;backlog;Alta;2027-01-05;2026-12-03 11:12;;https://app.clickup.com/t/1k59w4vgha6
+Victor Araneda;1k59w4vgh9y;Depositar en SFTP — cubo_decreto_pa;Vistas;backlog;Alta;2026-12-21;2026-12-03 11:11;;https://app.clickup.com/t/1k59w4vgh9y
+Victor Araneda;1k59w4vgh9m;Depositar en SFTP — cubo_grado_academico_uc_pa;Vistas;backlog;Alta;2026-12-23;2026-12-03 11:11;;https://app.clickup.com/t/1k59w4vgh9m
+Victor Araneda;1k59w4vgh9j;Paso a PROD — cubo_grado_academico_uc_pa;Vistas;backlog;Alta;2026-12-21;2026-12-03 11:11;;https://app.clickup.com/t/1k59w4vgh9j
+Victor Araneda;1k59w4vgh9g;Corregir — cubo_grado_academico_uc_pa;Vistas;backlog;Alta;2026-12-17;2026-12-03 11:11;;https://app.clickup.com/t/1k59w4vgh9g
+Victor Araneda;1k59w4vgh9f;Depositar en SFTP — cubo_centro_anid_pa;Vistas;backlog;Alta;2026-12-21;2026-12-03 11:11;;https://app.clickup.com/t/1k59w4vgh9f
+Victor Araneda;1k59w4vgh9d;Paso a PROD — cubo_centro_anid_pa;Vistas;backlog;Alta;2026-12-17;2026-12-03 11:11;;https://app.clickup.com/t/1k59w4vgh9d
+Victor Araneda;1k59w4vgh9b;Corregir — cubo_centro_anid_pa;Vistas;backlog;Alta;2026-12-15;2026-12-03 11:11;;https://app.clickup.com/t/1k59w4vgh9b
+Victor Araneda;1k59w4vgh9a;Depositar en SFTP — cubo_especialidades_medicas_pa;Vistas;backlog;Alta;2026-12-18;2026-12-03 11:11;;https://app.clickup.com/t/1k59w4vgh9a
+Victor Araneda;1k59w4vgh98;Paso a PROD — cubo_especialidades_medicas_pa;Vistas;backlog;Alta;2026-12-16;2026-12-03 11:11;;https://app.clickup.com/t/1k59w4vgh98
+Victor Araneda;1k59w4vgh96;Corregir — cubo_especialidades_medicas_pa;Vistas;backlog;Alta;2026-12-14;2026-12-03 11:11;;https://app.clickup.com/t/1k59w4vgh96
+Victor Araneda;1k59w4vgh95;Depositar en SFTP — cubo_proyectos_internos_pa;Vistas;backlog;Alta;2026-12-18;2026-12-03 11:11;;https://app.clickup.com/t/1k59w4vgh95
+Victor Araneda;1k59w4vgh8e;Depositar en SFTP — cubo_proyectos_internacionales_pa;Vistas;backlog;Alta;2026-12-18;2026-12-03 11:08;;https://app.clickup.com/t/1k59w4vgh8e
+Victor Araneda;1k59w4vgh89;Depositar en SFTP — cubo_proyectos_nacionales_pa;Vistas;backlog;Alta;2026-12-18;2026-12-03 11:08;;https://app.clickup.com/t/1k59w4vgh89
+Victor Araneda;1k59w4vgh84;Depositar en SFTP — cubo_cursos_dictados_pa;Vistas;backlog;Alta;2026-12-10;2026-12-03 11:08;;https://app.clickup.com/t/1k59w4vgh84
+Victor Araneda;1k59w4vgh83;Depositar en SFTP — cubo_secretos_comerciales_pa;Vistas;backlog;Alta;2026-12-11;2026-12-03 11:08;;https://app.clickup.com/t/1k59w4vgh83
+Victor Araneda;1k59w4vgh80;Depositar en SFTP — cubo_spinoffs_pa;Vistas;backlog;Alta;2026-12-11;2026-12-03 11:08;;https://app.clickup.com/t/1k59w4vgh80
+Victor Araneda;1k59w4vgh7x;Depositar en SFTP — cubo_acuerdos_tranferencia_pa;Vistas;backlog;Alta;2026-12-11;2026-12-03 11:08;;https://app.clickup.com/t/1k59w4vgh7x
+Victor Araneda;1k59w4vgh7u;Depositar en SFTP — cubo_derechos_obtentor_pa;Vistas;backlog;Alta;2026-12-04;2026-12-03 13:12;;https://app.clickup.com/t/1k59w4vgh7u
+Victor Araneda;1k59w4vgh7r;Depositar en SFTP — cubo_derechos_autor_pa;Vistas;backlog;Alta;2026-12-04;2026-12-03 13:12;;https://app.clickup.com/t/1k59w4vgh7r
+Victor Araneda;1k59w4vf2wq;Acordar con Ingeniería cómo se aplican las reglas de carga en Silver;Calidad de Datos;backlog;Normal;;2026-12-03 13:01;;https://app.clickup.com/t/1k59w4vf2wq
+Victor Araneda;1k59w4vf2wm;Definir el tag subdominio y los vocabularios de tags;Políticas y Estándares;backlog;Normal;;2026-12-02 17:51;;https://app.clickup.com/t/1k59w4vf2wm
+Victor Araneda;1k59w4vf2wd;Revisar el efecto de los renombres de estudiante en vistas y consumidores de dev;Soporte y Mantenciones;backlog;Normal;;2026-12-02 17:51;;https://app.clickup.com/t/1k59w4vf2wd
+Victor Araneda;1k59w4vf2wb;Pasar a producción los 35 VDP restantes de pcd;Soporte y Mantenciones;backlog;Normal;;2026-12-02 17:51;;https://app.clickup.com/t/1k59w4vf2wb
+Victor Araneda;1k59w4vf2w8;Unificar los cursos con dos códigos en estudiante.cursos;Soporte y Mantenciones;backlog;Normal;;2026-12-02 17:51;;https://app.clickup.com/t/1k59w4vf2w8
+Victor Araneda;1k59w4vf2w7;Completar columnas de estudiante.personas y estados_academicos respecto del esquema anterior;Soporte y Mantenciones;backlog;Normal;;2026-12-02 17:51;;https://app.clickup.com/t/1k59w4vf2w7
+Victor Araneda;1k59w4vf2w3;Renombrar rut y dv de master_data y general a rut_estudiante y dv_estudiante;Soporte y Mantenciones;backlog;Normal;;2026-12-02 17:51;;https://app.clickup.com/t/1k59w4vf2w3
+Victor Araneda;1k59w4veke7;INCIDENCIA - No llegan académicos a Silver;Productos base;backlog;Urgente;2026-12-04;2026-12-03 12:19;;https://app.clickup.com/t/1k59w4veke7
+Victor Araneda;86bax3g9j;Vistas DB cubo_grado_academico_no_uc_ciencias_2030;Vistas;inconsistencia;Baja;;2026-12-03 11:52;;https://app.clickup.com/t/86bax3g9j
+Victor Araneda;86bax35g0;Vistas DB cubo_especialidades_medicas_pa;Vistas;inconsistencia;Alta;;2026-12-03 11:45;;https://app.clickup.com/t/86bax35g0
+Victor Araneda;86bax32wu;Vistas DB cubo_centro_anid_pa;Vistas;inconsistencia;Alta;;2026-12-03 11:45;;https://app.clickup.com/t/86bax32wu
+Victor Araneda;86batyma4;Vistas DB grados_ciencia_2030;Vistas;inconsistencia;Baja;;2026-12-03 11:52;;https://app.clickup.com/t/86batyma4
+Victor Araneda;86batyje5;Vistas DB cubo_persona_ciencias_2030;Vistas;inconsistencia;Baja;;2026-12-03 11:40;;https://app.clickup.com/t/86batyje5
+Victor Araneda;86batyh7m;Vistas DB cubo_grado_academico_uc_pa;Vistas;inconsistencia;Alta;;2026-12-03 11:45;;https://app.clickup.com/t/86batyh7m
+Victor Araneda;86batygx5;Vistas DB cubo_grado_academ_ciencias_2030;Vistas;inconsistencia;Baja;;2026-12-03 11:52;;https://app.clickup.com/t/86batygx5
+Ignacio Marín;1k59w4vghbm;Paso a PROD — cubo_pa_estacion_regional_pa;Vistas;backlog;Alta;2027-01-04;2026-12-03 11:14;;https://app.clickup.com/t/1k59w4vghbm
+Ignacio Marín;1k59w4vghbj;Construir — cubo_pa_estacion_regional_pa;Vistas;backlog;Alta;2026-12-29;2026-12-03 11:14;;https://app.clickup.com/t/1k59w4vghbj
+Ignacio Marín;1k59w4vghbe;QA DEV — cubo_proyecto_creacion_artistica_pa;Vistas;backlog;Alta;2026-12-30;2026-12-03 11:14;;https://app.clickup.com/t/1k59w4vghbe
+Ignacio Marín;1k59w4vghb0;QA PROD — cubo_contrato_pa;Vistas;backlog;Alta;2026-12-23;2026-12-03 11:12;;https://app.clickup.com/t/1k59w4vghb0
+Ignacio Marín;1k59w4vgham;Paso a PROD — cubo_patentes_no_prioridad_pa;Vistas;backlog;Alta;2026-12-22;2026-12-03 11:12;;https://app.clickup.com/t/1k59w4vgham
+Ignacio Marín;1k59w4vghaj;Corregir — cubo_patentes_no_prioridad_pa;Vistas;backlog;Alta;2026-12-18;2026-12-03 11:12;;https://app.clickup.com/t/1k59w4vghaj
+Ignacio Marín;1k59w4vgha9;Paso a PROD — cubo_patentes_prioridad_pa;Vistas;backlog;Alta;2026-12-21;2026-12-03 11:12;;https://app.clickup.com/t/1k59w4vgha9
+Ignacio Marín;1k59w4vgha7;Corregir — cubo_patentes_prioridad_pa;Vistas;backlog;Alta;2026-12-17;2026-12-03 11:12;;https://app.clickup.com/t/1k59w4vgha7
+Ignacio Marín;1k59w4vgh9p;QA DEV — cubo_decreto_pa;Vistas;backlog;Alta;2026-12-16;2026-12-03 11:11;;https://app.clickup.com/t/1k59w4vgh9p
+Ignacio Marín;1k59w4vgh97;QA DEV — cubo_especialidades_medicas_pa;Vistas;backlog;Alta;2026-12-15;2026-12-03 11:11;;https://app.clickup.com/t/1k59w4vgh97
+Ignacio Marín;1k59w4vgh93;Paso a PROD — cubo_proyectos_internos_pa;Vistas;backlog;Alta;2026-12-16;2026-12-03 11:11;;https://app.clickup.com/t/1k59w4vgh93
+Ignacio Marín;1k59w4vgh8f;Construir — cubo_proyectos_internos_pa;Vistas;backlog;Alta;2026-12-10;2026-12-03 11:08;;https://app.clickup.com/t/1k59w4vgh8f
+Ignacio Marín;1k59w4vgh8c;Paso a PROD — cubo_proyectos_internacionales_pa;Vistas;backlog;Alta;2026-12-15;2026-12-03 11:08;;https://app.clickup.com/t/1k59w4vgh8c
+Ignacio Marín;1k59w4vgh87;Paso a PROD — cubo_proyectos_nacionales_pa;Vistas;backlog;Alta;2026-12-14;2026-12-03 11:08;;https://app.clickup.com/t/1k59w4vgh87
+Ignacio Marín;1k59w4vg54w;QA DEV;Productos base;intake;Urgente;2026-12-11;2026-12-03 12:19;;https://app.clickup.com/t/1k59w4vg54w
+Ignacio Marín;86bbmx6x1;QA DEV;Productos base;intake;Normal;2026-12-16;2026-12-03 11:07;;https://app.clickup.com/t/86bbmx6x1
+Ignacio Marín;86bb1q7zg;Documentación;Productos base;backlog;Normal;2026-12-11;2026-12-03 11:07;;https://app.clickup.com/t/86bb1q7zg
+Ignacio Marín;86bax3hrr;Vistas DB cubo_patentes_prioridad_pa;Vistas;inconsistencia;Alta;;2026-12-03 11:45;;https://app.clickup.com/t/86bax3hrr
+Ignacio Marín;86bavwugy;Vistas DB cubo_proyectos_internos_pa;Vistas;backlog;Alta;;2026-12-03 11:45;bloqueada;https://app.clickup.com/t/86bavwugy
+Ignacio Marín;86bavwp6u;Vistas DB cubo_proyectos_internacionales_pa;Vistas;inconsistencia;Alta;;2026-12-09 08:00;;https://app.clickup.com/t/86bavwp6u
+Ignacio Marín;86baudd8p;Vistas DB cubo_proyectos_nacionales_pa;Vistas;inconsistencia;Alta;;2026-12-04 09:56;;https://app.clickup.com/t/86baudd8p
+Ignacio Marín;86baubzq8;Vistas DB cubo_academico_cddoc;Vistas;inconsistencia;Baja;;2026-12-03 11:50;;https://app.clickup.com/t/86baubzq8
+Ignacio Marín;86baubzc4;Vistas DB cubo_funcionario_cddoc;Vistas;inconsistencia;Baja;;2026-12-03 11:50;;https://app.clickup.com/t/86baubzc4
+Ignacio Marín;86bauadv5;Vistas DB cubo_pa_estacion_regional_pa;Vistas;backlog;Alta;;2026-12-03 11:46;bloqueada;https://app.clickup.com/t/86bauadv5
+Ignacio Marín;86batyhxr;Vistas DB cubo_patentes_no_prioridad_pa;Vistas;inconsistencia;Alta;;2026-12-03 11:45;;https://app.clickup.com/t/86batyhxr
+Ignacio Marín;86batydnm;Vistas DB cubo_academico_sipa;Vistas;backlog;Baja;;2026-12-03 11:51;;https://app.clickup.com/t/86batydnm
+Ignacio Marín;86b8u1aku;Vistas DB cubo_funcionario_sipa;Vistas;backlog;Baja;;2026-12-03 11:51;;https://app.clickup.com/t/86b8u1aku
+Karina Oportus;1k59w4vghbr;QA DEV — cubo_derechos_obtentor_ciencias_2030;Vistas;backlog;Baja;2026-12-21;2026-12-03 11:14;;https://app.clickup.com/t/1k59w4vghbr
+Karina Oportus;1k59w4vghbq;QA DEV — cubo_secretos_comerciales_ciencias_2030;Vistas;backlog;Baja;2026-12-21;2026-12-03 11:14;;https://app.clickup.com/t/1k59w4vghbq
+Karina Oportus;1k59w4vghbf;Paso a PROD — cubo_proyecto_creacion_artistica_pa;Vistas;backlog;Alta;2027-01-04;2026-12-03 11:14;;https://app.clickup.com/t/1k59w4vghbf
+Karina Oportus;1k59w4vghbd;Construir — cubo_proyecto_creacion_artistica_pa;Vistas;backlog;Alta;2026-12-29;2026-12-03 11:14;;https://app.clickup.com/t/1k59w4vghbd
+Karina Oportus;1k59w4vghb9;QA DEV — cubo_persona_pa;Vistas;backlog;Alta;2026-12-28;2026-12-03 11:14;;https://app.clickup.com/t/1k59w4vghb9
+Karina Oportus;1k59w4vghb3;QA DEV — cubo_proyectos_divulgacion_pa;Vistas;backlog;Alta;2026-12-24;2026-12-03 11:12;;https://app.clickup.com/t/1k59w4vghb3
+Karina Oportus;1k59w4vghay;QA DEV — cubo_contrato_pa;Vistas;backlog;Alta;2026-12-18;2026-12-03 11:12;;https://app.clickup.com/t/1k59w4vghay
+Karina Oportus;1k59w4vghaa;QA PROD — cubo_patentes_prioridad_pa;Vistas;backlog;Alta;2026-12-22;2026-12-03 11:12;;https://app.clickup.com/t/1k59w4vghaa
+Karina Oportus;1k59w4vgha8;QA DEV — cubo_patentes_prioridad_pa;Vistas;backlog;Alta;2026-12-18;2026-12-03 11:12;;https://app.clickup.com/t/1k59w4vgha8
+Karina Oportus;1k59w4vgha4;Paso a PROD — cubo_decreto_acceso_academico_pa;Vistas;backlog;Alta;2026-12-30;2026-12-03 11:12;;https://app.clickup.com/t/1k59w4vgha4
+Karina Oportus;1k59w4vgh9q;Paso a PROD — cubo_decreto_pa;Vistas;backlog;Alta;2026-12-17;2026-12-03 11:11;;https://app.clickup.com/t/1k59w4vgh9q
+Karina Oportus;1k59w4vgh9h;QA DEV — cubo_grado_academico_uc_pa;Vistas;backlog;Alta;2026-12-18;2026-12-03 11:11;;https://app.clickup.com/t/1k59w4vgh9h
+Karina Oportus;1k59w4vf3gc;Build;Productos base;intake;Urgente;2026-12-14;2026-12-04 21:51;;https://app.clickup.com/t/1k59w4vf3gc
+Karina Oportus;1k59w4vf3ga;Exploración Silver;Productos base;intake;Urgente;2026-12-10;2026-12-04 21:51;;https://app.clickup.com/t/1k59w4vf3ga
+Karina Oportus;86bbw4zkq;Vistas DB cubo_decreto_acceso_academico_pa;Vistas;build;Alta;;2026-12-04 16:07;ready_for_pull;https://app.clickup.com/t/86bbw4zkq
+Karina Oportus;86bbmx6x4;Documentación;Productos base;intake;Normal;2026-12-17;2026-12-03 11:07;;https://app.clickup.com/t/86bbmx6x4
+Karina Oportus;86bbmx6wv;Build;Productos base;build;Normal;2026-12-14;2026-12-03 11:07;;https://app.clickup.com/t/86bbmx6wv
+Karina Oportus;86bavu594;Vistas DB cubo_proyecto_creacion_artistica_pa;Vistas;backlog;Alta;;2026-12-03 11:46;bloqueada;https://app.clickup.com/t/86bavu594
+Karina Oportus;86baudfxp;Vistas DB cubo_decreto_pa;Vistas;build;Alta;;2026-12-04 16:09;ready_for_pull;https://app.clickup.com/t/86baudfxp
+Karina Oportus;86bauddhr;Vistas DB cubo_decreto_saga;Vistas;inconsistencia;Baja;;2026-12-03 11:52;;https://app.clickup.com/t/86bauddhr
+Karina Oportus;86baubmr0;Vistas DB cubo_decreto_ciencias_2030;Vistas;inconsistencia;Baja;;2026-12-03 11:51;;https://app.clickup.com/t/86baubmr0
+Belén Zelada;1k59w4vghbk;QA DEV — cubo_pa_estacion_regional_pa;Vistas;backlog;Alta;2026-12-30;2026-12-03 11:14;;https://app.clickup.com/t/1k59w4vghbk
+Belén Zelada;1k59w4vghba;Paso a PROD — cubo_persona_pa;Vistas;backlog;Alta;2026-12-29;2026-12-03 11:14;;https://app.clickup.com/t/1k59w4vghba
+Belén Zelada;1k59w4vghb7;Construir — cubo_persona_pa;Vistas;backlog;Alta;2026-12-23;2026-12-03 11:12;;https://app.clickup.com/t/1k59w4vghb7
+Belén Zelada;1k59w4vghb4;Paso a PROD — cubo_proyectos_divulgacion_pa;Vistas;backlog;Alta;2026-12-28;2026-12-03 11:12;;https://app.clickup.com/t/1k59w4vghb4
+Belén Zelada;1k59w4vghb2;Construir — cubo_proyectos_divulgacion_pa;Vistas;backlog;Alta;2026-12-21;2026-12-03 11:12;;https://app.clickup.com/t/1k59w4vghb2
+Belén Zelada;1k59w4vghaz;Paso a PROD — cubo_contrato_pa;Vistas;backlog;Alta;2026-12-21;2026-12-03 11:12;;https://app.clickup.com/t/1k59w4vghaz
+Belén Zelada;1k59w4vghax;Corregir — cubo_contrato_pa;Vistas;backlog;Alta;2026-12-17;2026-12-03 11:12;;https://app.clickup.com/t/1k59w4vghax
+Belén Zelada;1k59w4vghak;QA DEV — cubo_patentes_no_prioridad_pa;Vistas;backlog;Alta;2026-12-21;2026-12-03 11:12;;https://app.clickup.com/t/1k59w4vghak
+Belén Zelada;1k59w4vgha3;QA DEV — cubo_decreto_acceso_academico_pa;Vistas;backlog;Alta;2026-12-28;2026-12-03 11:12;;https://app.clickup.com/t/1k59w4vgha3
+Belén Zelada;1k59w4vgh9c;QA DEV — cubo_centro_anid_pa;Vistas;backlog;Alta;2026-12-16;2026-12-03 11:11;;https://app.clickup.com/t/1k59w4vgh9c
+Belén Zelada;1k59w4vgh94;QA PROD — cubo_proyectos_internos_pa;Vistas;backlog;Alta;2026-12-17;2026-12-03 11:11;;https://app.clickup.com/t/1k59w4vgh94
+Belén Zelada;1k59w4vgh92;QA DEV — cubo_proyectos_internos_pa;Vistas;backlog;Alta;2026-12-15;2026-12-03 11:11;;https://app.clickup.com/t/1k59w4vgh92
+Belén Zelada;1k59w4vgh8d;QA PROD — cubo_proyectos_internacionales_pa;Vistas;backlog;Alta;2026-12-17;2026-12-03 11:08;;https://app.clickup.com/t/1k59w4vgh8d
+Belén Zelada;1k59w4vgh8b;QA DEV — cubo_proyectos_internacionales_pa;Vistas;backlog;Alta;2026-12-14;2026-12-03 11:08;;https://app.clickup.com/t/1k59w4vgh8b
+Belén Zelada;1k59w4vgh88;QA PROD — cubo_proyectos_nacionales_pa;Vistas;backlog;Alta;2026-12-16;2026-12-03 11:08;;https://app.clickup.com/t/1k59w4vgh88
+Belén Zelada;1k59w4vgh86;QA DEV — cubo_proyectos_nacionales_pa;Vistas;backlog;Alta;2026-12-11;2026-12-03 11:08;;https://app.clickup.com/t/1k59w4vgh86
+Belén Zelada;1k59w4vg54x;Documentación;Productos base;intake;Urgente;2026-12-11;2026-12-03 12:19;;https://app.clickup.com/t/1k59w4vg54x
+Belén Zelada;1k59w4vg54v;Build;Productos base;intake;Urgente;2026-12-10;2026-12-03 12:19;;https://app.clickup.com/t/1k59w4vg54v
+Belén Zelada;86bcty5az;Desarrollo;Tablas de referencia;backlog;Alta;;2026-12-02 17:51;;https://app.clickup.com/t/86bcty5az
+Belén Zelada;86bbw4z06;Vistas DB cubo_contrato_pa;Vistas;inconsistencia;Alta;;2026-12-03 11:46;;https://app.clickup.com/t/86bbw4z06
+Belén Zelada;86bb1qa3f;Documentación;Productos base;backlog;Normal;2026-12-14;2026-12-03 11:07;;https://app.clickup.com/t/86bb1qa3f
+Belén Zelada;86bb1qa31;Build;Productos base;build;Normal;2026-12-04;2026-12-03 11:07;;https://app.clickup.com/t/86bb1qa31
+Belén Zelada;86bavwfdr;Vistas DB cubo_proyectos_divulgacion_pa;Vistas;backlog;Alta;;2026-12-03 11:46;bloqueada;https://app.clickup.com/t/86bavwfdr
+Belén Zelada;86baudadz;Vistas DB cubo_contrato_ciencias_2030;Vistas;inconsistencia;Baja;;2026-12-03 11:51;;https://app.clickup.com/t/86baudadz
+Belén Zelada;86batyjhg;Vistas DB cubo_persona_pa;Vistas;backlog;Alta;;2026-12-03 11:46;bloqueada;https://app.clickup.com/t/86batyjhg
+Belén Zelada;86batyefg;Vistas DB cubo_contrato_saga;Vistas;inconsistencia;Baja;;2026-12-03 11:52;;https://app.clickup.com/t/86batyefg
+Patricio Alarcón;1k59w4vghcm;Reporte consolidado de verificación de la migración DWI;Revisiones;intake;Alta;2027-01-29;2026-12-03 13:20;;https://app.clickup.com/t/1k59w4vghcm
+Patricio Alarcón;1k59w4vghcg;QA PROD — cubo_derechos_obtentor_ciencias_2030;Vistas;backlog;Baja;2026-12-23;2026-12-03 11:15;;https://app.clickup.com/t/1k59w4vghcg
+Patricio Alarcón;1k59w4vghcd;QA PROD — cubo_secretos_comerciales_ciencias_2030;Vistas;backlog;Baja;2026-12-23;2026-12-03 11:15;;https://app.clickup.com/t/1k59w4vghcd
+Patricio Alarcón;1k59w4vghca;QA PROD — cubo_centro_anid_ciencias_2030;Vistas;backlog;Baja;2026-12-23;2026-12-03 11:15;;https://app.clickup.com/t/1k59w4vghca
+Patricio Alarcón;1k59w4vghc7;QA PROD — cubo_acuerdos_transferencia_ciencias_2030;Vistas;backlog;Baja;2026-12-23;2026-12-03 11:15;;https://app.clickup.com/t/1k59w4vghc7
+Patricio Alarcón;1k59w4vghc4;QA PROD — cubo_spinoffs_ciencias_2030;Vistas;backlog;Baja;2026-12-23;2026-12-03 11:15;;https://app.clickup.com/t/1k59w4vghc4
+Patricio Alarcón;1k59w4vghc0;QA PROD — cubo_derechos_autor_ciencias_2030;Vistas;backlog;Baja;2026-12-23;2026-12-03 11:14;;https://app.clickup.com/t/1k59w4vghc0
+Patricio Alarcón;1k59w4vghbx;QA PROD — cubo_patentes_no_prioridad_ciencias_2030;Vistas;backlog;Baja;2026-12-23;2026-12-03 11:14;;https://app.clickup.com/t/1k59w4vghbx
+Patricio Alarcón;1k59w4vghbu;QA PROD — cubo_patentes_prioridad_ciencias_2030;Vistas;backlog;Baja;2026-12-23;2026-12-03 11:14;;https://app.clickup.com/t/1k59w4vghbu
+Patricio Alarcón;1k59w4vghbn;QA PROD — cubo_pa_estacion_regional_pa;Vistas;backlog;Alta;2027-01-06;2026-12-03 11:14;;https://app.clickup.com/t/1k59w4vghbn
+Patricio Alarcón;1k59w4vghbg;QA PROD — cubo_proyecto_creacion_artistica_pa;Vistas;backlog;Alta;2027-01-05;2026-12-03 11:14;;https://app.clickup.com/t/1k59w4vghbg
+Patricio Alarcón;1k59w4vghbb;QA PROD — cubo_persona_pa;Vistas;backlog;Alta;2026-12-30;2026-12-03 11:14;;https://app.clickup.com/t/1k59w4vghbb
+Patricio Alarcón;1k59w4vghb5;QA PROD — cubo_proyectos_divulgacion_pa;Vistas;backlog;Alta;2026-12-29;2026-12-03 11:12;;https://app.clickup.com/t/1k59w4vghb5
+Patricio Alarcón;1k59w4vghan;QA PROD — cubo_patentes_no_prioridad_pa;Vistas;backlog;Alta;2026-12-24;2026-12-03 11:12;;https://app.clickup.com/t/1k59w4vghan
+Patricio Alarcón;1k59w4vgha5;QA PROD — cubo_decreto_acceso_academico_pa;Vistas;backlog;Alta;2027-01-04;2026-12-03 11:12;;https://app.clickup.com/t/1k59w4vgha5
+Patricio Alarcón;1k59w4vgh9r;QA PROD — cubo_decreto_pa;Vistas;backlog;Alta;2026-12-18;2026-12-03 11:11;;https://app.clickup.com/t/1k59w4vgh9r
+Patricio Alarcón;1k59w4vgh9k;QA PROD — cubo_grado_academico_uc_pa;Vistas;backlog;Alta;2026-12-22;2026-12-03 11:11;;https://app.clickup.com/t/1k59w4vgh9k
+Patricio Alarcón;1k59w4vgh9e;QA PROD — cubo_centro_anid_pa;Vistas;backlog;Alta;2026-12-18;2026-12-03 11:11;;https://app.clickup.com/t/1k59w4vgh9e
+Patricio Alarcón;1k59w4vgh99;QA PROD — cubo_especialidades_medicas_pa;Vistas;backlog;Alta;2026-12-17;2026-12-03 11:11;;https://app.clickup.com/t/1k59w4vgh99
+Patricio Alarcón;1k59w4vgh82;QA PROD — cubo_secretos_comerciales_pa;Vistas;backlog;Alta;2026-12-10;2026-12-03 11:08;;https://app.clickup.com/t/1k59w4vgh82
+Patricio Alarcón;1k59w4vgh7z;QA PROD — cubo_spinoffs_pa;Vistas;backlog;Alta;2026-12-10;2026-12-03 11:08;;https://app.clickup.com/t/1k59w4vgh7z
+Patricio Alarcón;1k59w4vg54z;QA PROD;Productos base;intake;Urgente;2026-12-15;2026-12-03 12:19;;https://app.clickup.com/t/1k59w4vg54z
+Patricio Alarcón;86bbmx6x9;QA PROD;Productos base;intake;Normal;2026-12-18;2026-12-03 11:07;;https://app.clickup.com/t/86bbmx6x9
+Patricio Alarcón;86bbhygh5;Entregar levantamiento Info. Personal a equipo de Portafolio;Portafolio Académico;backlog;Sin prioridad;;2026-09-07 09:05;;https://app.clickup.com/t/86bbhygh5
+Patricio Alarcón;86bb1qdt5;QA PROD;Productos base;backlog;Normal;2026-12-10;2026-12-03 11:07;;https://app.clickup.com/t/86bb1qdt5
+Patricio Alarcón;86bb1qa43;QA PROD;Productos base;backlog;Normal;2026-12-16;2026-12-03 11:07;;https://app.clickup.com/t/86bb1qa43
+Patricio Alarcón;86bb1q7zr;QA PROD;Productos base;backlog;Normal;2026-12-15;2026-12-03 11:07;;https://app.clickup.com/t/86bb1q7zr
+Patricio Alarcón;86bb1q6j4;QA PROD;Productos base;backlog;Urgente;2026-12-11;2026-12-03 12:19;;https://app.clickup.com/t/86bb1q6j4

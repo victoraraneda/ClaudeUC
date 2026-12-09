@@ -7,7 +7,9 @@
  "feriados": {
   "2026-12-08": "feriado (8-dic)",
   "2026-12-25": "feriado (25-dic)",
-  "2027-01-01": "feriado (1-ene)"
+  "2027-01-01": "feriado (1-ene)",
+  "2026-12-07": "sin trabajo (7-dic)",
+  "2026-12-24": "libre (24-dic)"
  },
  "hitos": [
   {
@@ -19,8 +21,8 @@
    "fecha": "2026-12-11"
   },
   {
-   "etiqueta": "Cierre de pasos críticos antes de Navidad (23-dic)",
-   "fecha": "2026-12-23"
+   "etiqueta": "Cierre de pasos críticos antes de Navidad (22-dic; 23 solo hasta mediodía)",
+   "fecha": "2026-12-22"
   },
   {
    "etiqueta": "Meta de entrega del Coordinador (29-ene)",
@@ -221,5 +223,14 @@
     ]
    }
   ]
+ },
+ "medios_dias": {
+  "2026-12-23": "medio día (hasta mediodía)",
+  "2026-12-31": "medio día (hasta mediodía)"
+ },
+ "jornada": {
+  "lunes_a_jueves": "09:00-17:20",
+  "viernes": "09:00-14:30",
+  "medio_dia": "09:00-12:00"
  }
 }

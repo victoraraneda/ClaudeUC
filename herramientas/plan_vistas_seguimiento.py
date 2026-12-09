@@ -31,11 +31,14 @@ def leer(ruta):
 def sid(url): return url.rsplit("/", 1)[-1]
 
 
+NOLAB = set()  # días sin trabajo (feriados y días libres de config.json)
+
+
 def habiles(a, b):
     n, d = 0, a
     while d < b:
         d += dt.timedelta(days=1)
-        if d.weekday() < 5: n += 1
+        if d.weekday() < 5 and d not in NOLAB: n += 1
     return n
 
 
@@ -152,6 +155,15 @@ def est_celda(t):
     return "pend"
 
 
+def agrupar_antes(tipo, datos, ini, ANTES):
+    if tipo == "bar":
+        a, b = datos
+        return (ANTES if a < ini else a, b) if b >= ini or a < ini else datos
+    out = defaultdict(list)
+    for k, v in datos.items(): out[ANTES if k < ini else k] += v
+    return out
+
+
 def celda(tipo, datos, d):
     """Devuelve (color, texto) o None."""
     if tipo == "bar": return (None, "") if datos[0] <= d <= datos[1] else None
@@ -166,17 +178,21 @@ def celda(tipo, datos, d):
 def generar_gantt(ts, cfg, hoy, prefijo, base_dir):
     ini, fin = D(cfg["ventana"][0]), D(cfg["ventana"][1]); ini_plan = D(cfg["inicio_plan"])
     fer = {D(k): v for k, v in cfg["feriados"].items()}
+    med = {D(k): v for k, v in cfg.get("medios_dias", {}).items()}
+    ini = max(ini, ini_plan)
     dias = [ini + dt.timedelta(days=i) for i in range((fin - ini).days + 1) if (ini + dt.timedelta(days=i)).weekday() < 5]
-    G = {p: filas_gantt(p, ts, cfg, hoy) for p in ORDEN}
+    ANTES = dt.date.min  # columna que agrupa todo lo anterior al inicio del plan
+    G = {p: [(l, c, t, agrupar_antes(t, d, ini, ANTES)) for l, c, t, d in filas_gantt(p, ts, cfg, hoy)] for p in ORDEN}
+    dias = [ANTES] + dias
     wb = openpyxl.Workbook(); wb.remove(wb.active)
     for p in ORDEN:
         ws = wb.create_sheet(p.split()[0])
         ws.cell(1, 1, f"{p} ({CARGO[p]}) · estado al {hoy:%d-%m-%Y}").font = Font(bold=True, size=13, color="1F3864")
-        ws.cell(2, 1, "Inicio del plan: %s. Verde claro con ✓ = tarea cerrada en ClickUp; rojo oscuro con ! = abierta y vencida; color del tipo = pendiente; número = cantidad de tareas ese día; rosado = feriado; gris = antes del inicio del plan; azul oscuro = hoy." % f"{ini_plan:%d-%m-%Y}").font = Font(italic=True, size=9)
+        ws.cell(2, 1, "Inicio del plan: %s. Verde claro con ✓ = tarea cerrada en ClickUp; rojo oscuro con ! = abierta y vencida; color del tipo = pendiente; número = cantidad de tareas ese día; rosado = feriado o día libre; amarillo = medio día; gris «Antes» = lo anterior al inicio del plan (3 al 8-dic); azul oscuro = hoy." % f"{ini_plan:%d-%m-%Y}").font = Font(italic=True, size=9)
         ws.cell(4, 1, "Actividad"); ws.cell(4, 2, "Tipo")
         for i, d in enumerate(dias):
-            ws.cell(3, 3 + i, f"{d:%d-%m}" if d.weekday() == 0 or i == 0 else "").font = Font(bold=True, size=8)
-            c = ws.cell(4, 3 + i, f"{'LMXJV'[d.weekday()]}\n{d.day}"); c.alignment = Alignment(horizontal="center", wrap_text=True)
+            ws.cell(3, 3 + i, "" if d == ANTES else (f"{d:%d-%m}" if d.weekday() == 0 or i == 1 else "")).font = Font(bold=True, size=8)
+            c = ws.cell(4, 3 + i, "Antes" if d == ANTES else f"{'LMXJV'[d.weekday()]}\n{d.day}"); c.alignment = Alignment(horizontal="center", wrap_text=True)
             ws.column_dimensions[get_column_letter(3 + i)].width = 4.2
         for c in range(1, 3 + len(dias)):
             ws.cell(4, c).font = hf; ws.cell(4, c).fill = PatternFill("solid", fgColor="C00000" if (c >= 3 and dias[c - 3] == hoy) else "1F3864")
@@ -186,7 +202,8 @@ def generar_gantt(ts, cfg, hoy, prefijo, base_dir):
             for i, d in enumerate(dias):
                 c = ws.cell(r, 3 + i); c.border = bd
                 if d in fer: c.fill = PatternFill("solid", fgColor="F8CBAD")
-                elif d < ini_plan: c.fill = PatternFill("solid", fgColor="E7E6E6")
+                elif d in med: c.fill = PatternFill("solid", fgColor="FFE699")
+                elif d == ANTES: c.fill = PatternFill("solid", fgColor="E7E6E6")
                 x = celda(tipo, datos, d)
                 if x:
                     k, txt = x
@@ -201,22 +218,23 @@ def generar_gantt(ts, cfg, hoy, prefijo, base_dir):
     css = ("@page{size:A4 landscape;margin:9mm}body{font-family:Segoe UI,Arial,sans-serif;font-size:8.5pt;color:#222}h1{font-size:14pt;color:#1F3864;margin:0 0 4px}h2{font-size:12pt;color:#1F3864;margin:0 0 6px}p{margin:2px 0}"
            "section{page-break-after:always}table.g{border-collapse:collapse;width:100%;table-layout:fixed}table.g td,table.g th{border:1px solid #d9d9d9;padding:0;height:17px;overflow:hidden}"
            "th.a,td.a{width:250px;text-align:left;padding:1px 4px;font-size:7.4pt;white-space:normal;line-height:1.1}th.s{background:#1F3864;color:#fff;font-size:6.8pt}"
-           "th.d{background:#D9E1F2;font-size:5.8pt;font-weight:400;line-height:1}th.d.f{background:#F8CBAD}th.d.h{background:#C00000;color:#fff}td.f{background:#F8CBAD}td.p{background:#E7E6E6}.sw{display:inline-block;width:8px;height:8px;margin-right:4px;vertical-align:middle}.lg{margin-right:12px;font-size:8pt;white-space:nowrap}")
+           "th.d{background:#D9E1F2;font-size:5.8pt;font-weight:400;line-height:1}th.d.f{background:#F8CBAD}th.d.h{background:#C00000;color:#fff}td.f{background:#F8CBAD}td.p{background:#E7E6E6}td.m{background:#FFE699}th.d.m{background:#FFE699}.sw{display:inline-block;width:8px;height:8px;margin-right:4px;vertical-align:middle}.lg{margin-right:12px;font-size:8pt;white-space:nowrap}")
     cuerpo = [f"<section><h1>Gantt del plan de las 70 vistas, por persona · estado al {hoy:%d-%m-%Y}</h1>",
-              f"<p>Inicio del plan: <b>{ini_plan:%A %d-%m-%Y}</b> (las columnas grises son anteriores). Solo días hábiles. Los colores de cumplimiento salen del estado de cada tarea en ClickUp.</p>",
+              f"<p>Inicio del plan: <b>{ini_plan:%A %d-%m-%Y}</b> (la columna gris «Antes» junta todo lo anterior: 3 al 8 dic). Solo días hábiles; rosado = feriado o día libre (7, 8, 24, 25-dic y 1-ene); amarillo = se trabaja hasta el mediodía (23 y 31-dic). Los colores de cumplimiento salen del estado de cada tarea en ClickUp.</p>",
               f"<p style='margin-top:6px'>{leyenda}</p>",
               "<p style='margin-top:6px'><b>Cómo leer:</b> una barra continua es trabajo del plan (propuesta). Una celda con marca es una tarea de ClickUp en su fecha de vencimiento: color del tipo = pendiente; verde claro con ✓ = cerrada; rojo con ! = abierta y vencida; el número es la cantidad de tareas ese día. Las tareas de ClickUp solo tienen fecha de vencimiento, no de inicio.</p></section>"]
     for p in ORDEN:
         sem = []
         for i, d in enumerate(dias):
-            if d.weekday() == 0 or i == 0: sem.append([d, 1])
+            if d == ANTES: sem.append([d, 1])
+            elif d.weekday() == 0 or i == 1: sem.append([d, 1])
             else: sem[-1][1] += 1
-        h = [f"<section><h2>{html.escape(p)} ({CARGO[p]})</h2><table class='g'><thead><tr><th class='a' rowspan='2'>Actividad</th>" + "".join(f"<th colspan='{n}' class='s'>{d:%d-%m}</th>" for d, n in sem) + "</tr><tr>"
-             + "".join(f"<th class='d{' f' if d in fer else (' h' if d == hoy else '')}'>{'LMXJV'[d.weekday()]}<br>{d.day}</th>" for d in dias) + "</tr></thead><tbody>"]
+        h = [f"<section><h2>{html.escape(p)} ({CARGO[p]})</h2><table class='g'><thead><tr><th class='a' rowspan='2'>Actividad</th>" + "".join(f"<th colspan='{n}' class='s'>{'Antes' if d == ANTES else f'{d:%d-%m}'}</th>" for d, n in sem) + "</tr><tr>"
+             + "".join(f"<th class='d{' f' if d in fer else (' m' if d in med else (' h' if d == hoy else ''))}'>{'' if d == ANTES else 'LMXJV'[d.weekday()] + '<br>' + str(d.day)}</th>" for d in dias) + "</tr></thead><tbody>"]
         for lab, cat, tipo, datos in G[p]:
             h.append(f"<tr><td class='a'><span class='sw' style='background:#{COL[cat]}'></span>{html.escape(lab)}</td>")
             for d in dias:
-                x = celda(tipo, datos, d); cls = "f" if d in fer else ("p" if d < ini_plan else "")
+                x = celda(tipo, datos, d); cls = "f" if d in fer else ("m" if d in med else ("p" if d == ANTES else ""))
                 if x:
                     k, txt = x; color = {"hecha": HECHO, "vencida": VENCIDA}.get(k, COL[cat]) if k else COL[cat]
                     fg = "#1F3864" if k == "hecha" else "#fff"
@@ -249,10 +267,12 @@ def main():
     base_p = pathlib.Path(x.base) if x.base else sorted((raiz / "planes" / "plan_vistas").glob("linea_base_*.csv"))[-1]
     cfg_p = pathlib.Path(x.config) if x.config else raiz / "planes" / "plan_vistas" / "config.json"
     hoy = D(x.hoy); cfg = json.load(open(cfg_p, encoding="utf-8"))
+    NOLAB.update(D(k) for k in cfg["feriados"])
     ts = estado_tareas(leer(base_p), leer(x.abiertas), leer(x.cerradas) if x.cerradas and os.path.exists(x.cerradas) else [], hoy)
     res = resumen(ts, hoy); salida = raiz / "planes" / "plan_vistas"
     excel_cumplimiento(ts, res, hoy, str(salida / f"{hoy:%Y-%m-%d}_cumplimiento.xlsx"))
-    generar_gantt(ts, cfg, hoy, f"{hoy:%Y-%m-%d}", salida)
+    import plan_vistas_gantt
+    plan_vistas_gantt.generar(ts, cfg, hoy, f"{hoy:%Y-%m-%d}", salida, res)
     print(f"ARCHIVOS: {salida}\\{hoy:%Y-%m-%d}_cumplimiento.xlsx | _gantt.xlsx | _gantt.pdf | tareas del plan: {len(ts)} | sin información: {res['Total']['sin_info']}")
     print(bloque_md(res, ts, hoy))
 
