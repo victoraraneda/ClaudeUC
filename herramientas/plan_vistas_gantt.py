@@ -33,9 +33,10 @@ def estado(t):
     return "pend"
 
 
-def etiqueta(t):
+def etiqueta(t, prod=None):
     if t["paso"]: return f"{t['paso']}: {t['vista'] or t['nombre']}"
-    return t["nombre"][:70]
+    nom = t["nombre"][:48]
+    return f"{nom} · {prod[t['id']]}" if prod and t["id"] in prod and prod[t["id"]] not in nom else nom
 
 
 def preparar(ts, cfg, hoy):
@@ -56,7 +57,7 @@ def preparar(ts, cfg, hoy):
             for t in sorted([t for t in mine if t["paso"] == paso], key=lambda t: (t["venc"], t["vista"])):
                 filas.append((f"Tareas de vistas · {paso}", etiqueta(t), "task", {clamp(t["venc"]): (estado(t), ABR[paso])}, estado(t)))
         for t in sorted([t for t in mine if not t["paso"]], key=lambda t: t["venc"]):
-            filas.append(("Tareas de producto y otras", etiqueta(t), "task", {clamp(t["venc"]): (estado(t), "P")}, estado(t)))
+            filas.append(("Productos que necesitan las vistas", etiqueta(t, cfg.get("producto_de")), "task", {clamp(t["venc"]): (estado(t), "P")}, estado(t)))
         G[p] = filas
     return ini_plan, fer, med, ANTES, dias, G
 
@@ -140,7 +141,7 @@ def pdf(ts, cfg, hoy, ruta, pre, resumen_por):
     css = ("@page{size:A3 landscape;margin:10mm}body{font-family:Segoe UI,Arial,sans-serif;color:#222;font-size:10pt}h1{font-size:19pt;color:#1F3864;margin:0 0 6px}"
            "p{margin:3px 0}section{page-break-after:always}table.g{border-collapse:collapse;width:100%;table-layout:fixed}"
            "table.g td,table.g th{border:1px solid #cfcfcf;padding:0;height:21px;overflow:hidden}thead{display:table-header-group}tr{page-break-inside:avoid}"
-           "td.a{width:330px;text-align:left;padding:1px 6px;font-size:9pt;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}th.a{width:330px;background:#1F3864;color:#fff;font-size:10pt}"
+           "td.a{width:380px;text-align:left;padding:1px 6px;font-size:9pt;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}th.a{width:380px;background:#1F3864;color:#fff;font-size:10pt}"
            "th.d{background:#1F3864;color:#fff;font-size:8pt;font-weight:600;line-height:1.05;height:30px}th.d.h{background:#C00000}th.d.l{background:#E8A0A0;color:#222}th.d.m{background:#FFE699;color:#222}"
            "td.l{background:#F4B6B6}td.m{background:#FFE699}td.p{background:#E7E6E6}td.hr{font-size:7.5pt;text-align:center;background:#F2F2F2;color:#444}td.cn{font-size:8pt;text-align:center;background:#F2F2F2;font-weight:700}"
            "tr.gr td{background:#595959;color:#fff;font-weight:700;font-size:9pt;padding:1px 6px;height:20px}.sw{display:inline-block;width:12px;height:12px;margin-right:5px;vertical-align:middle;border-radius:2px}"

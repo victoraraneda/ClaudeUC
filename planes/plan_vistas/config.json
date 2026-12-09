@@ -32,12 +32,6 @@
  "barras": {
   "Victor Araneda": [
    {
-    "etiqueta": "Mensaje único a Ingeniería: plazo, lotes y calendario de fin de año",
-    "categoria": "Gestión",
-    "inicio": "2026-12-09",
-    "fin": "2026-12-10"
-   },
-   {
     "etiqueta": "Matriz vista → producto → causa del bloqueo (versión 1 el 10-dic)",
     "categoria": "Gestión",
     "inicio": "2026-12-09",
@@ -188,19 +182,6 @@
  "marcas": {
   "Victor Araneda": [
    {
-    "etiqueta": "Pedido consolidado a Ingeniería (lunes)",
-    "categoria": "Gestión",
-    "fechas": [
-     "2026-12-14",
-     "2026-12-21",
-     "2026-12-28",
-     "2027-01-04",
-     "2027-01-11",
-     "2027-01-18",
-     "2027-01-25"
-    ]
-   },
-   {
     "etiqueta": "Informe semanal de avance al Coordinador (lunes)",
     "categoria": "Gestión",
     "fechas": [
@@ -232,5 +213,39 @@
   "lunes_a_jueves": "09:00-17:20",
   "viernes": "09:00-14:30",
   "medio_dia": "09:00-12:00"
+ },
+ "excluir_ids": {
+  "motivo": "Producto Evaluaciones de final de semestre: no alimenta ninguna de las 70 vistas (decisión de Victor, 2026-12-09); el plan solo incluye vistas y los productos que ellas necesitan",
+  "ids": [
+   "1k59w4vg54w",
+   "1k59w4vg54r",
+   "1k59w4vg54v",
+   "1k59w4vg54x",
+   "1k59w4vg54z"
+  ]
+ },
+ "producto_de": {
+  "1k59w4vg2kv": "vista proyectos_internacionales_pa (DWI)",
+  "1k59w4vew0v": "vistas de proyectos PA",
+  "1k59w4veke7": "producto Decretos",
+  "86bb1q7zg": "producto Contratos",
+  "86bbmx6x1": "producto Proyectos creación artística",
+  "86bb1q6j1": "producto Proyectos",
+  "1k59w4vg8en": "producto Proyectos",
+  "86bbmx6wv": "producto Proyectos creación artística",
+  "86bbmx6x4": "producto Proyectos creación artística",
+  "86bb1qa31": "producto Personas",
+  "86bb1qa3f": "producto Personas",
+  "1k59w4vghcr": "producto Personas",
+  "1k59w4vghck": "verificación de vistas dev vs prod",
+  "86bb1q6j0": "producto Proyectos",
+  "1k59w4vg8ca": "vista cursos_dictados_pa",
+  "86bb1qdt5": "producto Decretos",
+  "86bb1q6j4": "producto Proyectos",
+  "86bb1q7zr": "producto Contratos",
+  "86bb1qa43": "producto Personas",
+  "86bbmx6x9": "producto Proyectos creación artística",
+  "1k59w4vghcm": "verificación de la migración DWI",
+  "1k59w4vg8em": "producto Proyectos"
  }
 }

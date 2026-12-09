@@ -268,7 +268,9 @@ def main():
     cfg_p = pathlib.Path(x.config) if x.config else raiz / "planes" / "plan_vistas" / "config.json"
     hoy = D(x.hoy); cfg = json.load(open(cfg_p, encoding="utf-8"))
     NOLAB.update(D(k) for k in cfg["feriados"])
-    ts = estado_tareas(leer(base_p), leer(x.abiertas), leer(x.cerradas) if x.cerradas and os.path.exists(x.cerradas) else [], hoy)
+    ex = set(cfg.get("excluir_ids", {}).get("ids", []))
+    base = [b for b in leer(base_p) if b["id"] not in ex]
+    ts = estado_tareas(base, leer(x.abiertas), leer(x.cerradas) if x.cerradas and os.path.exists(x.cerradas) else [], hoy)
     res = resumen(ts, hoy); salida = raiz / "planes" / "plan_vistas"
     excel_cumplimiento(ts, res, hoy, str(salida / f"{hoy:%Y-%m-%d}_cumplimiento.xlsx"))
     import plan_vistas_gantt

@@ -98,6 +98,8 @@ Solo **2 de las 41** están libres (SIPA, en `backlog`); **25 están bloqueadas 
 
 ### 5.2 Calendario de trabajo por semana y por persona
 
+**Alcance de este plan (definido por Victor el 9-dic):** solo tareas del paso de las 70 vistas a Databricks y los productos de datos que esas vistas necesitan (Proyectos, Proyectos de creación artística, Personas, Decretos, Contratos y Estaciones Regionales). Se dejaron fuera las tareas de otros productos (por ejemplo, Evaluaciones de final de semestre, que no alimenta ninguna vista) y las acciones de coordinación general con Ingeniería (mensaje de plazo, lotes y calendario, y pedido consolidado semanal).
+
 **Calendario laboral considerado (definido por Victor el 9-dic):** el lunes 7-dic no se trabajó y el martes 8-dic es feriado; la semana de Navidad se trabaja el 21 y 22-dic completos y el 23-dic hasta el mediodía (el 24 y 25 son libres); el 28, 29 y 30-dic completos y el 31-dic hasta el mediodía; el 1-ene es feriado. **Jornada:** lunes a jueves de 9:00 a 17:20 (8,3 h) y viernes de 9:00 a 14:30 (5,5 h); los medios días cuentan 3 h (9:00 a 12:00). Entre el 9-dic y el 29-ene quedan **33 días completos y 2 medios días (34 días de capacidad, unas 264 horas por persona)**; por semana: 9 al 11-dic 22 h, 14 al 18-dic 39 h, **21 al 23-dic 20 h**, 28 al 31-dic 28 h y 39 h cada una de las 4 semanas de enero (hasta el 29). La semana de Navidad tiene la mitad de capacidad que una normal. Las tareas de ClickUp con fecha el 24-dic caen hoy en un día libre y las del 23 en medio día: **hay que moverlas, con el OK del Coordinador** (él pidió avisar antes de mover una fecha); no se movió nada.
 
 #### Semana 0 · Antes del inicio, 3 al 8 dic (solo lo ya comprometido en ClickUp; 7-dic sin trabajo y 8-dic feriado)
@@ -110,8 +112,6 @@ Solo **2 de las 41** están libres (SIPA, en `backlog`); **25 están bloqueadas 
 #### Semana 1 · 9 al 11 dic (inicio del plan)
 | Quién | Qué hace | Entregable |
 |---|---|---|
-| Victor Araneda (Analista Senior) | Un solo mensaje a Ingeniería el 9-dic: confirmar plazo (1 a 2 días), máximo de pasos y depósitos por día, ventanas en lote y calendario del 21-dic al 2-ene. Los 2 depósitos del 4-dic (derechos_autor y derechos_obtentor) siguen su curso en ClickUp antes del inicio y dependen de que las vistas estén en producción. | Respuesta escrita de Ingeniería (o fecha de respuesta). |
-| Victor Araneda (Analista Senior) | Avisar al Coordinador qué fechas de los días previos al inicio dependen de pasos a producción en curso (él pidió avisar antes de mover una fecha) y pedirle el OK para moverlas si hace falta. | Mensaje enviado; no se mueve ninguna fecha sin su OK. |
 | Los tres analistas | Escribir en una línea la causa de cada vista `bloqueada` que tienen asignada (Ignacio 4, Belén 2, Karina 1) y avisar al Coordinador. | Causa en cada tarea o comentario. |
 | Victor Araneda (Analista Senior) | Abrir la matriz vista → producto → estado del producto → causa del bloqueo con las 70 vistas (32 bloqueadas y 22 en `inconsistencia`); versión 1 el 10-dic y completa el 16-dic. | Excel con la columna de producto y de causa por completar. |
 | Victor Araneda (Analista Senior) | Checklist único de QA para vistas (versión 1), basado en `qa-producto-gold`: esquema contra contrato, llave sin nulos ni repetidos, conteo contra el DWI con tolerancia, nulos, filtros, formato y nombre del archivo del depósito, máximo 2 ciclos de corrección. | Documento de una página, entregado el 9-dic a los analistas y a Patricio. |
@@ -122,13 +122,11 @@ Solo **2 de las 41** están libres (SIPA, en `backlog`); **25 están bloqueadas 
 | Karina Oportus (Analista) | Cerrar las respuestas pendientes de Proyectos (columna `institucion_financiadora`, orden de columnas según la spec) antes de que se haga el QA PROD del producto (11-dic). | Spec y tabla alineadas. |
 | Patricio Alarcón (Analista QA) | Reportar cada día la cola de QA PROD (cuántos y qué espera) y decir qué QA DEV puede asumir si hace falta. QA DEV de Proyectos el 9-dic. | Mensaje diario corto a Victor. |
 | Victor Araneda (Analista Senior) | Preparar la reunión del 11-dic: matriz de dependencias y bloqueos, propuesta de fechas para las 41 vistas, definición de «entregada», plazo y ventanas acordadas con Ingeniería, estimaciones de los analistas. | Documento de 2 páginas para el Coordinador. |
-| Victor Araneda (Analista Senior) | Gestionar con Ingeniería un solo lote de depósitos (cursos_dictados_pa el 10-dic; acuerdos, secretos y spinoffs el 11-dic). | Lote acordado y registrado. |
 | Vicente Quintero (Coordinador) | Reunión del 11-dic: decidir las 10 mejoras de la sección 3, dar dueño a las 43 vistas sin responsable y fechas a las 41. | Plan recalibrado en ClickUp. |
 
 #### Semana 3 · 14 al 18 dic
 | Quién | Qué hace | Entregable |
 |---|---|---|
-| Victor Araneda (Analista Senior) | Un pedido consolidado a Ingeniería el lunes 14 con todos los pasos a PROD y depósitos de la semana y una actualización diaria. Anticipar al 14-18 lo que se pueda del pico del 21-24. | Pedido del lunes; tabla de lotes. |
 | Karina Oportus (Analista) | QA DEV cruzado de las vistas ciencias_2030 que ya están en `qa dev listo` (adelantarlo de la semana del 21); corregir decreto_pa (15-dic). | QA DEV hecho antes del 18-dic. |
 | Belén Zelada (Analista) | QA DEV de proyectos_internacionales_pa y proyectos_internos_pa; construir y corregir lo que le toca (contrato_pa, 17-dic). | QA con el checklist. |
 | Ignacio Marín (Analista) | Paso a PROD de proyectos_nacionales, internacionales e internos (14, 15 y 16-dic), solo si el producto Proyectos ya está en producción; si no, avisar y proponer la nueva fecha. | Solicitud enviada o aviso con causa. |
@@ -160,7 +158,6 @@ Solo **2 de las 41** están libres (SIPA, en `backlog`); **25 están bloqueadas 
 - Nadie hace QA de lo que construyó. El QA DEV es cruzado entre analistas y el QA PROD es de Patricio, con el Senior de respaldo.
 - Una vista no pide su paso a PROD hasta que su producto esté en producción. Construir y QA DEV sí pueden avanzar en dev.
 - Todo paso atrasado se avisa un día antes, con causa, al Coordinador; no se mueve una fecha sin su OK (lo pidió en el correo).
-- Los pasos a PROD y los depósitos se piden a Ingeniería en lotes (2 ventanas por semana, por acordar) y en un solo mensaje consolidado que envía Victor.
 - Un máximo de 2 ciclos de corrección por vista; al tercero se escala al Coordinador.
 - El estado de la tarea refleja la realidad cada día: es lo que el Coordinador usa para el seguimiento.
 - Cada lunes, Victor informa: vistas entregadas sobre 70 (por cliente), vistas con plan, bloqueadas con causa y pasos vencidos.
@@ -179,7 +176,7 @@ Solo **2 de las 41** están libres (SIPA, en `backlog`); **25 están bloqueadas 
 
 ### 5.5 Gantt por persona
 
-Las páginas siguientes de este documento traen el Gantt del equipo y el de cada persona (Victor, Ignacio, Karina, Belén y Patricio), del 9 de diciembre al 29 de enero (inicio del plan: miércoles 9 de diciembre; lo anterior va en gris), solo con días hábiles. Cada persona tiene su color y cada tarea de ClickUp su propia fila (paso y vista), con las horas de jornada disponibles por día; verde o color claro con ✓ = cerrada y rojo con ! = vencida, según el estado de ClickUp al 9-dic. Las barras son el trabajo propuesto en este plan. Hitos: inicio el 9-dic, reunión del 11-dic, cierre de pasos críticos el 22-dic y meta del 29-ene. Estado de ClickUp al 9-dic: de las 143 tareas con fecha del plan hay 21 cerradas; 16 de las 20 que ya debían estar hechas (80 %); 4 abiertas y vencidas (Victor 3, Belén 1); Ignacio, Karina y Patricio al día. El Excel `2026-12-03_gantt_por_persona.xlsx` trae lo mismo, una hoja por persona, más la lista de tareas con fecha y su enlace.
+Las páginas siguientes de este documento traen el Gantt del equipo y el de cada persona (Victor, Ignacio, Karina, Belén y Patricio), del 9 de diciembre al 29 de enero (inicio del plan: miércoles 9 de diciembre; lo anterior va en gris), solo con días hábiles. Cada persona tiene su color y cada tarea de ClickUp su propia fila (paso y vista), con las horas de jornada disponibles por día; verde o color claro con ✓ = cerrada y rojo con ! = vencida, según el estado de ClickUp al 9-dic. Las barras son el trabajo propuesto en este plan. Hitos: inicio el 9-dic, reunión del 11-dic, cierre de pasos críticos el 22-dic y meta del 29-ene. Estado de ClickUp al 9-dic: de las 138 tareas con fecha del plan hay 20 cerradas; 15 de las 19 que ya debían estar hechas (79 %); 4 abiertas y vencidas (Victor 3, Belén 1); Ignacio, Karina y Patricio al día. El Excel `2026-12-03_gantt_por_persona.xlsx` trae lo mismo, una hoja por persona, más la lista de tareas con fecha y su enlace.
 
 ## 6. Qué decide cada uno
 
