@@ -1,0 +1,54 @@
+﻿persona;id;nombre;estado;cerrada
+Victor Araneda;1k59w4vg2kv;Juntarse con ingeniería a corregir lógica del cubo de proyectos internacionales en el DWI;completada;2026-12-04
+Victor Araneda;1k59w4vew0v;Modificar código de 3 cubos de proyectos (nacionales, internacionales e internos) para incluir proyectos 2025 y 2026;completada;2026-12-04
+Victor Araneda;86b7tc17t;[DWI] Revisar query API Contrato (348) y evaluar la posibilidad de incluir lógica de 'Contrato Principal' en ella, sin modificar la estructura de FACT_CONTRATO en DWI;terminada;2026-12-03
+Victor Araneda;86b6u1nf4;[Producto base] Funcionario>Persona;terminada;2026-12-03
+Victor Araneda;86b6u1nbh;[Producto base] Funcionario>Contrato;terminada;2026-12-03
+Victor Araneda;86b6u1mxu;[Producto base] Académico>Decreto;terminada;2026-12-03
+Victor Araneda;86b4wu81u;Revisión de cubos DWI;terminada;2026-12-03
+Victor Araneda;86b4p6mek;Validación;terminada;2026-12-03
+Victor Araneda;86b4p6k7c;Completitud;terminada;2026-12-03
+Victor Araneda;86b4p6k7b;Validación;terminada;2026-12-03
+Victor Araneda;86b4p6k78;[Producto base] Modelo Administrativo;terminada;2026-12-03
+Victor Araneda;86b4p6gfw;Validación;terminada;2026-12-03
+Victor Araneda;86b4p6g4z;Completitud;terminada;2026-12-03
+Victor Araneda;86b4p6fzy;Modelado;terminada;2026-12-03
+Victor Araneda;86b4p6fhe;[Producto base] Modelo Académicos;terminada;2026-12-03
+Victor Araneda;86b4nrtf8;[Datawarehouse] Cambios notebook fact_grado_academico;terminada;2026-12-03
+Victor Araneda;86b4bdtw1;[Producto base] Académico> Títulos profesionales y grados académicos;terminada;2026-12-03
+Victor Araneda;86b4bdjma;[Producto base] Académico>Proyectos de Investigación, Creación y Divulgación;terminada;2026-12-03
+Victor Araneda;86b31gz9a;[Corrección] Cubo Académico CDDOC con problemas en información sobre contrato;complete;2026-12-03
+Victor Araneda;86b2pf0tk;[Rectificación] Agregar columna a Cubo Estudiante SaGA sobre eliminación de curso;complete;2026-12-03
+Victor Araneda;86b2fvmj0;[Rectificación] Entidad Persona - Arreglo del tratamiento de apellidos en conjunto de datos;complete;2026-12-03
+Ignacio Marín;1k59w4vgh8a;Construir — cubo_proyectos_internacionales_pa;entregada;2026-12-04
+Ignacio Marín;1k59w4vgh85;Construir — cubo_proyectos_nacionales_pa;entregada;2026-12-04
+Ignacio Marín;1k59w4vgh81;Paso a PROD — cubo_secretos_comerciales_pa;entregada;2026-12-03
+Ignacio Marín;1k59w4vgh7y;Paso a PROD — cubo_spinoffs_pa;entregada;2026-12-03
+Ignacio Marín;1k59w4vgh7v;Paso a PROD — cubo_acuerdos_tranferencia_pa;entregada;2026-12-03
+Ignacio Marín;1k59w4vg8c9;Pedir paso a PROD de la vista;entregada;2026-12-03
+Karina Oportus;1k59w4vgh9z;Corregir — cubo_decreto_acceso_academico_pa;entregada;2026-12-04
+Karina Oportus;1k59w4vgh9n;Corregir — cubo_decreto_pa;entregada;2026-12-04
+Karina Oportus;1k59w4vg8en;Solicitar paso a PROD del producto;complete;2026-12-04
+Karina Oportus;1k59w4vg8em;Correcciones del producto tras la revisión de Vicente;complete;2026-12-03
+Karina Oportus;86bb1q6j1;Documentación;complete;2026-12-03
+Belén Zelada;1k59w4vghcr;Solicitar paso a PROD de Personas;complete;2026-12-04
+Belén Zelada;1k59w4vg54r;Exploración Silver;complete;2026-12-04
+Patricio Alarcón;1k59w4vghck;Validar notebook de verificación y especificar formato del comentario de QA;complete;2026-12-04
+Patricio Alarcón;1k59w4vgh7w;QA PROD — cubo_acuerdos_tranferencia_pa;entregada;2026-12-04
+Patricio Alarcón;1k59w4vgh7t;QA PROD — cubo_derechos_obtentor_pa;entregada;2026-12-04
+Patricio Alarcón;1k59w4vgh7j;QA PROD — cubo_derechos_autor_pa;entregada;2026-12-04
+Patricio Alarcón;1k59w4vg8ca;QA de volumetría y estructura de la vista (PROD);entregada;2026-12-04
+Patricio Alarcón;86bb1q6j0;QA DEV;complete;2026-12-04
+Victor Araneda;1k59w4vgyvu;Incluir email UC en ref_personas;complete;2026-12-10 08:50
+Victor Araneda;1k59w4vgh9b;Corregir — cubo_centro_anid_pa;entregada;2026-12-10 09:38
+Victor Araneda;1k59w4vgh96;Corregir — cubo_especialidades_medicas_pa;entregada;2026-12-09 12:08
+Victor Araneda;1k59w4veke7;INCIDENCIA - No llegan académicos a Silver;complete;2026-12-09 22:43
+Ignacio Marín;1k59w4vghaj;Corregir — cubo_patentes_no_prioridad_pa;entregada;2026-12-10 09:37
+Ignacio Marín;1k59w4vgha7;Corregir — cubo_patentes_prioridad_pa;entregada;2026-12-10 09:39
+Ignacio Marín;1k59w4vgh9p;QA DEV — cubo_decreto_pa;entregada;2026-12-09 14:26
+Ignacio Marín;1k59w4vgh97;QA DEV — cubo_especialidades_medicas_pa;entregada;2026-12-09 14:27
+Ignacio Marín;1k59w4vgh8f;Construir — cubo_proyectos_internos_pa;entregada;2026-12-09 11:09
+Ignacio Marín;86bb1q7zg;Documentación;complete;2026-12-10 08:43
+Belén Zelada;86bcty5az;Desarrollo;complete;2026-12-10 08:50
+Belén Zelada;86bb1qa3f;Documentación;complete;2026-12-10 08:44
+Belén Zelada;86bb1qa31;Build;complete;2026-12-10 08:43

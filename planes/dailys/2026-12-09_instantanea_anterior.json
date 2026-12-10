@@ -1,0 +1,154 @@
+{
+  "descripcion": "Foto de los productos de los analistas para detectar cambios de etapa entre una daily y la siguiente (ClickUp no entrega el historial de estados: el ClickApp Total time in Status no esta habilitado). Sin datos personales: solo ids de tareas, nombres de producto y estados.",
+  "fecha": "2026-12-09",
+  "hora": "09:30",
+  "nota": "Actualizada por la daily automatica del 2026-12-09 (sin dailys guardadas del 04, 07 y 08-12; se comparo contra la foto del 03-12). Abiertas por persona: Victor 59, Ignacio 27, Belen 26, Karina 21, Patricio 28 (total 161). Bloqueadas por etiqueta: 5 (Ignacio 2, Belen 2, Karina 1). En estado inconsistencia: 18. Producto Proyectos de creacion artistica con etiqueta bloqueada desde el 04-12.",
+  "productos": [
+    {
+      "id": "86bbkrm70",
+      "nombre": "Proyectos de creacion artistica",
+      "estado": "build",
+      "date_updated": "1796394709304",
+      "comentarios": {
+        "total": 5,
+        "ultimo_id": "1800240000063590",
+        "ultimo_date": "1796325831363"
+      },
+      "subtareas": {
+        "Intake": "complete",
+        "Exploracion Silver": "complete",
+        "Especificacion Gold": "complete",
+        "Build": "build",
+        "QA DEV": "intake",
+        "Documentacion": "intake",
+        "Gate GOBD": "intake",
+        "QA PROD": "intake"
+      },
+      "etiquetas": [
+        "bloqueada"
+      ]
+    },
+    {
+      "id": "86b8trwar",
+      "nombre": "Personas (Funcionario)",
+      "estado": "paso a prod",
+      "date_updated": "1796306716586",
+      "comentarios": {
+        "total": 25,
+        "ultimo_id": "1800240000005018",
+        "ultimo_date": "1794858283779"
+      },
+      "subtareas": {
+        "Intake": "complete",
+        "Exploracion Silver": "complete",
+        "Especificacion Gold": "complete",
+        "Build": "build",
+        "QA DEV": "complete",
+        "Documentacion": "backlog",
+        "Gate GOBD": "backlog",
+        "QA PROD": "backlog",
+        "Solicitar paso a PROD de Personas": "complete"
+      }
+    },
+    {
+      "id": "86bcty5at",
+      "nombre": "ref_personas (tabla de referencia)",
+      "estado": "paso a prod",
+      "date_updated": "1795470364155",
+      "comentarios": {
+        "total": 4,
+        "ultimo_id": "90140274553626",
+        "ultimo_date": "1791375794221"
+      },
+      "subtareas": {
+        "Definicion": "complete",
+        "Desarrollo": "backlog",
+        "QA DEV": "backlog",
+        "Pedir paso a PROD": "backlog",
+        "QA PROD": "backlog",
+        "Incluir email UC en ref_personas": "backlog"
+      }
+    },
+    {
+      "id": "86bb4c2cr",
+      "nombre": "Mini proyecto sobre gobernanza y gestion de diccionarios",
+      "estado": "backlog",
+      "date_updated": "1796094051856",
+      "comentarios": {
+        "total": 0
+      },
+      "subtareas": {
+        "Encargar levantamiento": "completada",
+        "Revisar comentarios": "completada",
+        "Entregar levantamiento Info. Personal a equipo de Portafolio": "backlog"
+      }
+    },
+    {
+      "id": "1k59w4vg8cj",
+      "nombre": "Entrega de datos a Portafolio Academico (columna nueva en vista, 7 pasos)",
+      "estado": "intake",
+      "date_updated": "1796176070791",
+      "comentarios": {
+        "total": 0
+      },
+      "subtareas": {
+        "1 Definir en la Spec": "complete",
+        "1.5 Revisar inconsistencias": "complete",
+        "2 Incluir la columna nueva": "complete",
+        "QA DEV producto de datos con nueva columna": "complete",
+        "3 Solicitar paso a PROD del producto": "complete",
+        "4 QA de la vista DEV": "complete",
+        "5 y 6 (Paso a PROD y QA PROD de la vista)": "backlog (ahora tareas de la lista Vistas)",
+        "7 Solicitar entrega a SFTP": "backlog"
+      }
+    },
+    {
+      "id": "1k59w4vg8ev",
+      "nombre": "Entrega de datos a Portafolio Academico (proyectos y tres vistas)",
+      "estado": "intake",
+      "date_updated": "1796398995291",
+      "comentarios": {
+        "total": 0
+      },
+      "subtareas": {
+        "Revision Vicente + entrega de siguientes acciones": "complete",
+        "Vistas: construir las tres vistas": "intake",
+        "Vistas: QA DEV": "intake",
+        "Vistas: paso a PROD": "intake",
+        "Vistas: QA PROD": "intake",
+        "Vistas: solicitar entrega a SFTP": "intake",
+        "Correcciones del producto tras la revision (ya no figura como subtarea; abierta en Productos base, intake)": "complete",
+        "Solicitar paso a PROD del producto (ya no figura como subtarea; abierta en Productos base, intake)": "complete"
+      }
+    },
+    {
+      "id": "86b8tqqrp",
+      "nombre": "Proyectos (investigacion, divulgacion y desarrollo)",
+      "estado": "paso a prod",
+      "date_updated": "1796431059681",
+      "comentarios": {
+        "total": 19,
+        "ultimo_id": "1800240000063016",
+        "ultimo_date": "1796318470309"
+      },
+      "subtareas": {
+        "Intake": "complete",
+        "Exploracion Silver": "complete",
+        "Especificacion Gold": "complete",
+        "Build": "complete",
+        "QA DEV": "complete",
+        "Documentacion": "complete",
+        "Gate GOBD": "backlog",
+        "QA PROD": "backlog"
+      }
+    }
+  ],
+  "tareas_de_analistas_sin_padre_en_la_lista": [
+    {
+      "id": "86batzt72",
+      "nombre": "Validar Vistas en DB",
+      "estado": "no aparece abierta el 2026-12-02 ni el 2026-12-03 (verificar si se cerro o se reasigno)",
+      "date_updated": "1784693455376"
+    }
+  ]
+}
