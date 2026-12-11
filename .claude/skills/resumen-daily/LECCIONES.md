@@ -31,5 +31,11 @@ Existen dos listas llamadas "Productos base" (`901414418086` y `901408157795`) y
 ### 7. El nombre del estado cerrado cambia según la lista
 Los estados cerrados son `complete`, `completada`, `entregada` (en Vistas) y `completadas` (en Necesidades de datos); en listas antiguas `entregada` aparece como abierto. No dependas del nombre: usa `include_closed` y `date_closed_from`. *(2026-11-26)*
 
+### 8. Una tarea compartida entre dos personas se cuenta dos veces
+Una tarea asignada a dos personas aparece en las abiertas y en las cerradas de cada una: en los conteos por persona suma dos veces y, al verificar los CSV que arma un sub-agente, hay que deduplicar por id. Evidencia: «QA DEV — cubo_especialidades_medicas_pa» figuraba en Ignacio y en Patricio (15 registros de cierre = 14 tareas, 2026-12-10).
+
+### 9. Una tarea reasignada y cerrada el mismo día parece una salida sin cierre
+Si una tarea cambia de responsable y se cierra el mismo día, sale de las abiertas de la persona anterior sin cierre propio y aparece cerrada a nombre de la persona nueva. Antes de decir «reasignada sin cerrar», cruza por id contra las cerradas del día de todas las personas. Evidencia: 7 «Paso a PROD — *_ciencias_2030» salieron de las abiertas de Victor el 10-12 y están cerradas por Ignacio entre las 17:54 y las 18:02 (2026-12-11).
+
 ## Propuestas pendientes de OK
 _(ninguna)_

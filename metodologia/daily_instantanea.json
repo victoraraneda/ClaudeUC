@@ -1,14 +1,14 @@
 {
   "descripcion": "Foto de los productos de los analistas para detectar cambios de etapa entre una daily y la siguiente (ClickUp no entrega el historial de estados: el ClickApp Total time in Status no esta habilitado). Sin datos personales: solo ids de tareas, nombres de producto y estados.",
-  "fecha": "2026-12-10",
-  "hora": "11:30",
-  "nota": "PROPUESTA generada por la daily del 2026-12-10 (solo lectura; no reemplaza aun a metodologia/daily_instantanea.json). Se compara contra la foto del 2026-12-09 09:30. Se agregan 6 productos que antes no estaban en la foto (padres de tareas abiertas de los analistas): Cursos dictados UC, Patentes, Decretos, Contratos, Publicaciones academicas, Evaluaciones de final de semestre. Abiertas de los 4 analistas segun filtro: 95 (foto del 09-12: 102 = Ignacio 27, Belen 26, Karina 21, Patricio 28). Sin etiqueta bloqueada en ninguna tarea abierta de los 4 analistas (en la foto habia 5; ademas se retiro la marca en Proyectos de creacion artistica y en Decretos). En estado inconsistencia: 7 entre los 4 analistas (foto: 18, que incluia a otros). Las subtareas de los pasos de entrega a Portafolio (1k59w4vg8cj y 1k59w4vg8ev) ya no existen como subtareas (subtasks_count 0).",
+  "fecha": "2026-12-11",
+  "hora": "09:30",
+  "nota": "Foto generada por la daily del 2026-12-11 (solo lectura). Se compara contra la foto del 2026-12-10 11:30. Cambios: Proyectos (investigacion, divulgacion y desarrollo) y Decretos pasan a complete; Patentes vuelve a build; Publicaciones academicas pasa a xplore silver (Exploracion Silver complete). Los dos productos de Entrega a Portafolio (1k59w4vg8cj, 1k59w4vg8ev) no se volvieron a leer: se mantienen como estaban. Sin etiqueta bloqueada en ninguna tarea abierta de los 5 seguidos.",
   "productos": [
     {
       "id": "86bbkrm70",
       "nombre": "Proyectos de creacion artistica",
       "estado": "build",
-      "date_updated": "1796909469265",
+      "date_updated": "1796990341882",
       "comentarios": {
         "total": 6,
         "ultimo_id": "1800240000084380",
@@ -29,7 +29,7 @@
       "id": "86b8trwar",
       "nombre": "Personas (Funcionario)",
       "estado": "paso a prod",
-      "date_updated": "1796306716586",
+      "date_updated": "1796915443488",
       "comentarios": {
         "total": 25,
         "ultimo_id": "1800240000005018",
@@ -48,7 +48,8 @@
       },
       "etiquetas": [
         "fast_track",
-        "retrabajo_qa"
+        "retrabajo_qa",
+        "ready_for_pull"
       ]
     },
     {
@@ -114,8 +115,8 @@
     {
       "id": "86b8tqqrp",
       "nombre": "Proyectos (investigacion, divulgacion y desarrollo)",
-      "estado": "paso a prod",
-      "date_updated": "1796842287697",
+      "estado": "complete",
+      "date_updated": "1796934674307",
       "comentarios": {
         "total": 23,
         "ultimo_id": "1800240000085150",
@@ -129,14 +130,14 @@
         "QA DEV": "complete",
         "Documentacion": "complete",
         "Gate GOBD": "complete",
-        "QA PROD": "backlog"
+        "QA PROD": "complete"
       }
     },
     {
       "id": "86b8trwy8",
       "nombre": "Cursos dictados UC",
       "estado": "qa dev",
-      "date_updated": "1796907075717",
+      "date_updated": "1796919988221",
       "comentarios": {
         "total": 25,
         "ultimo_id": "1800240000056772",
@@ -153,7 +154,7 @@
         "QA PROD": "complete"
       },
       "etiquetas": [
-        "fast_track",
+        "ready_for_pull",
         "sin_doc",
         "sin_protec"
       ]
@@ -161,12 +162,12 @@
     {
       "id": "86b8tqurj",
       "nombre": "Patentes",
-      "estado": "paso a prod",
-      "date_updated": "1796838391403",
+      "estado": "build",
+      "date_updated": "1796935346711",
       "comentarios": {
-        "total": 13,
-        "ultimo_id": "1800240000050388",
-        "ultimo_date": "1796070011034"
+        "total": 14,
+        "ultimo_id": "1800240000090517",
+        "ultimo_date": "1796935346711"
       },
       "subtareas": {
         "Intake": "complete",
@@ -177,13 +178,17 @@
         "Documentacion": "complete",
         "Gate GOBD": "complete",
         "QA PROD": "intake"
-      }
+      },
+      "etiquetas": [
+        "fast_track",
+        "ready_for_pull"
+      ]
     },
     {
       "id": "86b8trvvp",
       "nombre": "Decretos",
-      "estado": "qa prod",
-      "date_updated": "1796863044408",
+      "estado": "complete",
+      "date_updated": "1796938887792",
       "comentarios": {
         "total": 25,
         "ultimo_id": "1800240000086774",
@@ -197,7 +202,7 @@
         "QA DEV": "complete",
         "Documentacion": "complete",
         "Gate GOBD": "complete",
-        "QA PROD": "backlog",
+        "QA PROD": "complete",
         "INCIDENCIA - No llegan academicos a Silver": "complete"
       }
     },
@@ -205,7 +210,7 @@
       "id": "86b8tquva",
       "nombre": "Contratos",
       "estado": "paso a prod",
-      "date_updated": "1796903049285",
+      "date_updated": "1796989433781",
       "comentarios": {
         "total": 20,
         "ultimo_id": "1800240000058716",
@@ -220,13 +225,16 @@
         "Documentacion": "complete",
         "Gate GOBD": "complete",
         "QA PROD": "backlog"
-      }
+      },
+      "etiquetas": [
+        "ready_for_pull"
+      ]
     },
     {
       "id": "86b8trwpj",
       "nombre": "Publicaciones academicas",
-      "estado": "backlog",
-      "date_updated": "1796911645245",
+      "estado": "xplore silver",
+      "date_updated": "1796926441569",
       "comentarios": {
         "total": 14,
         "ultimo_id": "1800240000087995",
@@ -234,7 +242,7 @@
       },
       "subtareas": {
         "Intake": "complete",
-        "Exploracion Silver": "intake",
+        "Exploracion Silver": "complete",
         "Especificacion Gold": "intake",
         "Build": "intake",
         "QA DEV": "intake",
@@ -250,7 +258,7 @@
       "id": "86bae65bu",
       "nombre": "Evaluaciones de final de semestre",
       "estado": "build",
-      "date_updated": "1796820795813",
+      "date_updated": "1796913764583",
       "comentarios": {
         "total": 0
       },
@@ -270,7 +278,7 @@
     {
       "id": "86batzt72",
       "nombre": "Validar Vistas en DB",
-      "estado": "no aparece abierta el 2026-12-02, 03, 09 ni 10 (verificar si se cerro o se reasigno)",
+      "estado": "no aparece abierta el 2026-12-02, 03, 09, 10 ni 11 (verificar si se cerro o se reasigno)",
       "date_updated": "1784693455376"
     }
   ]
