@@ -628,3 +628,7 @@ Ver `planes/diseno_documentacion_replicable.md`: registro (`gold_dev.gobernanza.
 - 21 tareas abiertas de Victor están en listas del orden anterior (Migración PCD, Hotfixs y correcciones, Rectificaciones y copias antiguas de Productos base y Revisiones): ninguna tiene fecha y llevan entre 6 y 24 meses sin actualizarse; 14 están en "en revisión". Revisar con el usuario cuáles retomar, cerrar o archivar (cualquier cambio con su OK).
 - `Revisión Víctor` (`1k59w4vek4f`, Productos base) venció el 2026-11-25.
 - Para medir el tiempo en estado haría falta que un administrador habilite el ClickApp "Total time in Status".
+
+### P-37 · Patentes (QA DEV 14-12): prod desfasado y limpiezas pendientes — abierto
+- `gold_prod.academico.patentes` tiene `unidad_academica` vacía en 3.322 de 3.345 filas y `huella_registro` distinta en todas (faltan los Retrabajos QA 05 y 06); 8 filas difieren en `publicada`. Hasta un nuevo pase a PROD, las vistas que leen `unidad_academica` y el QA PROD no son comparables.
+- `id_patente` con espacios en 21 filas y `unidad_academica` con espacio final en 8; `fecha_creacion_origen` y `fecha_actualizacion_origen` 100 % nulas; 7 filas con `tipo_proteccion`/`estado_patentamiento` nulos; 137 concesiones anteriores a la solicitud. Detalle en `planes/qa_dev_patentes_2026-12-14.md`.
