@@ -1,6 +1,6 @@
 """Gantt legible del plan de las 70 vistas: una fila por tarea, un color por persona, horas de la jornada y estado de ClickUp.
 Lo usa plan_vistas_seguimiento.py (no se ejecuta solo). Salidas: AAAA-MM-DD_gantt.xlsx y AAAA-MM-DD_gantt.pdf (A3 horizontal).
-Jornada (definida por Victor, 2026-12-09): lunes a jueves 9:00 a 17:20 (8,33 h) y viernes 9:00 a 14:30 (5,5 h); los medios días cuentan 3 h (9:00 a 12:00); los días libres 0 h."""
+Jornada (definida por Victor, 2026-12-09 y ajustada el 2026-12-11): lunes 9:00 a 16:00 (7 h, reunión de dirección), martes y jueves 9:00 a 17:20 menos unas 4 h de presentaciones de la dirección (4,3 h), miércoles 9:00 a 17:20 (8,3 h) y viernes 9:00 a 14:30 (5,5 h); los medios días cuentan 3 h (9:00 a 12:00); los días libres 0 h."""
 import datetime as dt, html, pathlib, subprocess, tempfile, time
 from collections import defaultdict, Counter
 import openpyxl
@@ -20,8 +20,9 @@ thin = Side(style="thin", color="BFBFBF"); bd = Border(left=thin, right=thin, to
 
 def horas(d, fer, med):
     if d in fer: return 0.0
-    if d in med: return 3.0
-    return 8 + 20 / 60 if d.weekday() < 4 else 5.5
+    if d < dt.date(2026, 12, 14): return 3.0 if d in med else (8 + 20 / 60 if d.weekday() < 4 else 5.5)  # jornada anterior a las restricciones del lunes 14-12
+    if d in med: return min(3.0, {0: 7.0, 1: 25 / 3 - 4, 2: 25 / 3, 3: 25 / 3 - 4, 4: 5.5}[d.weekday()])
+    return {0: 7.0, 1: 25 / 3 - 4, 2: 25 / 3, 3: 25 / 3 - 4, 4: 5.5}[d.weekday()]
 
 
 def fh(x): return f"{x:.1f}".replace(".", ",")
@@ -74,7 +75,7 @@ def excel(ts, cfg, hoy, ruta, pre):
     ini_plan, fer, med, ANTES, dias, G = pre
     wb = openpyxl.Workbook(); ws0 = wb.active; ws0.title = "Equipo"
     ws0.cell(1, 1, f"Gantt del equipo · plan de las 70 vistas · estado al {hoy:%d-%m-%Y}").font = Font(bold=True, size=14, color="1F3864")
-    ws0.cell(2, 1, "Jornada: lunes a jueves 9:00 a 17:20 (8,3 h) y viernes 9:00 a 14:30 (5,5 h); medios días 3 h; días libres 0 h. Cada persona tiene su color; la celda lleva la abreviatura del paso; ✓ = cerrada en ClickUp, ! = abierta y vencida.").font = Font(italic=True, size=9)
+    ws0.cell(2, 1, "Jornada: lunes 9:00 a 16:00 (7 h); martes y jueves 4,3 h (unas 4 h son presentaciones de la dirección); miércoles 8,3 h; viernes 9:00 a 14:30 (5,5 h); medios días 3 h; días libres 0 h. Cada persona tiene su color; la celda lleva la abreviatura del paso; ✓ = cerrada en ClickUp, ! = abierta y vencida.").font = Font(italic=True, size=9)
     ws0.cell(4, 1, "Persona"); ws0.cell(4, 2, "Cargo")
     ws0.cell(5, 1, "Horas disponibles del equipo por día"); ws0.cell(5, 3, None)
     for i, d in enumerate(dias):
@@ -168,7 +169,7 @@ def pdf(ts, cfg, hoy, ruta, pre, resumen_por):
     S = []
     # portada y equipo
     S.append(f"<section><h1>Gantt del plan de las 70 vistas · estado de ClickUp al {hoy:%d-%m-%Y}</h1>"
-             f"<p class='sum'>Inicio del plan: <b>miércoles {ini_plan:%d-%m-%Y}</b>. Meta del Coordinador: <b>29-ene-2027</b>. Jornada: <b>lunes a jueves 9:00 a 17:20</b> (8,3 h) y <b>viernes 9:00 a 14:30</b> (5,5 h). Sin trabajo: 7, 8, 24, 25-dic y 1-ene; el 23 y el 31-dic hasta las 12:00.</p><p>{leg}</p><p>{leg2}</p><p style='font-size:9pt;color:#444'>{abrs}</p>"
+             f"<p class='sum'>Inicio del plan: <b>miércoles {ini_plan:%d-%m-%Y}</b>. Meta del Coordinador: <b>29-ene-2027</b>. Jornada: <b>lunes hasta las 16:00</b> (7 h, reunión de dirección), <b>martes y jueves 4,3 h</b> (unas 4 h de presentaciones de la dirección), <b>miércoles 8,3 h</b> y <b>viernes 9:00 a 14:30</b> (5,5 h). Semana normal: 29,5 h. Sin trabajo: 7, 8, 24, 25-dic y 1-ene; el 23 y el 31-dic hasta las 12:00.</p><p>{leg}</p><p>{leg2}</p><p style='font-size:9pt;color:#444'>{abrs}</p>"
              "<table class='r'><tr><th>Persona</th><th>Cargo</th><th>Tareas del plan</th><th>Cerradas</th><th>Vencían a hoy</th><th>% cumplimiento</th><th>Abiertas y vencidas</th><th>Vencen hoy</th></tr>")
     for p in ORDEN:
         r = resumen_por[p]

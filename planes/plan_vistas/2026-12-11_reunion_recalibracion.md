@@ -12,6 +12,12 @@ Plan de las 70 vistas (migración del Data Warehouse a Databricks). Documento de
 ## 2. Fechas: ya hay 45 distintas de la primera carga
 45 de las 138 tareas tienen hoy una fecha distinta a la línea base del 03-12 (43 adelantadas y 2 atrasadas); probablemente las movió el Coordinador (confirmar). Casi todas anticipan la semana del 21 al 24-12 (el 24 y 25 son libres): 10 pasaron del 22 al 17-12, 8 del 23 al 21 y 8 del 24 al 22. Los 2 atrasos son los depósitos de `derechos_autor_pa` y `derechos_obtentor_pa` (del 04 al 11-12). **No se propone otra línea base**: se usa la fecha actual de ClickUp como plan del Coordinador y se recomiendan cambios solo donde el avance no calza.
 
+## 2b. Capacidad real desde el lunes 14-12 (3 restricciones nuevas)
+1. **Lunes: se trabaja hasta las 16:00** (reunión de dirección): 7 h.
+2. **Martes y jueves: unas 4 h de presentaciones de la dirección:** quedan 4,3 h de trabajo.
+3. Miércoles 8,3 h y viernes hasta las 14:30 (5,5 h), sin cambio.
+**Semana normal: 29,5 h por persona (antes 38,8 h), un 24 % menos.** Del 14-12 al 29-01: 14-18-dic 29,5 h; **21-23-dic 14,3 h**; 28-31-dic 22,7 h; y 29,5 h cada semana de enero (184,5 h en total). Efecto en el plan: **conviene concentrar los pasos de cada persona en lunes, miércoles y viernes** y dejar martes y jueves para pasos cortos; la semana de Navidad tiene menos de la mitad de una semana normal.
+
 ## 3. Recomendaciones de fechas según el avance
 Regla: una fecha «no calza» si es anterior al día hábil siguiente al paso anterior o si ya pasó. Se recomienda entonces dejarla con holgura de Ingeniería (1 o 2 días para pasar a producción y para depositar, según el correo del Coordinador). Los 24, 25-12 y 1-ene son libres; el 23 y el 31-12 se trabaja hasta el mediodía. Resultado de revisar los 85 pasos pendientes de 30 vistas: **solo 2 no calzan** y **35 quedan justos** (1 día de margen para Ingeniería).
 
@@ -21,17 +27,18 @@ Regla: una fecha «no calza» si es anterior al día hábil siguiente al paso an
 | `cubo_cursos_dictados_pa` | Depositar en SFTP (Victor) | 10-dic (vencida) | **lunes 14-dic** | Ya pasó; hoy hay 5 depósitos más y el producto Cursos dictados UC sigue en `qa dev` con las 8 subtareas completas: confirmar con Ingeniería que la vista está en producción. |
 | `cubo_contrato_pa` | Depositar en SFTP (Victor) | 24-dic (**día libre**) | **martes 29-dic** | El QA PROD está el 23-dic (medio día): el depósito no puede ser el 24 ni el 25; con 2 días de Ingeniería queda el 29-12. |
 
-### 3.2 Propuesta para repartir la carga previa a Navidad
-Hoy hay **13 pasos el 21-dic y 10 el 22-dic** (8 QA PROD de Patricio el 21 y 8 depósitos de Victor el 22), justo antes del medio día del 23 y de los días libres. Las **8 vistas de ciencias_2030 ya tienen su «Paso a PROD» cerrado** (10-dic), por lo que su QA PROD puede empezar el lunes 14-12 (2 días hábiles de Ingeniería). Se propone adelantarlas de 2 en 2:
+### 3.2 Propuesta para repartir la carga previa a Navidad (con la capacidad nueva)
+Hoy hay **13 pasos el 21-dic (lunes) y 10 el 22-dic (martes, día de presentaciones)**: 8 QA PROD de Patricio el 21 y 8 depósitos de Victor el 22, justo antes del medio día del 23. Las **8 vistas de ciencias_2030 ya tienen su «Paso a PROD» cerrado** (10-dic), así que su QA PROD puede empezar el lunes 14-12 (2 días hábiles de Ingeniería). Se propone adelantarlas usando lunes, miércoles y viernes y dejando martes y jueves libres de pasos nuevos:
 
 | Vistas ciencias_2030 | QA PROD (Patricio) | Depositar en SFTP |
 |---|---|---|
-| `patentes_prioridad`, `patentes_no_prioridad` | 14-dic (hoy 21-dic) | 16-dic (hoy 22-dic) |
-| `centro_anid`, `derechos_autor` | 15-dic | 17-dic |
-| `acuerdos_transferencia`, `spinoffs` | 16-dic | 18-dic |
-| `derechos_obtentor`, `secretos_comerciales` | 17-dic | 21-dic |
+| `patentes_prioridad`, `patentes_no_prioridad`, `centro_anid` | **lunes 14-dic** (hoy 21-dic) | **miércoles 16-dic** (hoy 22-dic) |
+| `derechos_autor`, `acuerdos_transferencia`, `spinoffs` | **miércoles 16-dic** | **viernes 18-dic** |
+| `derechos_obtentor`, `secretos_comerciales` | **viernes 18-dic** | **lunes 21-dic** |
 
-Con esto el 21 queda en 5 pasos y el 22 en 2, y los QA PROD de Patricio quedan en 3 por día o menos. **Condición:** que Ingeniería confirme que las 8 vistas ya están en producción (si el paso a producción tarda más, la fecha vuelve al 21 y 22-dic). Es una propuesta; el Coordinador decide.
+Con esto el 21-dic queda con 2 depósitos de estas vistas y el 22 con ninguno; Patricio no recibe QA PROD nuevos en martes ni jueves. Los lotes de depósito quedan en tres días fijos (miércoles 16, viernes 18 y lunes 21) para pedirlos a Ingeniería. **Condición:** que Ingeniería confirme que las 8 vistas ya están en producción (si tarda más, esa fecha se corre). Es una propuesta; el Coordinador decide.
+
+**Otros pasos que caen en martes o jueves** (15, 17, 22 y 29-dic y 5-ene) quedan con la capacidad reducida: la revisión pide mirar cuántos pasos de una misma persona caen esos días (hoja «Todas las vistas»). En particular Victor tiene 3 depósitos el jueves 17-12 y 8 el martes 22-12 (que esta propuesta vacía).
 
 ### 3.3 Pasos justos (35): lo que hay que acordar
 24 depósitos y 11 QA PROD están con exactamente 1 día hábil de margen. No se mueven: sirven si Ingeniería cumple en 1 día. **Pedirle a Ingeniería una confirmación de plazo (1 o 2 días) y las ventanas de entrega del 21 al 23-dic**; si el plazo es 2 días, esos pasos hay que correrlos 1 día (la lista está en la hoja «Todas las vistas», columna *Observación*).
@@ -62,7 +69,7 @@ Se revisaron las **48 tareas madre abiertas** de los cinco (27 «Vistas DB» y 2
 ## 6. Qué se le pide al Coordinador
 1. **Confirmar las fechas de ClickUp como el plan vigente** (45 movidas) y quién las movió.
 2. **Aprobar los 2 cambios necesarios** (3.1) y la **propuesta de adelantar las 8 vistas de ciencias_2030** (3.2), sujeta a que Ingeniería confirme que ya están en producción.
-3. **Fecha de respuesta de Ingeniería** sobre plazo (1 o 2 días) y ventanas del 21 al 23-dic y del 28 al 30-dic.
+3. **Fecha de respuesta de Ingeniería** sobre plazo (1 o 2 días) y ventanas del 21 al 23-dic y del 28 al 30-dic; y **tener presente la capacidad nueva** (lunes hasta las 16:00 y 4 h de presentaciones los martes y jueves).
 4. **Dueño y fecha** de las vistas sin plan (41 de las 70) o ajustar la meta del 29-ene para las 29 con plan; hoy Proyectos y Decretos desbloqueados dan margen.
 5. **Qué significa «entregada»** (QA PROD aprobado, documentación y depósito verificado) y qué hacer con las subtareas genéricas antiguas.
 6. Prioridades: Urgente para los productos que desbloquean vistas (Personas, Contratos y Patentes).

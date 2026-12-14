@@ -210,9 +210,21 @@
   "2026-12-31": "medio día (hasta mediodía)"
  },
  "jornada": {
-  "lunes_a_jueves": "09:00-17:20",
+  "lunes": "09:00-16:00 (reunión de dirección)",
+  "martes": "09:00-17:20 menos unas 4 h de presentaciones de la dirección",
+  "miercoles": "09:00-17:20",
+  "jueves": "09:00-17:20 menos unas 4 h de presentaciones de la dirección",
   "viernes": "09:00-14:30",
-  "medio_dia": "09:00-12:00"
+  "medio_dia": "09:00-12:00",
+  "horas_por_dia": {
+   "lunes": 7.0,
+   "martes": 4.33,
+   "miercoles": 8.33,
+   "jueves": 4.33,
+   "viernes": 5.5,
+   "medio_dia": 3.0
+  },
+  "definida": "2026-12-11 por Victor (restricciones desde el lunes 14-12)"
  },
  "excluir_ids": {
   "motivo": "Producto Evaluaciones de final de semestre: no alimenta ninguna de las 70 vistas (decisión de Victor, 2026-12-09); el plan solo incluye vistas y los productos que ellas necesitan",

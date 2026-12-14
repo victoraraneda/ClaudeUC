@@ -1,24 +1,24 @@
 {
   "descripcion": "Foto de los productos de los analistas para detectar cambios de etapa entre una daily y la siguiente (ClickUp no entrega el historial de estados: el ClickApp Total time in Status no esta habilitado). Sin datos personales: solo ids de tareas, nombres de producto y estados.",
-  "fecha": "2026-12-11",
-  "hora": "09:30",
-  "nota": "Foto generada por la daily del 2026-12-11 (solo lectura). Se compara contra la foto del 2026-12-10 11:30. Cambios: Proyectos (investigacion, divulgacion y desarrollo) y Decretos pasan a complete; Patentes vuelve a build; Publicaciones academicas pasa a xplore silver (Exploracion Silver complete). Los dos productos de Entrega a Portafolio (1k59w4vg8cj, 1k59w4vg8ev) no se volvieron a leer: se mantienen como estaban. Sin etiqueta bloqueada en ninguna tarea abierta de los 5 seguidos.",
+  "fecha": "2026-12-14",
+  "hora": "09:18",
+  "nota": "Foto generada por la daily del 2026-12-14 (solo lectura). Se compara contra la foto del 2026-12-11 09:30. Cambios: Proyectos de creacion artistica build->qa dev (Build subtarea complete); Personas paso a prod->qa prod; Contratos paso a prod->qa prod; Patentes build->qa dev. Se retira la etiqueta ready_for_pull en Personas, Patentes y Contratos. Comentarios nuevos solo en Proyectos de creacion artistica (2). Los dos productos de Entrega a Portafolio (1k59w4vg8cj, 1k59w4vg8ev) no se volvieron a leer: se mantienen como estaban. Las subtareas se registran con las mismas claves que la foto anterior.",
   "productos": [
     {
       "id": "86bbkrm70",
       "nombre": "Proyectos de creacion artistica",
-      "estado": "build",
-      "date_updated": "1796990341882",
+      "estado": "qa dev",
+      "date_updated": "1797250530977",
       "comentarios": {
-        "total": 6,
-        "ultimo_id": "1800240000084380",
-        "ultimo_date": "1796834367123"
+        "total": 8,
+        "ultimo_id": "1800240000093664",
+        "ultimo_date": "1796997998918"
       },
       "subtareas": {
         "Intake": "complete",
         "Exploracion Silver": "complete",
         "Especificacion Gold": "complete",
-        "Build": "build",
+        "Build": "complete",
         "QA DEV": "intake",
         "Documentacion": "intake",
         "Gate GOBD": "intake",
@@ -28,8 +28,8 @@
     {
       "id": "86b8trwar",
       "nombre": "Personas (Funcionario)",
-      "estado": "paso a prod",
-      "date_updated": "1796915443488",
+      "estado": "qa prod",
+      "date_updated": "1796995738925",
       "comentarios": {
         "total": 25,
         "ultimo_id": "1800240000005018",
@@ -48,8 +48,7 @@
       },
       "etiquetas": [
         "fast_track",
-        "retrabajo_qa",
-        "ready_for_pull"
+        "retrabajo_qa"
       ]
     },
     {
@@ -162,8 +161,8 @@
     {
       "id": "86b8tqurj",
       "nombre": "Patentes",
-      "estado": "build",
-      "date_updated": "1796935346711",
+      "estado": "qa dev",
+      "date_updated": "1797021169481",
       "comentarios": {
         "total": 14,
         "ultimo_id": "1800240000090517",
@@ -180,8 +179,7 @@
         "QA PROD": "intake"
       },
       "etiquetas": [
-        "fast_track",
-        "ready_for_pull"
+        "fast_track"
       ]
     },
     {
@@ -209,8 +207,8 @@
     {
       "id": "86b8tquva",
       "nombre": "Contratos",
-      "estado": "paso a prod",
-      "date_updated": "1796989433781",
+      "estado": "qa prod",
+      "date_updated": "1797021249945",
       "comentarios": {
         "total": 20,
         "ultimo_id": "1800240000058716",
@@ -225,16 +223,13 @@
         "Documentacion": "complete",
         "Gate GOBD": "complete",
         "QA PROD": "backlog"
-      },
-      "etiquetas": [
-        "ready_for_pull"
-      ]
+      }
     },
     {
       "id": "86b8trwpj",
       "nombre": "Publicaciones academicas",
       "estado": "xplore silver",
-      "date_updated": "1796926441569",
+      "date_updated": "1796998389855",
       "comentarios": {
         "total": 14,
         "ultimo_id": "1800240000087995",
@@ -258,7 +253,7 @@
       "id": "86bae65bu",
       "nombre": "Evaluaciones de final de semestre",
       "estado": "build",
-      "date_updated": "1796913764583",
+      "date_updated": "1797018498929",
       "comentarios": {
         "total": 0
       },
