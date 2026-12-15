@@ -1,0 +1,71 @@
+# Databricks Asset Bundle
+# ========================
+# Define un único Job ("clickup_gobernanza_sync") que sirve para los dos
+# disparadores del diseño híbrido:
+#
+#   1. Disparo por webhook: webhook_receiver.py llama a
+#      POST /api/2.1/jobs/run-now con notebook_params.task_ids = <task_id>.
+#      Ese parámetro hace que el notebook procese SOLO esa tarea.
+#
+#   2. Reconciliación nocturna: el `schedule` de abajo corre el mismo job SIN
+#      el parámetro task_ids, lo que activa el modo reconciliación (recorre
+#      las listas en `list_ids` y reprocesa todo lo actualizado en la
+#      ventana de `lookback_days`).
+#
+# Despliegue:
+#   databricks bundle deploy -t dev
+#   databricks bundle run clickup_gobernanza_sync -t dev   # prueba manual
+#
+# Después del deploy, `databricks bundle summary` muestra el job_id real que
+# hay que poner en la variable de entorno DATABRICKS_JOB_ID del webhook
+# receiver.
+
+bundle:
+  name: clickup_databricks_sync
+
+variables:
+  clickup_list_ids:
+    description: "IDs de lista ClickUp 'Productos base' a sincronizar, separados por coma."
+    default: "901414418086,901408157795"
+  secret_scope:
+    description: "Secret scope de Databricks donde vive el token de ClickUp."
+    default: "clickup"
+
+resources:
+  jobs:
+    clickup_gobernanza_sync:
+      name: clickup_gobernanza_sync
+      tags:
+        proyecto: gobernanza-clickup
+      tasks:
+        - task_key: sync
+          notebook_task:
+            notebook_path: ./jobs/sync_clickup_gobernanza.py
+            base_parameters:
+              list_ids: ${var.clickup_list_ids}
+              lookback_days: "3"
+              enable_uc_tags: "true"
+              sync_trigger: "reconciliacion_nocturna"
+          new_cluster:
+            spark_version: 15.4.x-scala2.12
+            node_type_id: Standard_DS3_v2 # ajustar al tipo de nodo disponible en tu workspace
+            num_workers: 0 # single-node alcanza: el job es I/O-bound contra la API de ClickUp
+            data_security_mode: SINGLE_USER
+          max_retries: 2
+          timeout_seconds: 1800
+      schedule:
+        # Reconciliación nocturna (red de seguridad). Ajustar zona horaria y
+        # hora según convenga; de madrugada evita competir con cargas de Build.
+        quartz_cron_expression: "0 30 3 * * ?"
+        timezone_id: "America/Santiago"
+        pause_status: UNPAUSED
+      email_notifications:
+        on_failure:
+          - <correo_uc>
+
+targets:
+  dev:
+    mode: development
+    default: true
+  prod:
+    mode: production

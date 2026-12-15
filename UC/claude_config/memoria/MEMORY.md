@@ -1,0 +1,5 @@
+- [Databricks CLI: perfil DEFAULT](databricks-cli-perfil-default.md) — usar `-p DEFAULT`; cuerpo SQL por archivo
+- [Retomar sesión: leer planes/](retomar-sesion-leer-planes.md) — tras cierre brusco o sesión nueva, releer CLAUDE.md y planes/ por fecha
+- [Preguntar si la orden no es clara](preguntar-si-la-orden-no-es-clara.md) — ante una orden ambigua, confirmar qué asumo antes de actuar
+- [Los tags los aplica Ingeniería](tags-los-aplica-ingenieria.md) — nosotros definimos la lista, definiciones y efecto esperado
+- [Jornada y restricciones de capacidad](jornada-y-restricciones-de-capacidad.md) — desde el 14-12-2026: lunes hasta las 16:00, martes y jueves 4 h de presentaciones; semana normal 29,5 h
