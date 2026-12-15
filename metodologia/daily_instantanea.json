@@ -1,14 +1,14 @@
 {
   "descripcion": "Foto de los productos de los analistas para detectar cambios de etapa entre una daily y la siguiente (ClickUp no entrega el historial de estados: el ClickApp Total time in Status no esta habilitado). Sin datos personales: solo ids de tareas, nombres de producto y estados.",
-  "fecha": "2026-12-14",
-  "hora": "09:18",
-  "nota": "Foto generada por la daily del 2026-12-14 (solo lectura). Se compara contra la foto del 2026-12-11 09:30. Cambios: Proyectos de creacion artistica build->qa dev (Build subtarea complete); Personas paso a prod->qa prod; Contratos paso a prod->qa prod; Patentes build->qa dev. Se retira la etiqueta ready_for_pull en Personas, Patentes y Contratos. Comentarios nuevos solo en Proyectos de creacion artistica (2). Los dos productos de Entrega a Portafolio (1k59w4vg8cj, 1k59w4vg8ev) no se volvieron a leer: se mantienen como estaban. Las subtareas se registran con las mismas claves que la foto anterior.",
+  "fecha": "2026-12-15",
+  "hora": "12:40",
+  "nota": "Foto generada por la daily del 2026-12-15 (solo lectura). Se compara contra la foto del 2026-12-14 09:18. Cambios: Patentes sigue en qa dev pero sus subtareas QA DEV y QA PROD pasaron a complete (QA PROD cerrada el 14-12 15:55 por Victor; inconsistencia: padre en qa dev con todas las subtareas complete). Proyectos de creacion artistica: actualizada el 14-12 16:51 sin cambio de estado ni comentarios nuevos. Sin comentarios nuevos en ningun producto. Los dos productos de Entrega a Portafolio (1k59w4vg8cj, 1k59w4vg8ev) no se volvieron a leer.",
   "productos": [
     {
       "id": "86bbkrm70",
       "nombre": "Proyectos de creacion artistica",
       "estado": "qa dev",
-      "date_updated": "1797250530977",
+      "date_updated": "1797277909069",
       "comentarios": {
         "total": 8,
         "ultimo_id": "1800240000093664",
@@ -162,7 +162,7 @@
       "id": "86b8tqurj",
       "nombre": "Patentes",
       "estado": "qa dev",
-      "date_updated": "1797021169481",
+      "date_updated": "1797259830661",
       "comentarios": {
         "total": 14,
         "ultimo_id": "1800240000090517",
@@ -173,10 +173,10 @@
         "Exploracion Silver": "complete",
         "Especificacion Gold": "complete",
         "Build": "complete",
-        "QA DEV": "intake",
+        "QA DEV": "complete",
         "Documentacion": "complete",
         "Gate GOBD": "complete",
-        "QA PROD": "intake"
+        "QA PROD": "complete"
       },
       "etiquetas": [
         "fast_track"
