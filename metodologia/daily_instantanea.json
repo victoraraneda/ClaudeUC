@@ -1,14 +1,14 @@
 {
   "descripcion": "Foto de los productos de los analistas para detectar cambios de etapa entre una daily y la siguiente (ClickUp no entrega el historial de estados: el ClickApp Total time in Status no esta habilitado). Sin datos personales: solo ids de tareas, nombres de producto y estados.",
   "fecha": "2026-12-15",
-  "hora": "12:40",
-  "nota": "Foto generada por la daily del 2026-12-15 (solo lectura). Se compara contra la foto del 2026-12-14 09:18. Cambios: Patentes sigue en qa dev pero sus subtareas QA DEV y QA PROD pasaron a complete (QA PROD cerrada el 14-12 15:55 por Victor; inconsistencia: padre en qa dev con todas las subtareas complete). Proyectos de creacion artistica: actualizada el 14-12 16:51 sin cambio de estado ni comentarios nuevos. Sin comentarios nuevos en ningun producto. Los dos productos de Entrega a Portafolio (1k59w4vg8cj, 1k59w4vg8ev) no se volvieron a leer.",
+  "hora": "16:20",
+  "nota": "Foto del cierre del 2026-12-15 (solo lectura). Solo se releyo Proyectos de creacion artistica: pasó de qa dev a gobd gate; sus subtareas QA DEV y Documentacion pasaron a complete hoy (Patricio y Karina ~15:55); quedan Gate GOBD y QA PROD en intake. Los demas productos NO se releyeron en el cierre (conservan la foto de las 12:40). Patentes sigue con padre en qa dev y todas las subtareas complete (inconsistencia de etapa).",
   "productos": [
     {
       "id": "86bbkrm70",
       "nombre": "Proyectos de creacion artistica",
-      "estado": "qa dev",
-      "date_updated": "1797277909069",
+      "estado": "gobd gate",
+      "date_updated": "1797360987960",
       "comentarios": {
         "total": 8,
         "ultimo_id": "1800240000093664",
@@ -19,8 +19,8 @@
         "Exploracion Silver": "complete",
         "Especificacion Gold": "complete",
         "Build": "complete",
-        "QA DEV": "intake",
-        "Documentacion": "intake",
+        "QA DEV": "complete",
+        "Documentacion": "complete",
         "Gate GOBD": "intake",
         "QA PROD": "intake"
       }
