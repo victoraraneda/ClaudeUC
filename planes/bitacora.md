@@ -602,3 +602,11 @@ Solo `gold_dev`. Todo lo demás de este proyecto han sido lecturas y archivos lo
 - ClickUp: comentario con el resultado en la subtarea `1k59w4vmfu9` y estado cambiado a «paso a prod».
 - Pendiente antes de PROD: agregar como nodos de origen las tablas `funcionario.*` y `estudiante.*` (hoy `gold_dev.*` escritas en el SQL), actualizar la spec de la tarea madre `86bcty5at`, y revisar los 26 RUT repetidos en `estudiante.personas`. Observaciones de fuente: 15.978 segundos apellidos vacíos como texto, 1.167 campos con espacios en los bordes.
 - Pendiente de commit y push (3 commits previos sin push).
+
+## 2026-12-22 — Daily y cierre del día
+
+- Daily y cierre del 22-12 guardados en `planes/dailys/2026-12-22.md` y `2026-12-22_cierre.md` (versión resumida, solo lectura de ClickUp; sin CSV/Excel, plan de vistas ni foto de productos).
+- Cierres: 7 hoy (Ignacio 4, Patricio 2, Karina 1; Victor y Belén 0) y 18 desde el lunes 21. Ignacio cerró tres Pasos a PROD de vistas.
+- Riesgos: 3 tareas vencen hoy sin cerrar (Victor 1, Patricio 2), 2 mañana, 23 vencidas del 15 al 21 (16 SFTP de Victor). Etiqueta `bloqueada` nueva en `cubo_contrato_pa` (Belén).
+- Pendiente: verificar con Ingeniería el pase de vistas a `gold_prod`; antes de PROD de `ref_personas`, nodos de origen en el Designer y spec de la tarea madre; push de los 4 commits locales.
+- Respuestas de Victor: Ingeniería aún no pasa las vistas a `gold_prod` (siguen dependiendo de eso los SFTP y QA PROD); los cambios de responsable del 22-12 fueron acordados; sin motivo conocido para la etiqueta `bloqueada` en `cubo_contrato_pa`.
